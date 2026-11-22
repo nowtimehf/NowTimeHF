@@ -199,7 +199,7 @@ Go slow and breathe. Your lower back will thank you too. Save this for tonight. 
 
 #HipMobility #SundayReset #NowTimeFitness
 
-## Dec 9 — ready — 40_11-22_M03_abs_4_moves.mp4
+## Dec 9 — scheduled — 40_11-22_M03_abs_4_moves.mp4
 
 Abs in four moves. No equipment, no excuses.
 
@@ -209,7 +209,7 @@ Bicycles. Book hold. Leg raises. Elbow plank.
 
 #CoreWorkout #HomeWorkout #NowTimeFitness
 
-## Dec 11 — ready — 37_11-19_V05_squat_fix.mp4
+## Dec 11 — scheduled — 37_11-19_V05_squat_fix.mp4
 
 Fix your squat in ten seconds.
 
@@ -221,7 +221,7 @@ Follow for a new correction every Friday.
 
 #FormCheck #Squat #NowTimeFitness
 
-## Dec 13 — ready — 31_11-13_T1_breathing.mp4
+## Dec 13 — scheduled — 31_11-13_T1_breathing.mp4
 
 The part of the workout everyone skips.
 

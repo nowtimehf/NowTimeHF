@@ -558,7 +558,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How many can you do in a row?
 
-## 2026-11-25 — ready — 43_11-25_M04_hip_mobility.mp4
+## 2026-11-25 — scheduled — 43_11-25_M04_hip_mobility.mp4
 
 Buffer dueAt: 2026-11-26T01:00:00+08:00
 Playlist: Sunday Reset
@@ -571,7 +571,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Where do you feel it most?
 
-## 2026-11-26 — ready — 44_11-26_Z03_poolside.mp4
+## 2026-11-26 — scheduled — 44_11-26_Z03_poolside.mp4
 
 Buffer dueAt: 2026-11-27T01:00:00+08:00
 Playlist: On the Pads
@@ -584,7 +584,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Gym or private session?
 
-## 2026-11-27 — ready — 45_11-27_B09_coaching_pads.mp4
+## 2026-11-27 — scheduled — 45_11-27_B09_coaching_pads.mp4
 
 Buffer dueAt: 2026-11-28T01:00:00+08:00
 Playlist: On the Pads
@@ -597,7 +597,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Ever trained on the pads?
 
-## 2026-11-28 — ready — 46_11-28_V04_split_squat.mp4
+## 2026-11-28 — scheduled — 46_11-28_V04_split_squat.mp4
 
 Buffer dueAt: 2026-11-29T01:00:00+08:00
 Playlist: Coach's Correction
@@ -610,7 +610,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Do split squats humble you too?
 
-## 2026-11-29 — ready — 47_11-29_C05_wall_sit_30.mp4
+## 2026-11-29 — scheduled — 47_11-29_C05_wall_sit_30.mp4
 
 Buffer dueAt: 2026-11-30T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -623,7 +623,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Did you make it? Comment DONE.
 
-## 2026-11-30 — ready — 48_11-30_T3_three_three.mp4
+## 2026-11-30 — scheduled — 48_11-30_T3_three_three.mp4
 
 Buffer dueAt: 2026-12-01T01:00:00+08:00
 Playlist: Sunday Reset
@@ -636,7 +636,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: What's one thing you did great today?
 
-## 2026-12-01 — ready — 49_12-01_V03_pike_pushup.mp4
+## 2026-12-01 — scheduled — 49_12-01_V03_pike_pushup.mp4
 
 Buffer dueAt: 2026-12-02T01:00:00+08:00
 Playlist: The 20-Minute Fix

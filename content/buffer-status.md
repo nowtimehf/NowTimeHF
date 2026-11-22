@@ -441,3 +441,35 @@ Instagram through Jan 31; LinkedIn still ends Dec 30.
 13 LinkedIn drafts for Jan 1–29 (Mon/Wed/Fri), each with a card (6 new objection cards 19–24 in `content/visuals/`).
 See the January section of `calendar.md`. Every January draft has a `card:`, so the refill attaches an image to each.
 LinkedIn content now runs through Jan 29.
+
+## Weekly refill — 2026-11-22
+
+Before refill: LinkedIn 7/10, Instagram 7/10, YouTube 3/10 (posts through Dec 9).
+Everything due Nov 15–21 sent on time on all three channels — no errors or failures. All channels connected.
+Mike also posted directly on Instagram several times (Nov 15–20); those don't use Buffer slots.
+
+**Queued this run** (Reels and Shorts use the batch-2 shorts commit `e6d5f57`; none of the three LinkedIn drafts has a card):
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2026-12-11 Fri 9:15 AM | LinkedIn | `obj-18-hr-problem-linkedin.md` | 6b023c80d5eabfb8cc70face |
+| 2026-12-14 Mon 9:15 AM | LinkedIn | `dec-one-resignation-math-linkedin.md` | 6b023c81cc364169c1183b19 |
+| 2026-12-16 Wed 9:15 AM | LinkedIn | `dec-write-january-email-linkedin.md` | 6b023c81d864a01105879baa |
+| 2026-12-09 Wed 8:15 AM | Instagram | `40_11-22_M03_abs_4_moves.mp4` (Reel, shared to feed; shorts URL) | 6b023c7ec72676f5e9f1a0ed |
+| 2026-12-11 Fri 8:15 AM | Instagram | `37_11-19_V05_squat_fix.mp4` (Reel, shared to feed; shorts URL) | 6b023c7fd5eabfb8cc70fa21 |
+| 2026-12-13 Sun 8:15 AM | Instagram | `31_11-13_T1_breathing.mp4` (Reel, shared to feed; shorts URL) | 6b023c80d5eabfb8cc70fa57 |
+| 2026-11-25 Wed 12:00 PM | YouTube | `43_11-25_M04_hip_mobility` Tight Hips? 4 Mobility Moves | 6b023c60d5eabfb8cc70f1ef |
+| 2026-11-26 Thu 12:00 PM | YouTube | `44_11-26_Z03_poolside` Private Boxing Session, Poolside | 6b023c61c72676f5e9f196ab |
+| 2026-11-27 Fri 12:00 PM | YouTube | `45_11-27_B09_coaching_pads` Coaching on the Pads | 6b023c63846b0ee9074c53d6 |
+| 2026-11-28 Sat 12:00 PM | YouTube | `46_11-28_V04_split_squat` Split Squats: Watch the Back Leg | 6b023c63c72676f5e9f19953 |
+| 2026-11-29 Sun 12:00 PM | YouTube | `47_11-29_C05_wall_sit_30` 30-Second Wall Sit Challenge | 6b023c64d864a01105879405 |
+| 2026-11-30 Mon 12:00 PM | YouTube | `48_11-30_T3_three_three` The 3 + 3 Rule After Every Session | 6b023c65cc364169c11830a9 |
+| 2026-12-01 Tue 12:00 PM | YouTube | `49_12-01_V03_pike_pushup` Shoulders With No Weights (Pike Push-Ups) | 6b023c66d864a01105879486 |
+
+All 13 accepted as `scheduled`. All dates as planned; none moved. All times -05:00 (EST).
+
+**After refill:** LinkedIn 10/10 (through Dec 16), Instagram 10/10 (through Dec 13), YouTube 10/10 (through Dec 1).
+
+**Still unqueued:** LinkedIn 18 drafts (Dec 18 – Jan 29). Instagram 21 Reels (Dec 16 – Jan 31).
+YouTube 37 Shorts (Dec 2 – Jan 7). Next: LinkedIn `dec-before-the-break` (Dec 18), Instagram `35_11-17_C06_plank_45` (Dec 16),
+YouTube `50_12-02_Z04_bag_coaching` (Dec 2).
