@@ -337,7 +337,7 @@ save/send ask. Buffer's free plan can't post a first comment, so questions go in
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
-Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C01_punch_harder.mp4
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/85eab8994e2e425ddcbcbc6eca2830409dc4e099/content/reels/corrections/C01_punch_harder.mp4
 
 Weak punches don't come from weak arms. Check your back foot.
 
@@ -375,7 +375,7 @@ Save this for back day and send it to your gym partner. 🔖
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
-Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C02_get_hit.mp4
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/85eab8994e2e425ddcbcbc6eca2830409dc4e099/content/reels/corrections/C02_get_hit.mp4
 
 You don't get hit while you're punching. You get hit right after.
 
@@ -413,7 +413,7 @@ Save this for back day. 🔖 Does your torso rock on the row? Be honest 👇
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
-Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C03_lunges.mp4
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/85eab8994e2e425ddcbcbc6eca2830409dc4e099/content/reels/corrections/C03_lunges.mp4
 
 If lunges hurt your knees, look at your front shin.
 
@@ -452,7 +452,7 @@ Which option are you taking? 👇 Save this for your next core day. 🔖
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
-Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C04_chin.mp4
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/85eab8994e2e425ddcbcbc6eca2830409dc4e099/content/reels/corrections/C04_chin.mp4
 
 The first thing I fix on the pads: the chin.
 
@@ -490,7 +490,7 @@ Save this and try it tonight. 🔖 Did you feel the difference? 👇
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
-Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C05_sloppy.mp4
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/85eab8994e2e425ddcbcbc6eca2830409dc4e099/content/reels/corrections/C05_sloppy.mp4
 
 Sloppy punches? Watch what happens after they land.
 

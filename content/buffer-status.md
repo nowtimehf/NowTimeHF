@@ -480,3 +480,11 @@ Mike asked for a trial reels strategy. Rules and data: `content/reels/trials/STR
 weekly kits for Mike: `content/reels/trials/batches/`. Mike posts trials himself in the Instagram app (his choice, 2026-11-28;
 the Buffer tool can't set the trial flag), so trials use no Buffer slots. Main-lane Reels in Buffer are unchanged (Sun/Wed/Fri 8:15 AM ET).
 Tools: `scripts/make_trial.sh` (builds hook variants with ffmpeg), `scripts/ig_metrics.py` (scoreboard from a Buffer list_posts dump).
+
+## 2026-11-28 — Growth changes (Mike approved all suggested changes)
+
+- Sunday refill task now runs the trial reels loop too (see `content/reels/trials/STRATEGY.md`).
+- Edited the captions of the 7 Instagram Reels already in Buffer (Nov 29 – Dec 13) to add save/send asks and questions;
+  `reels/schedule.md` mirrors them. Buffer's free plan rejects first comments, so questions are in the caption.
+- January Reels rebalanced: Fridays are Correction slots (trial winner or fallback cut in `content/reels/corrections/`,
+  pinned to commit `85eab8994e2e425ddcbcbc6eca2830409dc4e099`); 5 mobility clips moved to a backlog.
