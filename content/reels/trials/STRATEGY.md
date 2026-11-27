@@ -97,12 +97,37 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 | Jan 4 | CTA | "Send this to…" vs "Save this for…" |
 | Jan 11+ | Audio | Original audio vs a trending sound added in the app |
 
-## Open recommendation (not applied yet)
+## Changes applied 2026-11-28 (Mike: "make all of the necessary updates for growth")
 
-All 14 January main-lane Reels (`reels/schedule.md`, Jan 1–31) are mobility and gym clips from the
-Nov 12 footage. That's the weakest format in the data. Suggested change: alternate them with boxing
-corrections and trial winners (e.g. Wed = mobility, Fri/Sun = correction or winner). It changes
-what Mike's followers see in January, so it waits for his OK.
+1. **Weekly loop is automated.** The Sunday Buffer refill now also scores trials, updates this file,
+   builds next week's 4 variants and pushes Mike the kit.
+2. **Every main-lane caption asks for a save or a send**, and most also ask a question. Saves and
+   shares are the signals that carry a Reel to non-followers, and they were near zero. Applied to the
+   7 Reels already in Buffer (Nov 29 to Dec 13) and to every `ready` entry through January.
+   Buffer's free plan rejects first comments ("requires a paid plan"), so the question goes in the caption.
+3. **January rebalanced toward what wins.** Every Friday is a Correction slot: the latest trial winner,
+   or else a fresh cold-open cut of an October winner (`content/reels/corrections/` C01–C05: punch
+   harder, get hit, lunges, chin, sloppy return). Wed = gym form fixes/core, Sun = mobility reset.
+   Five lower-priority mobility clips moved to the backlog.
+4. **The Friday corrections carry the VIP coaching CTA.** They draw the most views from the
+   right people, so they're the conversion post of the week.
+
+## Mike's in-app growth habits (the parts no scheduler can do)
+
+These cost a few minutes and move the numbers the most:
+
+- **First 30–60 minutes after each Reel posts:** reply to every comment with a question back. Replies
+  double the comment count and tell Instagram the post is starting conversations.
+- **Share every main Reel to your Story** with a poll or question sticker. Followers who missed it see it,
+  and story taps count as engagement.
+- **Trials:** when you upload, you can add a trending sound at low volume under the original audio.
+  That's the planned "Audio" test, so log which ones have it.
+- **Pin your 3 best Reels** to the top of the grid (the jab, curls and "get hit" Reels from October)
+  so new visitors from trials see your strongest work first and follow.
+- **Bio:** one line saying what you get by following ("Boxing + form fixes from a 15-year coach. New
+  fix every Friday."), then the VIP link.
+- **DM everyone who comments "DONE"** with a quick congrats. It builds relationships and is where
+  VIP clients come from.
 
 ## Sources
 

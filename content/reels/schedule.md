@@ -153,7 +153,9 @@ The warm-up most people skip, done in 3 minutes.
 
 Step into stance. Hands up, bounce light on your feet. Throw easy punches, loose rather than hard. You're just getting the blood moving.
 
-Do this before any workout this week. 🔖
+Do this before any workout this week. 🔖 Send it to the friend who always skips the warm-up.
+
+What's your go-to warm-up? 👇
 
 #WarmUp #Boxing #NowTimeFitness
 
@@ -175,6 +177,8 @@ Squat jumps, side lunges, split squats, glute bridges, calf raises. 40 seconds e
 
 You'll feel the stairs tomorrow. Comment DONE when you finish.
 
+Save this for leg day and send it to your training partner. 🔖
+
 #LegDay #HomeWorkout #NowTimeFitness
 
 ## Dec 4 — scheduled — 34_11-16_V07_jab_cross.mp4
@@ -185,7 +189,7 @@ Right-handed? Right foot back. Jab with the front hand, cross with the back, and
 
 Every jab-cross counts as one. Do 50 today.
 
-Orthodox or southpaw? 👇
+Orthodox or southpaw? 👇 Send this to someone who wants to learn to box.
 
 #BoxingTips #JabCross #NowTimeFitness
 
@@ -195,7 +199,9 @@ Tight hips from sitting all week? Four moves, five minutes.
 
 Hip flexor stretch. Seated 90-90. 90-90 switches. Lying twist.
 
-Go slow and breathe. Your lower back will thank you too. Save this for tonight. 🔖
+Go slow and breathe. Your lower back will thank you too. Save this for tonight. 🔖 Send it to someone who sits all day.
+
+Where do you feel it most: hips or lower back? 👇
 
 #HipMobility #SundayReset #NowTimeFitness
 
@@ -207,6 +213,8 @@ Bicycles. Book hold. Leg raises. Elbow plank.
 
 30 seconds each, straight through, 3 rounds. Which one burns the most? 👇
 
+Save this for your next workout. 🔖
+
 #CoreWorkout #HomeWorkout #NowTimeFitness
 
 ## Dec 11 — scheduled — 37_11-19_V05_squat_fix.mp4
@@ -217,7 +225,9 @@ Send the hips out, back and down, like you're sitting in a chair that's a little
 
 Most knee pain in squats starts with the hips not moving first.
 
-Follow for a new correction every Friday.
+Save this for your next leg day, and send it to someone whose knees complain. 🔖
+
+Do your knees ever bother you when you squat? 👇
 
 #FormCheck #Squat #NowTimeFitness
 
@@ -229,7 +239,7 @@ When you finish, sit down. Four seconds in, four seconds out. Close your eyes an
 
 One minute. That's how you end a session instead of just leaving it.
 
-Do you cool down or just walk out? 👇
+Do you cool down or just walk out? 👇 Save this for after your next session. 🔖
 
 #Breathwork #Recovery #NowTimeFitness
 
@@ -239,7 +249,7 @@ Do you cool down or just walk out? 👇
 
 Squeeze the glutes. Squeeze the core. Don't let the hips drop.
 
-Made it to the end? Comment DONE. 👇
+Made it to the end? Comment DONE. 👇 Send this to the person you train with and make them do it too.
 
 #PlankChallenge #Core #NowTimeFitness
 
@@ -251,7 +261,7 @@ The double-end bag teaches timing and rhythm. Punch, and it comes straight back 
 
 Hands up the whole time. That's the lesson.
 
-Ever tried one? 👇
+Ever tried one? 👇 Send this to someone who boxes.
 
 #Boxing #DoubleEndBag #NowTimeFitness
 
@@ -261,7 +271,7 @@ Holiday week is coming. Your hips will still be here.
 
 90-90 flow: both knees at 90 degrees, rotate slow, switch sides. Try it without using your hands.
 
-Two minutes before bed. Can you switch hands-free? 👇
+Two minutes before bed. Can you switch hands-free? 👇 Save this for tonight. 🔖
 
 #HipMobility #SundayReset #NowTimeFitness
 
@@ -273,6 +283,8 @@ Chair dips, push-ups, shoulder taps, pike push-ups. 10 of each, 3 rounds.
 
 Twenty minutes in a hotel room or at your parents' house. No gym required.
 
+Save this for your trip and send it to whoever you're traveling with. 🔖 Where are you spending the holidays? 👇
+
 #HolidayWorkout #HomeWorkout #NowTimeFitness
 
 ## Dec 25 — ready — 64_12-16_V11_flow.mp4
@@ -283,6 +295,8 @@ Knee drive, knee pull, toy soldiers, lunge and twist, toe touch.
 
 No workout today. Just move a little and enjoy your people. 🎄
 
+Send this to someone you're spending today with.
+
 #MorningRoutine #Mobility #NowTimeFitness
 
 ## Dec 27 — ready — 61_12-13_V12_neck.mp4
@@ -291,7 +305,7 @@ Stiff neck after a week of travel and couches?
 
 Up and down. Side to side. Ear to shoulder. Big slow circles. Five each.
 
-Do it daily this week. 🔖
+Do it daily this week. 🔖 Send it to someone who's been driving all week.
 
 #NeckPain #SundayReset #NowTimeFitness
 
@@ -301,7 +315,7 @@ Last challenge of the year: 30-second wall sit.
 
 Thighs parallel. Back flat on the wall. Don't stand up early.
 
-Finish 2026 strong. Comment DONE. 👇
+Finish 2026 strong. Comment DONE. 👇 Send it to someone and challenge them.
 
 Want me in your corner for 2027? VIP coaching link in bio.
 
@@ -312,17 +326,28 @@ Want me in your corner for 2027? VIP coaching link in bio.
 Added 2026-11-17. IDs confirmed by Mike. Files in `content/reels/` (H.264, 1080x1920, silent track, 2s trimmed off
 each end). Video URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/9ea6e7597864ff85725b3287c3e5c9e9d71e7b2d/content/reels/<file> Post time and settings unchanged: 8:15 AM ET (-05:00), Reel, share to feed = true. Sun/Wed/Fri.
 
-## Jan 1 — ready — 26_Jan01_Fri_LatPulldown.mp4
+**Rebalanced 2026-11-28 (Mike approved "make all the changes for growth").** The data shows Coach's Correction
+(boxing/form fixes with a pain-point hook) gets ~2.8x the views of workout Reels. So every **Friday is now a
+Correction slot**: a trial-reel winner when one is ready, otherwise a fresh cold-open cut of an October winner
+(`content/reels/corrections/`, built with `scripts/make_trial.sh`). Wed = gym form fixes and core, Sun = Sunday
+Reset mobility. Five lower-priority Nov 12 clips moved to the backlog at the bottom. Every caption ends with a
+save/send ask. Buffer's free plan can't post a first comment, so questions go in the caption.
 
-New year, same rule: pull the bar to your chest, not behind your neck.
+## Jan 1 — ready — Correction slot — fallback C01_punch_harder.mp4
 
-Grip just wider than your shoulders. Chest up, lean back slightly, and drive your elbows down to your sides. Control it on the way up.
+Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
+(file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C01_punch_harder.mp4
 
-10–15 reps, 3 sets.
+Weak punches don't come from weak arms. Check your back foot.
 
-Follow for a new correction every Friday.
+The heel turns, the hip follows, and the punch rides on that rotation. Arms deliver. Legs load.
 
-#LatPulldown #BackWorkout #NowTimeFitness
+Pivot on every cross and you'll feel it on the first rep.
+
+Send this to someone who boxes. 🥊 Want me to coach you 1:1? 90-Day VIP coaching, link in bio.
+
+#BoxingTips #PunchingPower #NowTimeFitness
 
 ## Jan 3 — ready — 27_Jan03_Sun_AnkleRolls.mp4
 
@@ -330,11 +355,87 @@ Stiff ankles make everything above them work harder.
 
 Lie on your back, cross one ankle over the opposite knee, and roll the foot in a slow, full circle. 30 one way, 30 the other. Switch sides and repeat.
 
-Do it tonight before bed. 🔖
+Do it tonight before bed. 🔖 Send it to someone who rolls their ankles.
 
 #AnkleMobility #SundayReset #NowTimeFitness
 
-## Jan 6 — ready — 28_Jan06_Wed_CoreCombo.mp4
+## Jan 6 — ready — 26_Jan01_Fri_LatPulldown.mp4
+
+New year, same rule: pull the bar to your chest, not behind your neck.
+
+Grip just wider than your shoulders. Chest up, lean back slightly, and drive your elbows down to your sides. Control it on the way up.
+
+10–15 reps, 3 sets.
+
+Save this for back day and send it to your gym partner. 🔖
+
+#LatPulldown #BackWorkout #NowTimeFitness
+
+## Jan 8 — ready — Correction slot — fallback C02_get_hit.mp4
+
+Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
+(file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C02_get_hit.mp4
+
+You don't get hit while you're punching. You get hit right after.
+
+The moment a punch lands, most people leave that hand hanging. That gap is the opening.
+
+Punch. Return. Repeat. The punch isn't done until your hand is back at your chin.
+
+Save this for your next session and send it to your sparring partner. 🔖 Want me to coach you 1:1? 90-Day VIP coaching, link in bio.
+
+#BoxingTips #BoxingDefense #NowTimeFitness
+
+## Jan 10 — ready — 30_Jan10_Sun_ReclinedPigeon.mp4
+
+Tight hips? This is pigeon pose without the knee pressure.
+
+On your back, cross one ankle over the opposite knee. Lace your hands behind the bottom thigh and pull it toward your chest. Head and shoulders stay down.
+
+Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. 🔖 Send this to someone with tight hips.
+
+#HipMobility #SundayReset #NowTimeFitness
+
+## Jan 13 — ready — 29_Jan08_Fri_CableRow.mp4
+
+If your body rocks on the row, your back isn't doing the work.
+
+Sit tall, knees soft. Pull the handle to your lower ribs, elbows tight to your sides, and squeeze your shoulder blades together. Let it out slow.
+
+10–15 reps, 3 sets. Torso stays still the whole time.
+
+Save this for back day. 🔖 Does your torso rock on the row? Be honest 👇
+
+#CableRow #BackWorkout #NowTimeFitness
+
+## Jan 15 — ready — Correction slot — fallback C03_lunges.mp4
+
+Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
+(file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C03_lunges.mp4
+
+If lunges hurt your knees, look at your front shin.
+
+Step back far enough that the front shin stays vertical. Let the back knee drop straight down. Drive up through the front heel.
+
+Big step. Straight down. That's the whole fix.
+
+Save this for leg day. 🔖 Do lunges bother your knees? 👇 Want your form coached 1:1? VIP coaching link in bio.
+
+#FormCheck #Lunges #NowTimeFitness
+
+## Jan 17 — ready — 33_Jan17_Sun_NeckMobility.mp4
+
+Desk neck? Two minutes, standing.
+
+Chin down, then look up. Turn left, turn right. Ear to shoulder, both sides. Go slow, keep your shoulders down, and don't force the end range.
+
+10 each direction. 🔖 Send it to your desk-job friend.
+
+#NeckMobility #SundayReset #NowTimeFitness
+
+## Jan 20 — ready — 28_Jan06_Wed_CoreCombo.mp4
 
 Flutter kicks + bicycle crunches. Pick your version.
 
@@ -343,33 +444,77 @@ Option 2: Ladder. 10 flutter kicks, 10 bicycles, then 8 and 8, 6 and 6, all the 
 
 Flutter kicks: hands under your hips, legs straight, low back pressed down. Bicycles: elbow to opposite knee, don't yank your neck.
 
-Which option are you taking? 👇
+Which option are you taking? 👇 Save this for your next core day. 🔖
 
 #CoreWorkout #AbsWorkout #NowTimeFitness
 
-## Jan 8 — ready — 29_Jan08_Fri_CableRow.mp4
+## Jan 22 — ready — Correction slot — fallback C04_chin.mp4
 
-If your body rocks on the row, your back isn't doing the work.
+Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
+(file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C04_chin.mp4
 
-Sit tall, knees soft. Pull the handle to your lower ribs, elbows tight to your sides, and squeeze your shoulder blades together. Let it out slow.
+The first thing I fix on the pads: the chin.
 
-10–15 reps, 3 sets. Torso stays still the whole time.
+When you reach for the pad, the chin lifts. That's the shot you never see coming.
 
-Follow for a new correction every Friday.
+Reach with the arm, not the head. Chin tucked behind the lead shoulder. Every punch.
 
-#CableRow #BackWorkout #NowTimeFitness
+Send this to someone who boxes. 🥊 Want me to coach you 1:1? 90-Day VIP coaching, link in bio.
 
-## Jan 10 — ready — 30_Jan10_Sun_ReclinedPigeon.mp4
+#BoxingTips #PadWork #NowTimeFitness
 
-Tight hips? This is pigeon pose without the knee pressure.
+## Jan 24 — ready — 36_Jan24_Sun_KneeTwist.mp4
 
-On your back, cross one ankle over the opposite knee. Lace your hands behind the bottom thigh and pull it toward your chest. Head and shoulders stay down.
+The low-back reset you can do on the floor.
 
-Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. 🔖
+On your back, pull one knee to your chest, then lower it across your body toward the floor. Opposite arm out wide. Both shoulders stay down.
 
-#HipMobility #SundayReset #NowTimeFitness
+Hold 30–60 seconds, or move in and out for 10 reps. Switch sides. 🔖 Where does your back get tight? 👇
 
-## Jan 13 — ready — 31_Jan13_Wed_DynamicWarmup.mp4
+#LowerBackStretch #SundayReset #NowTimeFitness
+
+## Jan 27 — ready — 32_Jan15_Fri_HipFlexor.mp4
+
+Most people do this hip flexor stretch and feel nothing. Here's the fix.
+
+Back knee down. Tuck your pelvis under and squeeze the glute on the kneeling side. That's where the stretch turns on. Then reach the same-side arm up and over.
+
+Hold 30 seconds each side.
+
+Save this and try it tonight. 🔖 Did you feel the difference? 👇
+
+#HipFlexorStretch #Mobility #NowTimeFitness
+
+## Jan 29 — ready — Correction slot — fallback C05_sloppy.mp4
+
+Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
+(file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
+Otherwise post the fallback below. Fallback URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/CORRCOMMIT/content/reels/corrections/C05_sloppy.mp4
+
+Sloppy punches? Watch what happens after they land.
+
+Most people hit the pad and leave the hand out there. Snap it through the target, then straight back to your face. Every time.
+
+Fast out. Faster back. That's where the crispness comes from.
+
+Save this for your next pad session. 🔖 Want me to coach you 1:1? 90-Day VIP coaching, link in bio.
+
+#BoxingTips #PadWork #NowTimeFitness
+
+## Jan 31 — ready — 39_Jan31_Sun_NeckStretch.mp4
+
+Neck and upper traps tight at the end of the week? Three stretches.
+
+Ear to shoulder, with your hand adding light pressure and the other hand behind your back. Chin to chest with your hands behind your head. Nose toward your armpit.
+
+20–30 seconds each, both sides. Light pressure only. Never pull hard. 🔖 Send this to someone who carries stress in their shoulders.
+
+#NeckStretch #SundayReset #NowTimeFitness
+
+## Backlog — Nov 12 clips not scheduled (status `backlog`; use for February or swap in)
+
+### backlog — 31_Jan13_Wed_DynamicWarmup.mp4
 
 Five moves before every workout. No equipment.
 
@@ -379,29 +524,7 @@ Knee hug. Standing quad pull. Lunge with a twist. Staggered toe reach. Cossack s
 
 #WarmUp #MobilityTraining #NowTimeFitness
 
-## Jan 15 — ready — 32_Jan15_Fri_HipFlexor.mp4
-
-Most people do this hip flexor stretch and feel nothing. Here's the fix.
-
-Back knee down. Tuck your pelvis under and squeeze the glute on the kneeling side. That's where the stretch turns on. Then reach the same-side arm up and over.
-
-Hold 30 seconds each side.
-
-Follow for a new correction every Friday.
-
-#HipFlexorStretch #Mobility #NowTimeFitness
-
-## Jan 17 — ready — 33_Jan17_Sun_NeckMobility.mp4
-
-Desk neck? Two minutes, standing.
-
-Chin down, then look up. Turn left, turn right. Ear to shoulder, both sides. Go slow, keep your shoulders down, and don't force the end range.
-
-10 each direction. 🔖
-
-#NeckMobility #SundayReset #NowTimeFitness
-
-## Jan 20 — ready — 34_Jan20_Wed_CoreCombo.mp4
+### backlog — 34_Jan20_Wed_CoreCombo.mp4
 
 Same two moves, new rules. Flutter kicks + bicycle crunches.
 
@@ -414,7 +537,7 @@ Tag the person calling your switches. 👇
 
 #CoreWorkout #PartnerWorkout #NowTimeFitness
 
-## Jan 22 — ready — 35_Jan22_Fri_SideBend.mp4
+### backlog — 35_Jan22_Fri_SideBend.mp4
 
 Your side bend should stretch two things at once. If it doesn't, check your back leg.
 
@@ -426,17 +549,7 @@ Follow for a new correction every Friday.
 
 #Stretching #Mobility #NowTimeFitness
 
-## Jan 24 — ready — 36_Jan24_Sun_KneeTwist.mp4
-
-The low-back reset you can do on the floor.
-
-On your back, pull one knee to your chest, then lower it across your body toward the floor. Opposite arm out wide. Both shoulders stay down.
-
-Hold 30–60 seconds, or move in and out for 10 reps. Switch sides. 🔖
-
-#LowerBackStretch #SundayReset #NowTimeFitness
-
-## Jan 27 — ready — 37_Jan27_Wed_ShoulderFlow.mp4
+### backlog — 37_Jan27_Wed_ShoulderFlow.mp4
 
 Four positions. Tight shoulders gone.
 
@@ -446,7 +559,7 @@ Ribs down, no arching. 10 rounds, then go train. 🔖
 
 #ShoulderMobility #WarmUp #NowTimeFitness
 
-## Jan 29 — ready — 38_Jan29_Fri_ArmCircles.mp4
+### backlog — 38_Jan29_Fri_ArmCircles.mp4
 
 Arm circles only work if they're slow.
 
@@ -457,13 +570,3 @@ Free hand on your hip. One arm draws the biggest circle it can, forward, then ba
 Follow for a new correction every Friday.
 
 #ShoulderMobility #ArmCircles #NowTimeFitness
-
-## Jan 31 — ready — 39_Jan31_Sun_NeckStretch.mp4
-
-Neck and upper traps tight at the end of the week? Three stretches.
-
-Ear to shoulder, with your hand adding light pressure and the other hand behind your back. Chin to chest with your hands behind your head. Nose toward your armpit.
-
-20–30 seconds each, both sides. Light pressure only. Never pull hard. 🔖
-
-#NeckStretch #SundayReset #NowTimeFitness
