@@ -473,3 +473,10 @@ All 13 accepted as `scheduled`. All dates as planned; none moved. All times -05:
 **Still unqueued:** LinkedIn 18 drafts (Dec 18 – Jan 29). Instagram 21 Reels (Dec 16 – Jan 31).
 YouTube 37 Shorts (Dec 2 – Jan 7). Next: LinkedIn `dec-before-the-break` (Dec 18), Instagram `35_11-17_C06_plank_45` (Dec 16),
 YouTube `50_12-02_Z04_bag_coaching` (Dec 2).
+
+## 2026-11-28 — Instagram trial reels lane added
+
+Mike asked for a trial reels strategy. Rules and data: `content/reels/trials/STRATEGY.md`; test log: `content/reels/trials/trials.csv`;
+weekly kits for Mike: `content/reels/trials/batches/`. Mike posts trials himself in the Instagram app (his choice, 2026-11-28;
+the Buffer tool can't set the trial flag), so trials use no Buffer slots. Main-lane Reels in Buffer are unchanged (Sun/Wed/Fri 8:15 AM ET).
+Tools: `scripts/make_trial.sh` (builds hook variants with ffmpeg), `scripts/ig_metrics.py` (scoreboard from a Buffer list_posts dump).

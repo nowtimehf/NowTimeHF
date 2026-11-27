@@ -1,0 +1,115 @@
+# Instagram trial reels strategy (`loganfit.mike`)
+
+Started 2026-11-28. This file holds the rules. `trials.csv` holds every test and its result.
+`batches/` holds each week's kit for Mike. The weekly Buffer refill runs the loop below every Sunday.
+
+## What trial reels are
+
+A trial reel is shown to **non-followers only**. It doesn't appear on the grid or to followers
+unless it is shared to them. That makes it a free A/B test on cold audiences: the Reel
+can flop and the account takes no hit. Requirements: a public Business/Creator account with 200+
+followers. Mike confirmed the Trial switch is available (2026-11-28).
+
+**How trials get posted:** Mike uploads them in the Instagram app (Trial: on). Buffer's API supports
+trial reels (`trialReelGraduationStrategy`). The Buffer tool Claude uses doesn't expose that field,
+and a test draft confirmed it isn't saved. So trials don't go through Buffer and don't use any of
+the 10 Buffer slots.
+
+**Graduation: leave trials in trial. Never press "Share to followers".** A winner comes back later
+as a fresh main-feed Reel through Buffer. The trial keeps finding non-followers, and followers get
+a new post instead of a reshare. Several 2026 practitioner guides recommend this (Marberry, Mindwand).
+
+## What the data says (23 Buffer Reels, Oct 7 to Nov 25)
+
+Snapshot: `data/ig-posts-2026-11-28.json`. Scoreboard: `python3 scripts/ig_metrics.py <dump> content/reels/trials/trials.csv`.
+
+| Format | Reels | Median views | Best |
+|---|---|---|---|
+| Coach's Correction (boxing/form fix, pain-point hook) | 8 | ~1,800 | 3,295 (curls), 3,286 (jab), 2,855 (get hit), 2,142 (punch harder) |
+| Sunday Reset (mobility) | 5 | ~890 | 1,340 |
+| 20-Minute Fix (workout) | 8 | ~650 | 1,014 |
+| On the Pads (class footage) | 1 | 527 | 527 |
+
+- **The format that works is a fix with a pain-point hook:** "If your arms aren't growing, watch how
+  you curl." "After 15 years of coaching boxing, this is the mistake I fix most." Workout and mobility
+  Reels get half the views or less.
+- **Reach is falling.** October median ~1,340 views; November ~630. The same follower base sees every
+  post, so growth has to come from non-followers. That is the job trials do.
+- **Viewers leave early.** Median watch time is 4.7s on 10–25s clips. Every finished Reel opens on a
+  2.2-second dimmed title card before any movement. The jab Reel (11.6s average watch) kept people longest.
+- **Saves and shares are almost zero** (median 0.4 per 100 views). These signals push a Reel to
+  non-followers, and no caption asks for them. Every trial caption now ends with a send/save ask.
+- Mike's native posts (photos/stories via the app) get 35–250 views. Buffer Reels get 3–10x that.
+- **Instagram allows only 5 hashtags now.** Trial captions use 3.
+
+## The weekly loop
+
+**4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
+hook) and keep the clip, caption, hashtags and posting time identical. Post the two variants 24h apart
+at the same time.
+
+| Day | Who | What |
+|---|---|---|
+| Sun | Claude (weekly run) | Pull IG metrics, score last week's trials, update `trials.csv`, build next 4 variants, send Mike the kit |
+| Mon | Mike | Post trial A of concept 1 |
+| Tue | Mike | Post trial B of concept 1 |
+| Thu | Mike | Post trial A of concept 2 |
+| Sat | Mike | Post trial B of concept 2 |
+
+Posting time: **7:00 PM ET (8:00 AM Bali next morning)**, the same every time. Main-lane Reels stay on
+Sun/Wed/Fri at 8:15 AM ET through Buffer, so trial days never collide with them.
+
+### Scoring (read each trial at 72h+)
+
+Compare trials only with trials, never with main-feed Reels (Buffer's tests: trials usually top out
+around a few hundred views).
+
+- **Winner:** views ≥ 1.5× the trial median **and** (average watch ≥ 6s **or** saves+shares ≥ 1 per 100 views).
+- **Drop:** views < 0.5× the trial median. A trial under ~50 views is likely duplicate-flagged: rebuild
+  it with a different cut, not just a different hook.
+- **Pair result:** the variant with more views wins the hook test if it also wins on watch time or
+  saves+shares. If they split, call it a tie and retest the hook style on the next concept.
+
+Until Buffer shows trial metrics with watch time, Mike screenshots each trial's Insights at 72h
+(views, average watch time, saves, shares, follows). Claude logs them.
+
+### What happens to results
+
+1. **Winning variant → main feed.** It's added to `reels/schedule.md` as the next main-lane Reel
+   (Buffer, 8:15 AM ET), at least 7 days after its trial, with the winning hook as the caption's
+   first line.
+2. **Winning hook style → next concepts.** If pain questions ("ARMS NOT GROWING?") keep beating
+   call-outs ("YOU'RE CURLING WRONG"), every new variant leads with that style. The style earns a
+   rule after it wins 3 pairs.
+3. **Winning concepts get farmed.** Re-trial a winner every 7+ days as a new cut (different trim,
+   different hook, or the same script re-shot), until it stops pulling views.
+4. **Every 4 weeks, rebalance the main lane** toward whichever format keeps winning.
+
+### Test roadmap (one variable per week)
+
+| Week of | Variable | Pair design |
+|---|---|---|
+| Nov 30 | Hook wording | Pain question vs call-out (curls); pain statement vs authority (jab) |
+| Dec 7 | Hook wording, confirm | Winning style vs runner-up on two fresh boxing clips never posted on IG |
+| Dec 14 | Opening | Cold open (movement from frame 1) vs original 2.2s title card |
+| Dec 21 | Length | Full clip vs tightest cut (stop on the payoff rep) |
+| Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same winning hook style |
+| Jan 4 | CTA | "Send this to…" vs "Save this for…" |
+| Jan 11+ | Audio | Original audio vs a trending sound added in the app |
+
+## Open recommendation (not applied yet)
+
+All 14 January main-lane Reels (`reels/schedule.md`, Jan 1–31) are mobility and gym clips from the
+Nov 12 footage. That's the weakest format in the data. Suggested change: alternate them with boxing
+corrections and trial winners (e.g. Wed = mobility, Fri/Sun = correction or winner). It changes
+what Mike's followers see in January, so it waits for his OK.
+
+## Sources
+
+- Buffer: [Instagram trial reels: how they work + what I learned testing them](https://buffer.com/resources/instagram-trial-reels/) (Nov 2026)
+- Buffer Help: [Scheduling Instagram posts, reels, stories](https://support.buffer.com/articles/scheduling-instagram-posts-reels-stories-and-notifications-3XA98S9Q5p)
+- Buffer API: [InstagramPostMetadataInput.trialReelGraduationStrategy](https://developers.buffer.com/types/InstagramPostMetadataInput.html)
+- Meta: [IG User Media, `trial_params`](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media.md); [Trial reels announcement](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first/)
+- Viral Slice Co.: [Run it like a split test](https://viralsliceco.com/blog/instagram-trial-reels-strategy)
+- Mindwand: [The farming method](https://mindwand.com/blogs/instagram-trial-reels-strategy-2026)
+- Elizabeth Marberry: [Trial reels strategy and new hashtag limits](https://www.elizabethmarberry.com/podcast-episodes/104-new-instagram-updates-2026)
