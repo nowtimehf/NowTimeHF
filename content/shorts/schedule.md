@@ -649,7 +649,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Can you do 10 in a row?
 
-## 2026-12-02 — ready — 50_12-02_Z04_bag_coaching.mp4
+## 2026-12-02 — scheduled — 50_12-02_Z04_bag_coaching.mp4
 
 Buffer dueAt: 2026-12-03T01:00:00+08:00
 Playlist: Coach's Correction
@@ -662,7 +662,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How many rounds can you go on the bag?
 
-## 2026-12-03 — ready — 51_12-03_M02_chair_upper.mp4
+## 2026-12-03 — scheduled — 51_12-03_M02_chair_upper.mp4
 
 Buffer dueAt: 2026-12-04T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -675,7 +675,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: What's in your living room gym?
 
-## 2026-12-04 — ready — 52_12-04_V08_burpee.mp4
+## 2026-12-04 — scheduled — 52_12-04_V08_burpee.mp4
 
 Buffer dueAt: 2026-12-05T01:00:00+08:00
 Playlist: Coach's Correction
@@ -688,7 +688,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Love them or hate them?
 
-## 2026-12-05 — ready — 53_12-05_B11_wall_pad.mp4
+## 2026-12-05 — scheduled — 53_12-05_B11_wall_pad.mp4
 
 Buffer dueAt: 2026-12-06T01:00:00+08:00
 Playlist: On the Pads
@@ -701,7 +701,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Would you try this at home?
 
-## 2026-12-06 — ready — 54_12-06_N08_90_90.mp4
+## 2026-12-06 — scheduled — 54_12-06_N08_90_90.mp4
 
 Buffer dueAt: 2026-12-07T01:00:00+08:00
 Playlist: Sunday Reset
@@ -714,7 +714,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Can you switch without your hands?
 
-## 2026-12-07 — ready — 55_12-07_V06_plank.mp4
+## 2026-12-07 — scheduled — 55_12-07_V06_plank.mp4
 
 Buffer dueAt: 2026-12-08T01:00:00+08:00
 Playlist: Coach's Correction
@@ -727,7 +727,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How long can you hold it?
 
-## 2026-12-08 — ready — 56_12-08_Z05_heavy_bag.mp4
+## 2026-12-08 — scheduled — 56_12-08_Z05_heavy_bag.mp4
 
 Buffer dueAt: 2026-12-09T01:00:00+08:00
 Playlist: Coach's Correction

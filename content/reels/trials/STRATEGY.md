@@ -42,6 +42,24 @@ Snapshot: `data/ig-posts-2026-11-28.json`. Scoreboard: `python3 scripts/ig_metri
 - Mike's native posts (photos/stories via the app) get 35–250 views. Buffer Reels get 3–10x that.
 - **Instagram allows only 5 hashtags now.** Trial captions use 3.
 
+### Weekly read — 2026-11-29
+
+Snapshot: `data/ig-posts-2026-11-29.json` (Buffer Reels Oct 25 – Nov 27, 15 Reels).
+
+- **Trials:** none scored yet. Week 1 (T01A–T02B) posts Nov 30 – Dec 5, so the first 72h reads land
+  Dec 3 – Dec 8. Running trial median: n/a (0 trials).
+- **Main-lane medians, last 35 days:** Correction ~1,600 (2,856 / 2,144 / 1,054 / 589), On the Pads ~1,070
+  (530 and 1,602), Sunday Reset ~850 (695 / 805 / 893 / 1,080), 20-Minute Fix ~640 (549–668). Overall median 695,
+  median watch 4.7s.
+- **New this week:** "Pads don't lie." (Nov 27, On the Pads) hit 1,602 views — the best non-Correction Reel since
+  October, and it was a short, punchy first line. The Nov 22 floor-stretch Reset (1,080) got 1.0 saves+shares
+  per 100 views, the best Reset so far. The save/send captions start with the Nov 29 Reel, so next week's read
+  is the first test of whether they lift that number.
+- **Still true:** Correction Reels win, but the Nov 13 "sloppy punches" Correction got only 589 despite the best
+  watch time (6.5s). Reach is still the bottleneck, not retention, which is what trials are for.
+- **Roadmap change:** none answered yet, so Dec 7 runs the same two hook contrasts on two fresh heavy-bag clips
+  (replication). That gives each hook style two clips by Dec 15.
+
 ## The weekly loop
 
 **4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
@@ -90,7 +108,7 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 | Week of | Variable | Pair design |
 |---|---|---|
 | Nov 30 | Hook wording | Pain question vs call-out (curls); pain statement vs authority (jab) |
-| Dec 7 | Hook wording, confirm | Winning style vs runner-up on two fresh boxing clips never posted on IG |
+| Dec 7 | Hook wording, confirm | Built 2026-11-29 before week-1 results: same contrasts (pain question vs call-out, heavy bag; pain statement vs authority, punch-through) on two fresh bag clips never on IG. Kit: `batches/2026-12-07.md` |
 | Dec 14 | Opening | Cold open (movement from frame 1) vs original 2.2s title card |
 | Dec 21 | Length | Full clip vs tightest cut (stop on the payoff rep) |
 | Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same winning hook style |

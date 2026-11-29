@@ -488,3 +488,39 @@ Tools: `scripts/make_trial.sh` (builds hook variants with ffmpeg), `scripts/ig_m
   `reels/schedule.md` mirrors them. Buffer's free plan rejects first comments, so questions are in the caption.
 - January Reels rebalanced: Fridays are Correction slots (trial winner or fallback cut in `content/reels/corrections/`,
   pinned to commit `85eab8994e2e425ddcbcbc6eca2830409dc4e099`); 5 mobility clips moved to a backlog.
+
+## Weekly refill — 2026-11-29
+
+Before refill: LinkedIn 8/10, Instagram 7/10, YouTube 3/10 (posts through Dec 16).
+Everything due Nov 22–28 sent on time on all three channels — no errors or failures. All channels connected.
+Mike also posted directly on Instagram several times (Nov 22–28); those don't use Buffer slots.
+
+**Queued this run** (Reels and Shorts use the batch-2 shorts commit `e6d5f57`; neither LinkedIn draft has a card):
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2026-12-18 Fri 9:15 AM | LinkedIn | `dec-before-the-break-linkedin.md` | 6b0b768c64285fb3374dc5e9 |
+| 2026-12-21 Mon 9:15 AM | LinkedIn | `dec-take-the-time-off-linkedin.md` | 6b0b768d5e276ead9fe8f101 |
+| 2026-12-16 Wed 8:15 AM | Instagram | `35_11-17_C06_plank_45.mp4` (Reel, shared to feed; shorts URL) | 6b0b768e6deb644351f165d9 |
+| 2026-12-18 Fri 8:15 AM | Instagram | `32_11-14_Z01_double_end.mp4` (Reel, shared to feed; shorts URL) | 6b0b768fc2c05b6cf4b5d9d2 |
+| 2026-12-20 Sun 8:15 AM | Instagram | `54_12-06_N08_90_90.mp4` (Reel, shared to feed; shorts URL) | 6b0b768f6deb644351f1682e |
+| 2026-12-02 Wed 12:00 PM | YouTube | `50_12-02_Z04_bag_coaching` Coaching on the Heavy Bag | 6b0b76a76deb644351f170be |
+| 2026-12-03 Thu 12:00 PM | YouTube | `51_12-03_M02_chair_upper` Upper Body With Just a Chair | 6b0b76a95d4376bde3efe841 |
+| 2026-12-04 Fri 12:00 PM | YouTube | `52_12-04_V08_burpee` Your Burpee Is Wrong (Do This) | 6b0b76a964285fb3374dcd55 |
+| 2026-12-05 Sat 12:00 PM | YouTube | `53_12-05_B11_wall_pad` No Partner? No Problem. (Wall Pad Drills) | 6b0b76aa5e276ead9fe8f93e |
+| 2026-12-06 Sun 12:00 PM | YouTube | `54_12-06_N08_90_90` 90-90 Hip Flow | 6b0b76ab6deb644351f17126 |
+| 2026-12-07 Mon 12:00 PM | YouTube | `55_12-07_V06_plank` The Easiest Way Into a Plank | 6b0b76ab6deb644351f17191 |
+| 2026-12-08 Tue 12:00 PM | YouTube | `56_12-08_Z05_heavy_bag` Heavy Bag Basics | 6b0b76ac5d4376bde3efe904 |
+
+All 12 accepted as `scheduled`. All dates as planned; none moved. All times -05:00 (EST).
+
+**After refill:** LinkedIn 10/10 (through Dec 21), Instagram 10/10 (through Dec 20), YouTube 10/10 (through Dec 8).
+
+**Still unqueued:** LinkedIn 16 drafts (Dec 23 – Jan 29). Instagram 18 Reels (Dec 23 – Jan 31).
+YouTube 30 Shorts (Dec 9 – Jan 7). Next: LinkedIn `dec-three-questions-2027` (Dec 23), Instagram `51_12-03_M02_chair_upper` (Dec 23),
+YouTube `57_12-09_A14_app_inside` (Dec 9).
+
+**Trial reels (week 2):** no week-1 trial is 72h old yet (T01A posts Nov 30), so nothing scored and no winner for the
+Jan 1 Correction slot. Metrics snapshot `content/reels/trials/data/ig-posts-2026-11-29.json`. Built the Dec 7 kit
+(`content/reels/trials/batches/2026-12-07.md`, files T03A–T04B pinned to commit `0872f0c`): same hook-wording contrasts
+on two fresh heavy-bag clips.

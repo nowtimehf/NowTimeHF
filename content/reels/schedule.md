@@ -243,7 +243,7 @@ Do you cool down or just walk out? 👇 Save this for after your next session. �
 
 #Breathwork #Recovery #NowTimeFitness
 
-## Dec 16 — ready — 35_11-17_C06_plank_45.mp4
+## Dec 16 — scheduled — 35_11-17_C06_plank_45.mp4
 
 45-second plank. Do it with me, right now.
 
@@ -253,7 +253,7 @@ Made it to the end? Comment DONE. 👇 Send this to the person you train with an
 
 #PlankChallenge #Core #NowTimeFitness
 
-## Dec 18 — ready — 32_11-14_Z01_double_end.mp4
+## Dec 18 — scheduled — 32_11-14_Z01_double_end.mp4
 
 This bag hits back.
 
@@ -265,7 +265,7 @@ Ever tried one? 👇 Send this to someone who boxes.
 
 #Boxing #DoubleEndBag #NowTimeFitness
 
-## Dec 20 — ready — 54_12-06_N08_90_90.mp4
+## Dec 20 — scheduled — 54_12-06_N08_90_90.mp4
 
 Holiday week is coming. Your hips will still be here.
 
