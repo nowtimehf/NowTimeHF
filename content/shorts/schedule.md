@@ -740,7 +740,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: What's your go-to bag combo?
 
-## 2026-12-09 — ready — 57_12-09_A14_app_inside.mp4
+## 2026-12-09 — scheduled — 57_12-09_A14_app_inside.mp4
 
 Buffer dueAt: 2026-12-10T01:00:00+08:00
 Playlist: (none)
@@ -753,7 +753,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: What would you want in a fitness app?
 
-## 2026-12-10 — ready — 58_12-10_T4_marathon.mp4
+## 2026-12-10 — scheduled — 58_12-10_T4_marathon.mp4
 
 Buffer dueAt: 2026-12-11T01:00:00+08:00
 Playlist: Sunday Reset
@@ -766,7 +766,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: What are you working toward right now?
 
-## 2026-12-11 — ready — 59_12-11_V09_pulse_pushup.mp4
+## 2026-12-11 — scheduled — 59_12-11_V09_pulse_pushup.mp4
 
 Buffer dueAt: 2026-12-12T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -779,7 +779,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Try 10 and tell me how it went.
 
-## 2026-12-12 — ready — 60_12-12_B12_garage_pads.mp4
+## 2026-12-12 — scheduled — 60_12-12_B12_garage_pads.mp4
 
 Buffer dueAt: 2026-12-13T01:00:00+08:00
 Playlist: On the Pads
@@ -792,7 +792,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Garage gym or real gym?
 
-## 2026-12-13 — ready — 61_12-13_V12_neck.mp4
+## 2026-12-13 — scheduled — 61_12-13_V12_neck.mp4
 
 Buffer dueAt: 2026-12-14T01:00:00+08:00
 Playlist: Sunday Reset
@@ -805,7 +805,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Desk job neck?
 
-## 2026-12-14 — ready — 62_12-14_V10_plank_wallsit.mp4
+## 2026-12-14 — scheduled — 62_12-14_V10_plank_wallsit.mp4
 
 Buffer dueAt: 2026-12-15T01:00:00+08:00
 Playlist: Coach's Correction
@@ -818,7 +818,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Plank or wall sit, which is harder?
 
-## 2026-12-15 — ready — 63_12-15_A15_app_nutrition.mp4
+## 2026-12-15 — scheduled — 63_12-15_A15_app_nutrition.mp4
 
 Buffer dueAt: 2026-12-16T01:00:00+08:00
 Playlist: (none)

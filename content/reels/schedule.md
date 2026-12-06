@@ -275,7 +275,9 @@ Two minutes before bed. Can you switch hands-free? 👇 Save this for tonight. �
 
 #HipMobility #SundayReset #NowTimeFitness
 
-## Dec 23 — ready — 51_12-03_M02_chair_upper.mp4
+## Dec 23 — scheduled — 51_12-03_M02_chair_upper.mp4
+
+Queued 2026-12-06 with the hooked cold-open cut instead of the shorts file: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/51_chair_upper_hook.mp4 (on-screen hook "NO GYM? GRAB A CHAIR."; matches the caption). Buffer ID 6b14b1c66f7991d6c5fae9f0.
 
 Traveling for the holidays? All you need is a chair.
 
@@ -287,7 +289,7 @@ Save this for your trip and send it to whoever you're traveling with. 🔖 Where
 
 #HolidayWorkout #HomeWorkout #NowTimeFitness
 
-## Dec 25 — ready — 64_12-16_V11_flow.mp4
+## Dec 25 — scheduled — 64_12-16_V11_flow.mp4
 
 Merry Christmas. Five minutes before the day gets busy.
 
@@ -299,7 +301,7 @@ Send this to someone you're spending today with.
 
 #MorningRoutine #Mobility #NowTimeFitness
 
-## Dec 27 — ready — 61_12-13_V12_neck.mp4
+## Dec 27 — scheduled — 61_12-13_V12_neck.mp4
 
 Stiff neck after a week of travel and couches?
 

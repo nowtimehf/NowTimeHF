@@ -524,3 +524,44 @@ YouTube `57_12-09_A14_app_inside` (Dec 9).
 Jan 1 Correction slot. Metrics snapshot `content/reels/trials/data/ig-posts-2026-11-29.json`. Built the Dec 7 kit
 (`content/reels/trials/batches/2026-12-07.md`, files T03A–T04B pinned to commit `0872f0c`): same hook-wording contrasts
 on two fresh heavy-bag clips.
+
+## Weekly refill — 2026-12-06
+
+Before refill: LinkedIn 7/10, Instagram 7/10, YouTube 3/10 (posts through Dec 21).
+Everything due Nov 29 – Dec 5 sent on time on all three channels — no errors or failures. All channels connected.
+Mike also posted directly: Instagram stories (Nov 29, Dec 3, Dec 4) and a LinkedIn post on Dec 5 (free burnout cost offer);
+those don't use Buffer slots.
+
+**Queued this run** (none of the three LinkedIn drafts has a card; Shorts and two Reels use the batch-2 shorts commit `e6d5f57`):
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2026-12-23 Wed 9:15 AM | LinkedIn | `dec-three-questions-2027-linkedin.md` | 6b14b1b9b4760ec00e2f74e8 |
+| 2026-12-28 Mon 9:15 AM | LinkedIn | `dec-resolution-business-model-linkedin.md` | 6b14b1b96f7991d6c5fae381 |
+| 2026-12-30 Wed 9:15 AM | LinkedIn | `dec-january-pilot-linkedin.md` | 6b14b1b91835e1e9e900a638 |
+| 2026-12-23 Wed 8:15 AM | Instagram | `51_12-03_M02_chair_upper` (Reel, shared to feed; **hooked cut** `content/hooked/51_chair_upper_hook.mp4` @ `f6bfe60`) | 6b14b1c66f7991d6c5fae9f0 |
+| 2026-12-25 Fri 8:15 AM | Instagram | `64_12-16_V11_flow.mp4` (Reel, shared to feed; shorts URL) | 6b14b1c7b4760ec00e2f7db4 |
+| 2026-12-27 Sun 8:15 AM | Instagram | `61_12-13_V12_neck.mp4` (Reel, shared to feed; shorts URL) | 6b14b1c81c202fc1dc3ca4a9 |
+| 2026-12-09 Wed 12:00 PM | YouTube | `57_12-09_A14_app_inside` Inside My Coaching App | 6b14b1e0917a597feb74181d |
+| 2026-12-10 Thu 12:00 PM | YouTube | `58_12-10_T4_marathon` Fitness Is a Marathon, Not a Sprint | 6b14b1e11835e1e9e900b7f2 |
+| 2026-12-11 Fri 12:00 PM | YouTube | `59_12-11_V09_pulse_pushup` 3-Pulse Push-Ups | 6b14b1e28f3fff7d72a56e4e |
+| 2026-12-12 Sat 12:00 PM | YouTube | `60_12-12_B12_garage_pads` Garage Pad Work | 6b14b1e31835e1e9e900b872 |
+| 2026-12-13 Sun 12:00 PM | YouTube | `61_12-13_V12_neck` Stiff Neck? Do This Daily | 6b14b1e36f7991d6c5faf7ff |
+| 2026-12-14 Mon 12:00 PM | YouTube | `62_12-14_V10_plank_wallsit` Squeeze Everything (Plank and Wall Sit Cues) | 6b14b1e48f3fff7d72a56ebb |
+| 2026-12-15 Tue 12:00 PM | YouTube | `63_12-15_A15_app_nutrition` Your Meal Plan. Done for You. | 6b14b1e5917a597feb74191d |
+
+All 13 accepted as `scheduled`. All dates as planned; none moved. All times -05:00 (EST).
+The Dec 23 Reel uses the hooked cut made on Dec 3 (same clip, cold open, on-screen "NO GYM? GRAB A CHAIR."), in line
+with the other scheduled Reels that were switched to `content/hooked/` cuts; caption unchanged.
+
+**After refill:** LinkedIn 10/10 (through Dec 30), Instagram 10/10 (through Dec 27), YouTube 10/10 (through Dec 15).
+
+**Still unqueued:** LinkedIn 13 drafts (Jan 1–29, all with cards — content ends Jan 29). Instagram 15 Reels
+(Dec 30 – Jan 31 — content ends Jan 31). YouTube 23 Shorts (Dec 16 – Jan 7 — content ends Jan 7).
+Next: LinkedIn `jan-no-other-way` (Jan 1, card), Instagram `47_11-29_C05_wall_sit_30` (Dec 30), YouTube `64_12-16_V11_flow` (Dec 16).
+
+**Trial reels (week 3):** no week-1 trial (T01A–T02B) appears in Buffer's Instagram data and no Insights screenshots came in,
+so all four are logged `not posted` with no numbers. Buffer likely can't see trial reels; scoring needs Mike's 72h screenshots.
+No winner, so the Jan 1 Correction slot keeps its fallback. Metrics snapshot `content/reels/trials/data/ig-posts-2026-12-06.json`.
+Built the Dec 14 kit (`content/reels/trials/batches/2026-12-14.md`, T05A–T06B pinned to commit `3d785a7`): opening test,
+cold open vs original title card, on two boxing corrections.

@@ -60,6 +60,26 @@ Snapshot: `data/ig-posts-2026-11-29.json` (Buffer Reels Oct 25 – Nov 27, 15 Re
 - **Roadmap change:** none answered yet, so Dec 7 runs the same two hook contrasts on two fresh heavy-bag clips
   (replication). That gives each hook style two clips by Dec 15.
 
+### Weekly read — 2026-12-06
+
+Snapshot: `data/ig-posts-2026-12-06.json` (Instagram, Nov 1 – Dec 6: 15 Buffer Reels plus Mike's app posts).
+
+- **Trials: still no data.** None of the week-1 trials (T01A–T02B, due Nov 30 – Dec 5) shows up in Buffer. The
+  only app posts since Nov 29 are stories (Nov 29, Dec 3, Dec 4) and one photo, and no Insights screenshots came in.
+  All four are logged `not posted`, with no numbers. **Buffer doesn't seem to return trial reels at all**, so
+  scoring depends on Mike's 72h Insights screenshots. If week 1 did go out, the screenshots will still get it scored.
+  Running trial median: n/a (0 scored trials). No winner, so the Jan 1 Correction slot keeps its fallback (C01).
+- **Main-lane medians, last 35 days (15 Reels):** overall 772 views, median watch 4.7s.
+  Corrections ~1,060 (1,060 / 592 / 1,075), On the Pads ~1,220 (572 / 1,873), Sunday Reset ~910
+  (698 / 807 / 908 / 1,159 / 1,225), 20-Minute Fix ~600 (551 / 574 / 602 / 679 / 772).
+- **Cold open looks like it holds people.** The Dec 4 jab-cross Reel was the first main-feed Reel re-cut with no
+  title card and a hook over live movement (`content/hooked/`). Average watch 8.1s, the best since the October jab (11.6s)
+  and well above the 4.7s median, with 1,075 views. One Reel isn't proof; the Dec 14 trials test it head to head.
+- **"Pads don't lie." kept climbing** to 1,873 views, the top Reel since October. Short, punchy first lines keep winning.
+- **Save/send captions haven't moved saves+shares yet:** Nov 29 0.33, Dec 2 0.17, Dec 4 0.0 per 100 views (Nov median
+  ~0.2). Watch this for two more weeks before changing the CTA wording (the Jan 4 CTA test covers it).
+- Boxing corrections and pad work still beat workouts and mobility on views; mobility Resets are steady mid-pack.
+
 ## The weekly loop
 
 **4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
@@ -109,7 +129,7 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 |---|---|---|
 | Nov 30 | Hook wording | Pain question vs call-out (curls); pain statement vs authority (jab) |
 | Dec 7 | Hook wording, confirm | Built 2026-11-29 before week-1 results: same contrasts (pain question vs call-out, heavy bag; pain statement vs authority, punch-through) on two fresh bag clips never on IG. Kit: `batches/2026-12-07.md` |
-| Dec 14 | Opening | Cold open (movement from frame 1) vs original 2.2s title card |
+| Dec 14 | Opening | Built 2026-12-06: same words on screen in both variants; A = cold open with the hook burned in over movement, B = the original 2.2s dimmed title card. Clips: "get hit between punches" (07_S10) and "sloppy punches" (18_S18). Kit: `batches/2026-12-14.md`. Hook-wording result (Nov 30 / Dec 7) still pending screenshots, so these hooks reuse each clip's own title words to keep wording out of the test |
 | Dec 21 | Length | Full clip vs tightest cut (stop on the payoff rep) |
 | Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same winning hook style |
 | Jan 4 | CTA | "Send this to…" vs "Save this for…" |
