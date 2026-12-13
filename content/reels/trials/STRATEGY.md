@@ -80,6 +80,28 @@ Snapshot: `data/ig-posts-2026-12-06.json` (Instagram, Nov 1 – Dec 6: 15 Buffer
   ~0.2). Watch this for two more weeks before changing the CTA wording (the Jan 4 CTA test covers it).
 - Boxing corrections and pad work still beat workouts and mobility on views; mobility Resets are steady mid-pack.
 
+### Weekly read — 2026-12-13
+
+Snapshot: `data/ig-posts-2026-12-13.json` (Instagram, Nov 8 – Dec 13: 16 Buffer Reels plus Mike's app posts).
+
+- **Trials: still zero data after three weeks.** No week-2 trial (T03A–T04B, due Dec 7–12) shows up. The only app posts are
+  caption-less video posts a few minutes after each Buffer Reel (96–103 views each, most likely the Reel shared to Story),
+  none at the 7:00 PM ET trial times, and no Insights screenshots came in. All four logged `not posted`, no numbers.
+  Running trial median: n/a (0 scored). No winner, so the Jan 1 Correction slot went out with fallback C01.
+  **The loop is blocked on one thing: Mike's 72h screenshots** (or confirmation that trials aren't being posted).
+- **Main-lane medians, last 35 days (16 Reels):** overall 734 views, median watch 5.1s.
+  Boxing corrections ~1,060 (1,062 / 596 / 1,213), On the Pads ~1,250 (574 / 1,922), Sunday Reset ~910
+  (609 / 809 / 910 / 1,163 / 1,240), workouts and gym form fixes ~615 (511 / 527 / 605 / 625 / 681 / 786).
+- **Cold open helps boxing, not workouts.** Of the four hooked cold-open Reels so far, the boxing one held viewers
+  (jab-cross, 8.1s watch, 1,213 views); the mobility one was mid (6.3s, 609); the two gym ones were the week's worst
+  (abs 4.8s / 511, squat fix 4.3s / 527). The topic matters more than the opening. The Dec 14 trials still test
+  the opening head to head.
+- **Gym form fixes don't behave like boxing corrections.** The Dec 11 squat fix had a pain-point hook and still got 527.
+  "Correction" works because of boxing, not just the fix format. Friday Correction slots should stay boxing.
+- **Short and punchy keeps winning:** the two best Reels in the window are 17–22s with a 3–5 word first line.
+  That is the case for this week's length test.
+- **Saves+shares still near zero** (Dec 6 0.82, Dec 9 0.20, Dec 11 0.0 per 100 views). The Jan 4 CTA test stays on the roadmap.
+
 ## The weekly loop
 
 **4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
@@ -130,8 +152,8 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 | Nov 30 | Hook wording | Pain question vs call-out (curls); pain statement vs authority (jab) |
 | Dec 7 | Hook wording, confirm | Built 2026-11-29 before week-1 results: same contrasts (pain question vs call-out, heavy bag; pain statement vs authority, punch-through) on two fresh bag clips never on IG. Kit: `batches/2026-12-07.md` |
 | Dec 14 | Opening | Built 2026-12-06: same words on screen in both variants; A = cold open with the hook burned in over movement, B = the original 2.2s dimmed title card. Clips: "get hit between punches" (07_S10) and "sloppy punches" (18_S18). Kit: `batches/2026-12-14.md`. Hook-wording result (Nov 30 / Dec 7) still pending screenshots, so these hooks reuse each clip's own title words to keep wording out of the test |
-| Dec 21 | Length | Full clip vs tightest cut (stop on the payoff rep) |
-| Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same winning hook style |
+| Dec 21 | Length | Built 2026-12-13: same cold open and hook in both; A = full clip, B = stops on the first payoff rep. Clips: "coaching on the pads" (45_B09, 24.8s vs 6.4s) and "chin down on the pads" (15_S15, 10.3s vs 7.0s). Kit: `batches/2026-12-21.md`. Hook wording (Nov 30 / Dec 7) and opening (Dec 14) still unscored: no screenshots |
+| Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same hook style. Main-lane data already leans boxing (Dec 9/11 gym fixes 511/527 vs jab-cross 1,213); if no trial data arrives by Dec 27, keep this test but use two boxing-vs-gym pairs so the result can confirm or overturn the main-lane read |
 | Jan 4 | CTA | "Send this to…" vs "Save this for…" |
 | Jan 11+ | Audio | Original audio vs a trending sound added in the app |
 

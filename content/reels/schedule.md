@@ -311,7 +311,9 @@ Do it daily this week. 🔖 Send it to someone who's been driving all week.
 
 #NeckPain #SundayReset #NowTimeFitness
 
-## Dec 30 — ready — 47_11-29_C05_wall_sit_30.mp4
+## Dec 30 — scheduled — 47_11-29_C05_wall_sit_30.mp4
+
+Queued 2026-12-13 (shorts URL, commit e6d5f57; no hooked cut exists for this clip). Buffer ID 6b1debea2efac0defce9cab6.
 
 Last challenge of the year: 30-second wall sit.
 
@@ -335,7 +337,9 @@ Correction slot**: a trial-reel winner when one is ready, otherwise a fresh cold
 Reset mobility. Five lower-priority Nov 12 clips moved to the backlog at the bottom. Every caption ends with a
 save/send ask. Buffer's free plan can't post a first comment, so questions go in the caption.
 
-## Jan 1 — ready — Correction slot — fallback C01_punch_harder.mp4
+## Jan 1 — scheduled — Correction slot — fallback C01_punch_harder.mp4
+
+Queued 2026-12-13 with the fallback: no trial has been scored yet (no Insights data), so there was no winner. Buffer ID 6b1debebbee0e9daaeaf6336.
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
@@ -351,7 +355,9 @@ Send this to someone who boxes. 🥊 Want me to coach you 1:1? 90-Day VIP coachi
 
 #BoxingTips #PunchingPower #NowTimeFitness
 
-## Jan 3 — ready — 27_Jan03_Sun_AnkleRolls.mp4
+## Jan 3 — scheduled — 27_Jan03_Sun_AnkleRolls.mp4
+
+Queued 2026-12-13. Buffer ID 6b1debeb57640054284a46ff.
 
 Stiff ankles make everything above them work harder.
 

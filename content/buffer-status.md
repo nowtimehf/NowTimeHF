@@ -565,3 +565,44 @@ so all four are logged `not posted` with no numbers. Buffer likely can't see tri
 No winner, so the Jan 1 Correction slot keeps its fallback. Metrics snapshot `content/reels/trials/data/ig-posts-2026-12-06.json`.
 Built the Dec 14 kit (`content/reels/trials/batches/2026-12-14.md`, T05A–T06B pinned to commit `3d785a7`): opening test,
 cold open vs original title card, on two boxing corrections.
+
+## Weekly refill — 2026-12-13
+
+Before refill: LinkedIn 7/10, Instagram 7/10, YouTube 3/10 (posts through Dec 30).
+Everything due Dec 6–12 sent on time on all three channels — no errors or failures. All channels connected.
+Mike also posted directly on Instagram (caption-less video posts minutes after each Buffer Reel, likely story shares); those don't use Buffer slots.
+
+**Queued this run** (LinkedIn cards pinned to `cf5ffa4`; Shorts use `e6d5f57` / batch-3 `d5fafdf`; Reels as listed):
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2027-01-01 Fri 9:15 AM | LinkedIn | `jan-no-other-way-linkedin.md` + `now-no-other-way-card.png` | 6b1debec57640054284a4700 |
+| 2027-01-04 Mon 9:15 AM | LinkedIn | `obj-19-after-q1-linkedin.md` + `card-19-after-q1.png` | 6b1debedbee0e9daaeaf6456 |
+| 2027-01-06 Wed 9:15 AM | LinkedIn | `jan-76-percent-linkedin.md` + `stat-01-seventy-six.png` | 6b1debedcc218f1d9776ce9d |
+| 2026-12-30 Wed 8:15 AM | Instagram | `47_11-29_C05_wall_sit_30.mp4` (Reel, shared to feed; shorts URL) | 6b1debea2efac0defce9cab6 |
+| 2027-01-01 Fri 8:15 AM | Instagram | Correction slot, fallback `C01_punch_harder.mp4` (no trial winner yet) | 6b1debebbee0e9daaeaf6336 |
+| 2027-01-03 Sun 8:15 AM | Instagram | `27_Jan03_Sun_AnkleRolls.mp4` (Reel, shared to feed) | 6b1debeb57640054284a46ff |
+| 2026-12-16 Wed 12:00 PM | YouTube | `64_12-16_V11_flow` 5-Move Morning Mobility Flow | 6b1debbacc218f1d9776be01 |
+| 2026-12-17 Thu 12:00 PM | YouTube | `65_12-17_B13_street_pads` Pads on the Street | 6b1debce2efac0defce9c743 |
+| 2026-12-18 Fri 12:00 PM | YouTube | `66_12-18_V13_core_book` The Book Hold (Core Killer) | 6b1debcf74fb13340922d9c9 |
+| 2026-12-19 Sat 12:00 PM | YouTube | `67_12-19_R11_lat_pulldown` Stop Pulling the Bar Behind Your Neck (Lat Pulldown Fix) | 6b1debd0cc218f1d9776c36b |
+| 2026-12-20 Sun 12:00 PM | YouTube | `68_12-20_R01_ankle_rolls` Stiff Ankles? Roll Them Out Like This | 6b1debd057640054284a4216 |
+| 2026-12-21 Mon 12:00 PM | YouTube | `69_12-21_R14a_flutter_kicks` Flutter Kicks Done Right | 6b1debd157640054284a4218 |
+| 2026-12-22 Tue 12:00 PM | YouTube | `70_12-22_R12_cable_row` Seated Cable Row: Stop Rocking | 6b1debd257640054284a421a |
+
+All 13 accepted as `scheduled`. All dates as planned; none moved. All times -05:00 (EST).
+The `now-no-other-way` card has no entry in cards/stats-cards/quotes.json, so its alt text was written from the card itself
+("Navy card. NOW: No Other Way. TIME: Time Is My Everything. Now Time Health + Fitness.").
+Buffer's `upload_asset` was refused this run (the connection lacks a permission); media went in by URL as in earlier runs, which works.
+
+**After refill:** LinkedIn 10/10 (through Jan 6), Instagram 10/10 (through Jan 3), YouTube 10/10 (through Dec 22).
+
+**Still unqueued:** LinkedIn 10 drafts (Jan 8–29 — content ends Jan 29). Instagram 12 Reels (Jan 6–31 — content ends Jan 31,
+plus 5 backlog clips). YouTube 16 Shorts (Dec 23 – Jan 7 — **content ends Jan 7**; at 7 a week the last ones queue on Dec 27).
+Next: LinkedIn `obj-20-remote-nobody-joins` (Jan 8, card), Instagram `26_Jan01_Fri_LatPulldown` (Jan 6), YouTube `71_12-23_R10a_knee_hug_quad` (Dec 23).
+
+**Trial reels (week 4):** no week-2 trial (T03A–T04B) appears in Buffer's Instagram data and no Insights screenshots came in,
+so all four are logged `not posted` (T04B was due under an hour before the check; recheck Dec 20). Nothing scored in three weeks.
+Jan 1 Correction slot went out with fallback C01. Metrics snapshot `content/reels/trials/data/ig-posts-2026-12-13.json`.
+Built the Dec 21 kit (`content/reels/trials/batches/2026-12-21.md`, T07A–T08B pinned to commit `cab384a`): length test,
+full clip vs tight cut on two pad-work corrections. `scripts/make_trial.sh` gained an optional `HOOK_Y` to keep hooks off faces.

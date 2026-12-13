@@ -831,7 +831,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Do you meal prep?
 
-## 2026-12-16 — ready — 64_12-16_V11_flow.mp4
+## 2026-12-16 — scheduled — 64_12-16_V11_flow.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debbacc218f1d9776be01.
 
 Buffer dueAt: 2026-12-17T01:00:00+08:00
 Playlist: Sunday Reset
@@ -844,7 +846,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Morning or night mobility?
 
-## 2026-12-17 — ready — 65_12-17_B13_street_pads.mp4
+## 2026-12-17 — scheduled — 65_12-17_B13_street_pads.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debce2efac0defce9c743.
 
 Buffer dueAt: 2026-12-18T01:00:00+08:00
 Playlist: On the Pads
@@ -857,7 +861,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Where's the weirdest place you've trained?
 
-## 2026-12-18 — ready — 66_12-18_V13_core_book.mp4
+## 2026-12-18 — scheduled — 66_12-18_V13_core_book.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debcf74fb13340922d9c9.
 
 Buffer dueAt: 2026-12-19T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -875,7 +881,9 @@ Pinned comment: How long did you last?
 Clip numbers (R##) match `content/reels/batch-2026-11-12.md`. Single-move clips are used whole; #4, #7, #10 and #14 are split into parts.
 Batch 3 video URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/<file>  (use this commit for every batch-3 file below).
 
-## 2026-12-19 — ready — 67_12-19_R11_lat_pulldown.mp4
+## 2026-12-19 — scheduled — 67_12-19_R11_lat_pulldown.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debd0cc218f1d9776c36b.
 
 Buffer dueAt: 2026-12-20T01:00:00+08:00
 Playlist: Coach's Correction
@@ -888,7 +896,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Front or behind the neck? Be honest.
 
-## 2026-12-20 — ready — 68_12-20_R01_ankle_rolls.mp4
+## 2026-12-20 — scheduled — 68_12-20_R01_ankle_rolls.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debd057640054284a4216.
 
 Buffer dueAt: 2026-12-21T01:00:00+08:00
 Playlist: Sunday Reset
@@ -901,7 +911,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: When did you last do anything for your ankles?
 
-## 2026-12-21 — ready — 69_12-21_R14a_flutter_kicks.mp4
+## 2026-12-21 — scheduled — 69_12-21_R14a_flutter_kicks.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debd157640054284a4218.
 
 Buffer dueAt: 2026-12-22T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -914,7 +926,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How long can you go without your back lifting?
 
-## 2026-12-22 — ready — 70_12-22_R12_cable_row.mp4
+## 2026-12-22 — scheduled — 70_12-22_R12_cable_row.mp4
+
+Queued 2026-12-13 as planned. Buffer ID 6b1debd257640054284a421a.
 
 Buffer dueAt: 2026-12-23T01:00:00+08:00
 Playlist: Coach's Correction
