@@ -357,7 +357,8 @@ Send this to someone who boxes. 🥊 Want me to coach you 1:1? 90-Day VIP coachi
 
 ## Jan 3 — scheduled — cut/27_ankle_rolls_cut.mp4
 
-> Re-cut 18s from 61.8s, hook burned in over the cold open: “STIFF ANKLES? / FIX THEM LYING DOWN.”. Original kept at `content/reels/27_Jan03_Sun_AnkleRolls.mp4`.
+> Re-cut 18s from 61.8s, hook burned in over the cold open: “STIFF ANKLES? / FIX THEM LYING DOWN.” Original kept at `content/reels/27_Jan03_Sun_AnkleRolls.mp4`.
+> Buffer post `6b1debeb57640054284a46ff` re-pinned 2026-12-14 to https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/27_ankle_rolls_cut.mp4 — Buffer confirms 18.0s. The other eight cuts are `ready`; pin them from this commit when queued.
 
 Queued 2026-12-13. Buffer ID 6b1debeb57640054284a46ff.
 
@@ -371,7 +372,7 @@ Do it tonight before bed. 🔖 Send it to someone who rolls their ankles.
 
 ## Jan 6 — ready — cut/26_lat_pulldown_cut.mp4
 
-> Re-cut 18s from 35.0s, hook burned in over the cold open: “BACK NOT GROWING? / STOP PULLING WITH ARMS.”. Original kept at `content/reels/26_Jan01_Fri_LatPulldown.mp4`.
+> Re-cut 18s from 35.0s, hook burned in over the cold open: “BACK NOT GROWING? / STOP PULLING WITH ARMS.” Original kept at `content/reels/26_Jan01_Fri_LatPulldown.mp4`.
 
 New year, same rule: pull the bar to your chest, not behind your neck.
 
@@ -401,7 +402,7 @@ Save this for your next session and send it to your sparring partner. 🔖 Want 
 
 ## Jan 10 — ready — cut/30_reclined_pigeon_cut.mp4
 
-> Re-cut 18s from 45.6s, hook burned in over the cold open: “HIPS TIGHT FROM SITTING?”. Original kept at `content/reels/30_Jan10_Sun_ReclinedPigeon.mp4`.
+> Re-cut 18s from 45.6s, hook burned in over the cold open: “HIPS TIGHT FROM SITTING?” Original kept at `content/reels/30_Jan10_Sun_ReclinedPigeon.mp4`.
 
 Tight hips? This is pigeon pose without the knee pressure.
 
@@ -413,7 +414,7 @@ Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. �
 
 ## Jan 13 — ready — cut/29_cable_row_cut.mp4
 
-> Re-cut 18s from 29.5s, hook burned in over the cold open: “ROWING WITH YOUR ARMS? / THAT’S THE MISTAKE.”. Original kept at `content/reels/29_Jan08_Fri_CableRow.mp4`.
+> Re-cut 18s from 29.5s, hook burned in over the cold open: “ROWING WITH YOUR ARMS? / THAT’S THE MISTAKE.” Original kept at `content/reels/29_Jan08_Fri_CableRow.mp4`.
 
 If your body rocks on the row, your back isn't doing the work.
 
@@ -443,7 +444,7 @@ Save this for leg day. 🔖 Do lunges bother your knees? 👇 Want your form coa
 
 ## Jan 17 — ready — cut/33_neck_mobility_cut.mp4
 
-> Re-cut 20s from 77.2s, hook burned in over the cold open: “NECK STIFF BY 3PM?”. Original kept at `content/reels/33_Jan17_Sun_NeckMobility.mp4`.
+> Re-cut 20s from 77.2s, hook burned in over the cold open: “NECK STIFF BY 3PM?” Original kept at `content/reels/33_Jan17_Sun_NeckMobility.mp4`.
 
 Desk neck? Two minutes, standing.
 
@@ -455,7 +456,7 @@ Chin down, then look up. Turn left, turn right. Ear to shoulder, both sides. Go 
 
 ## Jan 20 — ready — cut/28_core_combo_cut.mp4
 
-> Re-cut 20s from 49.6s, hook burned in over the cold open: “ABS NOT BURNING? / SWITCH MID-SET.”. Original kept at `content/reels/28_Jan06_Wed_CoreCombo.mp4`.
+> Re-cut 20s from 49.6s, hook burned in over the cold open: “ABS NOT BURNING? / SWITCH MID-SET.” Original kept at `content/reels/28_Jan06_Wed_CoreCombo.mp4`.
 
 Flutter kicks + bicycle crunches. Pick your version.
 
@@ -486,7 +487,7 @@ Send this to someone who boxes. 🥊 Want me to coach you 1:1? 90-Day VIP coachi
 
 ## Jan 24 — ready — cut/36_knee_twist_cut.mp4
 
-> Re-cut 18s from 65.8s, hook burned in over the cold open: “LOWER BACK TIGHT? / DO THIS BEFORE BED.”. Original kept at `content/reels/36_Jan24_Sun_KneeTwist.mp4`.
+> Re-cut 18s from 65.8s, hook burned in over the cold open: “LOWER BACK TIGHT? / DO THIS BEFORE BED.” Original kept at `content/reels/36_Jan24_Sun_KneeTwist.mp4`.
 
 The low-back reset you can do on the floor.
 
@@ -498,7 +499,7 @@ Hold 30–60 seconds, or move in and out for 10 reps. Switch sides. 🔖 Where d
 
 ## Jan 27 — ready — cut/32_hip_flexor_cut.mp4
 
-> Re-cut 18s from 29.6s, hook burned in over the cold open: “SITTING ALL DAY? / YOUR HIPS NEED THIS.”. Original kept at `content/reels/32_Jan15_Fri_HipFlexor.mp4`.
+> Re-cut 18s from 29.6s, hook burned in over the cold open: “SITTING ALL DAY? / YOUR HIPS NEED THIS.” Original kept at `content/reels/32_Jan15_Fri_HipFlexor.mp4`.
 
 Most people do this hip flexor stretch and feel nothing. Here's the fix.
 
@@ -528,7 +529,7 @@ Save this for your next pad session. 🔖 Want me to coach you 1:1? 90-Day VIP c
 
 ## Jan 31 — ready — cut/39_neck_stretch_cut.mp4
 
-> Re-cut 20s from 56.0s, hook burned in over the cold open: “SLEPT ON IT WRONG?”. Original kept at `content/reels/39_Jan31_Sun_NeckStretch.mp4`.
+> Re-cut 20s from 56.0s, hook burned in over the cold open: “SLEPT ON IT WRONG?” Original kept at `content/reels/39_Jan31_Sun_NeckStretch.mp4`.
 
 Neck and upper traps tight at the end of the week? Three stretches.
 
