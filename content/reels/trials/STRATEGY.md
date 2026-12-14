@@ -172,6 +172,53 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 4. **The Friday corrections carry the VIP coaching CTA.** They draw the most views from the
    right people, so they're the conversion post of the week.
 
+## Changes applied 2026-12-14 — January Reels brought to house standard
+
+The January batch (files 26–39, cut 2026-11-17) predates both the cold-open change and the
+length read. Audited every Reel still ahead of us and re-cut nine of them into
+`content/reels/cut/`. Originals are untouched.
+
+| Reel | Was | Now | Hook burned in |
+|---|---|---|---|
+| Jan 3 ankle rolls | 61.8s | 18s | STIFF ANKLES? / FIX THEM LYING DOWN. |
+| Jan 6 lat pulldown | 35.0s | 18s | BACK NOT GROWING? / STOP PULLING WITH ARMS. |
+| Jan 10 reclined pigeon | 45.6s | 18s | HIPS TIGHT FROM SITTING? |
+| Jan 13 cable row | 29.5s | 18s | ROWING WITH YOUR ARMS? / THAT'S THE MISTAKE. |
+| Jan 17 neck mobility | 77.2s | 20s | NECK STIFF BY 3PM? |
+| Jan 20 core combo | 49.6s | 20s | ABS NOT BURNING? / SWITCH MID-SET. |
+| Jan 24 knee twist | 65.8s | 18s | LOWER BACK TIGHT? / DO THIS BEFORE BED. |
+| Jan 27 hip flexor | 29.6s | 18s | SITTING ALL DAY? / YOUR HIPS NEED THIS. |
+| Jan 31 neck stretch | 56.0s | 20s | SLEPT ON IT WRONG? |
+
+**Three faults fixed, in order of how much they cost:**
+
+1. **No hook at all.** Every one of these opened on silent live action with nothing on screen.
+   The hooked Reels running since Dec 4 all carry a burned-in hook over the opening. The January
+   batch was the only lane still shipping without one.
+2. **Dead lead-in.** Most opened on an empty mat with Mike walking into frame and getting into
+   position — 3 to 4 seconds of nothing, against a median watch time of ~5s. Each cut now starts
+   on the first rep.
+3. **Length.** 30–77s clips where the median viewer leaves at 5s. These are single-move
+   demonstrations: the instruction lands in the first few reps and then repeats, so 18–20s loses
+   no information. Each cut ends mid-rep, which loops cleanly.
+
+**What the evidence does and doesn't support.** Faults 1 and 2 are straightforwardly wrong against
+the house standard, and fixing them costs nothing. Fault 3 is the softer call: "best Reels are
+17–22s" is confounded, because the short ones are also boxing corrections, and the Dec 13 read
+already warned that topic matters more than format (the Dec 11 squat fix had a pain hook and still
+got 527). The honest case for shortening is not that it lifts views, it is that a 77s clip delivers
+6% of itself before the median viewer leaves. **Do not read a January bump as proof the length
+test is settled** — the Dec 21 trial pair (T07/T08) is still the only clean read on length, and it
+is unscored.
+
+Hook wording follows the proven pain-question style ("ARMS NOT GROWING?"). That style has still
+never been confirmed by a scored trial — three weeks of trials have returned no data because the
+72h screenshots have not come in. These hooks are built on the main-lane read, not a trial result.
+
+**Not touched:** the long YouTube Shorts (several 30–65s, through Jan 7). Every number behind
+this change is Instagram. There is no YouTube retention data in the repo, and Shorts tolerate
+longer runtimes, so applying an Instagram read to them would be guessing.
+
 ## Mike's in-app growth habits (the parts no scheduler can do)
 
 These cost a few minutes and move the numbers the most:
