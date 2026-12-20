@@ -102,6 +102,28 @@ Snapshot: `data/ig-posts-2026-12-13.json` (Instagram, Nov 8 – Dec 13: 16 Buffe
   That is the case for this week's length test.
 - **Saves+shares still near zero** (Dec 6 0.82, Dec 9 0.20, Dec 11 0.0 per 100 views). The Jan 4 CTA test stays on the roadmap.
 
+### Weekly read — 2026-12-20
+
+Snapshot: `data/ig-posts-2026-12-20.json` (Instagram, Nov 15 – Dec 19: 15 Buffer Reels plus Mike's app posts).
+
+- **Trials: four weeks, still zero data.** No trial from weeks 2–3 (T04B rechecked, T05A/T05B due Dec 14–15) shows up.
+  Mike's app posts since Dec 13 are all Story-encoded videos with no caption: one a few minutes after each Buffer Reel
+  (story shares), plus a 9s one at 12:45 AM ET Dec 17 that matches no trial by caption or time. No screenshots came in.
+  T04B/T05A/T05B logged `not posted`; T06A/T06B are under 72h (score Dec 27). Running trial median: n/a (0 scored).
+  No winner, so the Jan 8 Correction slot was queued with its fallback (C02 get hit).
+  **The loop has produced nothing in four weeks.** Next run, if there is still no trial data, ask Mike directly whether
+  trials are being posted at all before building another batch the same way.
+- **Main-lane medians, last 35 days (15 Reels):** overall 691 views, median watch 5.6s.
+  Boxing and pads ~1,600 (581 / 1,260 / 1,931 / 1,981), Sunday Reset ~915 (659 / 691 / 915 / 1,176 / 1,251),
+  workouts and gym/bodyweight fixes ~655 (445 / 589 / 648 / 659 / 690 / 795).
+- **Boxing won again.** The Dec 18 double-end bag ("This bag hits back.", hooked cold open, 17s) hit 1,981 views and
+  7.5s average watch, the best Reel in the window and the second-best watch time since October. The Dec 16 45-second
+  plank challenge was the worst (445, 4.6s). Boxing now holds the top three Reels in the window, all with a short first line.
+- **The topic gap is about 2.5x on the main feed** (boxing ~1,600 vs gym/bodyweight ~655). That is the follower read.
+  The Dec 28 trials check whether non-followers agree, using the same hook pattern on both sides.
+- **Saves+shares still near zero** (Dec 13 0.14, Dec 16 0.0, Dec 18 0.05 per 100 views). The save/send ask in the
+  caption isn't moving it. The Jan 4 CTA test stays; if it shows nothing, try the ask burned in on screen at the end.
+
 ## The weekly loop
 
 **4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
@@ -153,7 +175,7 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 | Dec 7 | Hook wording, confirm | Built 2026-11-29 before week-1 results: same contrasts (pain question vs call-out, heavy bag; pain statement vs authority, punch-through) on two fresh bag clips never on IG. Kit: `batches/2026-12-07.md` |
 | Dec 14 | Opening | Built 2026-12-06: same words on screen in both variants; A = cold open with the hook burned in over movement, B = the original 2.2s dimmed title card. Clips: "get hit between punches" (07_S10) and "sloppy punches" (18_S18). Kit: `batches/2026-12-14.md`. Hook-wording result (Nov 30 / Dec 7) still pending screenshots, so these hooks reuse each clip's own title words to keep wording out of the test |
 | Dec 21 | Length | Built 2026-12-13: same cold open and hook in both; A = full clip, B = stops on the first payoff rep. Clips: "coaching on the pads" (45_B09, 24.8s vs 6.4s) and "chin down on the pads" (15_S15, 10.3s vs 7.0s). Kit: `batches/2026-12-21.md`. Hook wording (Nov 30 / Dec 7) and opening (Dec 14) still unscored: no screenshots |
-| Dec 28 | Topic | Boxing fix vs gym/mobility fix with the same hook style. Main-lane data already leans boxing (Dec 9/11 gym fixes 511/527 vs jab-cross 1,213); if no trial data arrives by Dec 27, keep this test but use two boxing-vs-gym pairs so the result can confirm or overturn the main-lane read |
+| Dec 28 | Topic | Built 2026-12-20, no trial data yet, so two boxing-vs-bodyweight pairs with the same pain-question pattern and the same caption: T09 "YOUR JAB / YOUR BURPEES FEEL SLOPPY?" (jab S03 vs burpee V08), T10 "NO PARTNER TO HOLD PADS? / NO WEIGHTS FOR SHOULDERS?" (wall pads B11 vs pike push-ups V03). Kit: `batches/2026-12-28.md`. Main lane already leans boxing ~2.5x; this checks non-followers |
 | Jan 4 | CTA | "Send this to…" vs "Save this for…" |
 | Jan 11+ | Audio | Original audio vs a trending sound added in the app |
 

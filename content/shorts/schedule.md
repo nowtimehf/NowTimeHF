@@ -846,7 +846,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Morning or night mobility?
 
-## 2026-12-17 — scheduled — 65_12-17_B13_street_pads.mp4
+## 2026-12-17 — sent late (Dec 18, 11:32 AM ET) — 65_12-17_B13_street_pads.mp4
+
+> Buffer hit YouTube's daily posting limit; this one went out a day late (checked 2026-12-20).
 
 Queued 2026-12-13 as planned. Buffer ID 6b1debce2efac0defce9c743.
 
@@ -861,7 +863,9 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Where's the weirdest place you've trained?
 
-## 2026-12-18 — scheduled — 66_12-18_V13_core_book.mp4
+## 2026-12-18 — scheduled (retrying Dec 23, 1:20 PM ET) — 66_12-18_V13_core_book.mp4
+
+> Failed with "The daily posting limit for this channel has been reached!" after the Dec 17 Short slipped into Dec 18. Buffer moved it to 2026-12-23 18:20 UTC and still shows it `scheduled` with that error (checked 2026-12-20). Buffer also nudged Dec 20/21/22 to 12:20/12:40/1:00 PM ET.
 
 Queued 2026-12-13 as planned. Buffer ID 6b1debcf74fb13340922d9c9.
 
@@ -941,9 +945,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Do you rock on your rows?
 
-## 2026-12-23 — ready — 71_12-23_R10a_knee_hug_quad.mp4
+## 2026-12-23 — scheduled (2026-12-24, moved +1 day) — 71_12-23_R10a_knee_hug_quad.mp4
 
-Buffer dueAt: 2026-12-24T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-24 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b27271fc7a6e541bdfe7f4c.
+
+Buffer dueAt: 2026-12-25T01:00:00+08:00
 Playlist: The 20-Minute Fix
 Title: Warm-Up Part 1: Knee Hug + Quad Pull
 Description:
@@ -954,9 +960,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Do you warm up or go straight in?
 
-## 2026-12-24 — ready — 72_12-24_R02_reclined_pigeon.mp4
+## 2026-12-24 — scheduled (2026-12-25, moved +1 day) — 72_12-24_R02_reclined_pigeon.mp4
 
-Buffer dueAt: 2026-12-25T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-25 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272720425e7504c46f6405.
+
+Buffer dueAt: 2026-12-26T01:00:00+08:00
 Playlist: Sunday Reset
 Title: Tight Hips? Pigeon Pose Without the Knee Pain
 Description:
@@ -967,9 +975,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Which hip is tighter, left or right?
 
-## 2026-12-25 — ready — 73_12-25_R14b_bicycle_crunch.mp4
+## 2026-12-25 — scheduled (2026-12-26, moved +1 day) — 73_12-25_R14b_bicycle_crunch.mp4
 
-Buffer dueAt: 2026-12-26T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-26 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272721ba690c34a10e61b8.
+
+Buffer dueAt: 2026-12-27T01:00:00+08:00
 Playlist: The 20-Minute Fix
 Title: Bicycle Crunches: Don't Yank Your Neck
 Description:
@@ -980,9 +990,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Merry Christmas. Earn the dessert. How many did you do?
 
-## 2026-12-26 — ready — 74_12-26_R09_hip_flexor.mp4
+## 2026-12-26 — scheduled (2026-12-27, moved +1 day) — 74_12-26_R09_hip_flexor.mp4
 
-Buffer dueAt: 2026-12-27T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-27 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272722c7a6e541bdfe7f55.
+
+Buffer dueAt: 2026-12-28T01:00:00+08:00
 Playlist: Coach's Correction
 Title: Hip Flexor Stretch: Feel Nothing? Do This
 Description:
@@ -993,9 +1005,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Did you feel the difference with the glute squeeze?
 
-## 2026-12-27 — ready — 75_12-27_R04_neck_mobility.mp4
+## 2026-12-27 — scheduled (2026-12-28, moved +1 day) — 75_12-27_R04_neck_mobility.mp4
 
-Buffer dueAt: 2026-12-28T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-28 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272723544619e160d22264.
+
+Buffer dueAt: 2026-12-29T01:00:00+08:00
 Playlist: Sunday Reset
 Title: Desk Neck? 2-Minute Standing Reset
 Description:
@@ -1006,9 +1020,11 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How many hours a day are you at a screen?
 
-## 2026-12-28 — ready — 76_12-28_R13_core_combo.mp4
+## 2026-12-28 — scheduled (2026-12-29, moved +1 day) — 76_12-28_R13_core_combo.mp4
 
-Buffer dueAt: 2026-12-29T01:00:00+08:00
+Queued 2026-12-20 for 2026-12-29 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272724c7a6e541bdfe7f56.
+
+Buffer dueAt: 2026-12-30T01:00:00+08:00
 Playlist: The 20-Minute Fix
 Title: Flutter Kicks + Bicycle Crunches Combo
 Description:

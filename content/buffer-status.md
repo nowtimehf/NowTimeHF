@@ -606,3 +606,49 @@ so all four are logged `not posted` (T04B was due under an hour before the check
 Jan 1 Correction slot went out with fallback C01. Metrics snapshot `content/reels/trials/data/ig-posts-2026-12-13.json`.
 Built the Dec 21 kit (`content/reels/trials/batches/2026-12-21.md`, T07A–T08B pinned to commit `cab384a`): length test,
 full clip vs tight cut on two pad-work corrections. `scripts/make_trial.sh` gained an optional `HOOK_Y` to keep hooks off faces.
+
+## Weekly refill — 2026-12-20
+
+Before refill: LinkedIn 7/10, Instagram 7/10, YouTube 4/10 (posts through Jan 6).
+LinkedIn and Instagram: everything due Dec 13–19 sent on time, no errors.
+**YouTube hit a daily posting limit.** The Dec 17 Short (`65_street_pads`) went out a day late (Dec 18, 11:32 AM ET);
+the Dec 18 Short (`66_core_book`, 6b1debcf74fb13340922d9c9) then failed with "The daily posting limit for this channel has been
+reached!" and Buffer moved it to Dec 23, 1:20 PM ET, where it still shows `scheduled` with that error. Buffer also nudged the
+Dec 20/21/22 Shorts to 12:20/12:40/1:00 PM ET. The Dec 19 Short went out on time. This run continued the day after Dec 23,
+so no day has two Shorts. If the Dec 23 retry fails again, reconnecting the YouTube channel in Buffer is the first thing to try.
+Mike's direct Instagram posts this week were Story-encoded videos (Story shares of the Reels) and a LinkedIn post Dec 12 (free burnout
+cost estimate link); none use Buffer slots.
+
+**Queued this run** (LinkedIn cards pinned to `0df1d1b`; January Reel cuts to `3a65815`; Shorts to batch-3 `d5fafdf`):
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2027-01-08 Fri 9:15 AM | LinkedIn | `obj-20-remote-nobody-joins-linkedin.md` + `card-20-remote-nobody-joins.png` | 6b2726e2544619e160d21b5c |
+| 2027-01-11 Mon 9:15 AM | LinkedIn | `jan-vendor-questions-linkedin.md` + `stat-04-eight-percent.png` | 6b2726eccdca2b4c2a4d4a6d |
+| 2027-01-13 Wed 9:15 AM | LinkedIn | `obj-21-cant-force-linkedin.md` + `card-21-cant-force.png` | 6b2726ec8853afb10bf97f92 |
+| 2027-01-06 Wed 8:15 AM | Instagram | `cut/26_lat_pulldown_cut.mp4` (Reel, shared to feed, 18s) | 6b2726f9425e7504c46f60d5 |
+| 2027-01-08 Fri 8:15 AM | Instagram | Correction slot, fallback `C02_get_hit.mp4` (no trial winner) | 6b2726fa544619e160d21c87 |
+| 2027-01-10 Sun 8:15 AM | Instagram | `cut/30_reclined_pigeon_cut.mp4` (Reel, shared to feed, 18s) | 6b2726facdca2b4c2a4d4dd5 |
+| 2026-12-24 Thu 12:00 PM | YouTube | `71_12-23_R10a_knee_hug_quad` Warm-Up Part 1: Knee Hug + Quad Pull | 6b27271fc7a6e541bdfe7f4c |
+| 2026-12-25 Fri 12:00 PM | YouTube | `72_12-24_R02_reclined_pigeon` Tight Hips? Pigeon Pose Without the Knee Pain | 6b272720425e7504c46f6405 |
+| 2026-12-26 Sat 12:00 PM | YouTube | `73_12-25_R14b_bicycle_crunch` Bicycle Crunches: Don't Yank Your Neck | 6b272721ba690c34a10e61b8 |
+| 2026-12-27 Sun 12:00 PM | YouTube | `74_12-26_R09_hip_flexor` Hip Flexor Stretch: Feel Nothing? Do This | 6b272722c7a6e541bdfe7f55 |
+| 2026-12-28 Mon 12:00 PM | YouTube | `75_12-27_R04_neck_mobility` Desk Neck? 2-Minute Standing Reset | 6b272723544619e160d22264 |
+| 2026-12-29 Tue 12:00 PM | YouTube | `76_12-28_R13_core_combo` Flutter Kicks + Bicycle Crunches Combo | 6b272724c7a6e541bdfe7f56 |
+
+All 12 accepted as `scheduled`. LinkedIn and Instagram on their planned dates. **YouTube Shorts each moved one day later**
+(planned Dec 23–28, now Dec 24–29) because the Dec 18 Short occupies Dec 23. The bicycle-crunch Short's pinned comment
+("Merry Christmas. Earn the dessert.") now lands Dec 26, so Mike may want to drop the "Merry Christmas" when he pins it.
+All times -05:00 (EST).
+
+**After refill:** LinkedIn 10/10 (through Jan 13), Instagram 10/10 (through Jan 10), YouTube 10/10 (through Dec 29).
+
+**Still unqueued:** LinkedIn 7 drafts (Jan 15–29 — content ends Jan 29). Instagram 9 Reels (Jan 13–31 — content ends Jan 31,
+plus 5 backlog clips). YouTube 10 Shorts (now Dec 30 – Jan 8 — **content ends Jan 8**; the last ones queue on Jan 3).
+Next: LinkedIn `jan-42-percent` (Jan 15), Instagram `cut/29_cable_row_cut` (Jan 13), YouTube `77_12-29_R10b_lunge_twist` (Dec 30).
+
+**Trial reels (week 5):** four weeks without a single trial in Buffer's data or a screenshot. T04B rechecked, T05A/T05B logged
+`not posted`; T06A/T06B under 72h (score Dec 27). Jan 8 Correction slot went out with fallback C02. Metrics snapshot
+`content/reels/trials/data/ig-posts-2026-12-20.json`. Main lane: Dec 18 double-end bag 1,981 views / 7.5s watch, best in the window.
+Built the Dec 28 kit (`content/reels/trials/batches/2026-12-28.md`, T09A–T10B pinned to commit `a6ebdd8`): topic test,
+boxing vs bodyweight fix with the same pain-question hook pattern and the same caption.

@@ -370,7 +370,9 @@ Do it tonight before bed. 🔖 Send it to someone who rolls their ankles.
 
 #AnkleMobility #SundayReset #NowTimeFitness
 
-## Jan 6 — ready — cut/26_lat_pulldown_cut.mp4
+## Jan 6 — scheduled — cut/26_lat_pulldown_cut.mp4
+
+Queued 2026-12-20, pinned to https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/26_lat_pulldown_cut.mp4 (Buffer confirms 18.0s). Buffer ID 6b2726f9425e7504c46f60d5.
 
 > Re-cut 18s from 35.0s, hook burned in over the cold open: “BACK NOT GROWING? / STOP PULLING WITH ARMS.” Original kept at `content/reels/26_Jan01_Fri_LatPulldown.mp4`.
 
@@ -384,7 +386,9 @@ Save this for back day and send it to your gym partner. 🔖
 
 #LatPulldown #BackWorkout #NowTimeFitness
 
-## Jan 8 — ready — Correction slot — fallback C02_get_hit.mp4
+## Jan 8 — scheduled — Correction slot — fallback C02_get_hit.mp4
+
+Queued 2026-12-20 with the fallback: still no scored trial (four weeks without Insights data), so no winner. Buffer ID 6b2726fa544619e160d21c87.
 
 Correction slot: the weekly refill puts the newest trial-reel winner here if one is 7+ days past its trial
 (file in content/reels/trials/ at its pinned commit, trial caption with the winning hook as line 1).
@@ -400,7 +404,9 @@ Save this for your next session and send it to your sparring partner. 🔖 Want 
 
 #BoxingTips #BoxingDefense #NowTimeFitness
 
-## Jan 10 — ready — cut/30_reclined_pigeon_cut.mp4
+## Jan 10 — scheduled — cut/30_reclined_pigeon_cut.mp4
+
+Queued 2026-12-20, pinned to https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/30_reclined_pigeon_cut.mp4 (Buffer confirms 18.0s). Buffer ID 6b2726facdca2b4c2a4d4dd5.
 
 > Re-cut 18s from 45.6s, hook burned in over the cold open: “HIPS TIGHT FROM SITTING?” Original kept at `content/reels/30_Jan10_Sun_ReclinedPigeon.mp4`.
 
