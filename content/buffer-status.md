@@ -702,3 +702,8 @@ carry the heavy-bag hooked Reel and two new pad-work cuts (`content/reels/cut/36
 **Trial reels: why none ever posted.** The kits relied on Mike posting each trial by hand in the app, and he wasn't sure
 how. Buffer can now schedule trial reels (`trialReelGraduationStrategy: manual`). Scheduling T09A that way was blocked
 pending Mike's go-ahead; nothing was scheduled. Details in `content/reels/trials/STRATEGY.md`.
+
+**2026-12-24 — trials now go through Buffer (Mike approved).** T09A Mon Dec 28 7:00 PM ET (6b2c886119ced2050a8970e3) and
+T09B Tue Dec 29 7:00 PM ET (6b2c8868b187c1e57c936e79) scheduled as Instagram trial reels with `trialReelGraduationStrategy:
+manual`; Buffer confirmed it. Instagram is at 10/10. One-off checks in this session: Dec 25 schedules T10A, Dec 27 schedules T10B,
+and Mike gets a push after each trial posts (Dec 28, 29, 31, Jan 2).

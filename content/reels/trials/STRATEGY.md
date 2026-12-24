@@ -27,8 +27,9 @@ happened, which is why four weeks produced zero data. What's true now:
 - **Cost:** each trial uses one of Instagram's 10 free-plan Buffer slots while it waits.
 - **Where to check:** Profile > Reels > "Trial reels" card; tap one > View insights (views, likes, comments, shares,
   watch time). Insights appear within about 24 hours. Trials don't appear on the grid.
-- **Status:** scheduling T09A through Buffer on 2026-12-24 was blocked pending Mike's go-ahead. Once he approves,
-  the refill schedules each week's 4 trials itself (7:00 PM ET, `manual`), and they come back through Buffer metrics
+- **Status:** Mike approved on 2026-12-24. T09A (6b2c886119ced2050a8970e3) and T09B (6b2c8868b187c1e57c936e79) are
+  scheduled in Buffer as `manual` trials; Buffer confirmed the setting. T10A/T10B go in as slots free (Dec 25, Dec 27).
+  From now on the refill schedules each week's 4 trials itself (7:00 PM ET, `manual`), and they come back through Buffer metrics
   for scoring, so no screenshots are needed.
 
 **Graduation: leave trials in trial. Never press "Share to followers".** A winner comes back later
