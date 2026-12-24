@@ -652,3 +652,34 @@ Next: LinkedIn `jan-42-percent` (Jan 15), Instagram `cut/29_cable_row_cut` (Jan 
 `content/reels/trials/data/ig-posts-2026-12-20.json`. Main lane: Dec 18 double-end bag 1,981 views / 7.5s watch, best in the window.
 Built the Dec 28 kit (`content/reels/trials/batches/2026-12-28.md`, T09A–T10B pinned to commit `a6ebdd8`): topic test,
 boxing vs bodyweight fix with the same pain-question hook pattern and the same caption.
+
+## 2026-12-24 — Growth pass (Mike: improve all posts, follow trends and industry leaders, no further approval needed)
+
+Checked first: the Dec 18 YouTube Short went out on its Dec 23 retry (1:20 PM ET). Buffer then spaced the Dec 25–30 Shorts
+more than 24h apart on its own (12:00 → 1:40 PM ET, 20 minutes later each day); the refill task now schedules that way.
+
+Rules and evidence: `content/growth/PLAYBOOK.md`. Metric snapshots: `content/analytics/yt-posts-2026-12-24.json`,
+`content/analytics/li-posts-2026-12-24.json`. Headline: the Dec 2 LinkedIn post reached 533,443 impressions; text-only posts
+beat image-card posts on every measure (no card post above 117 impressions).
+
+Edits made in Buffer (all still `scheduled`, same dates):
+
+| Post | Channel | Change |
+|---|---|---|
+| Dec 28 resolutions (6b14b1b96f7991d6c5fae381) | LinkedIn | 4 → 2 hashtags |
+| Dec 30 Pilot Sprint (6b14b1b91835e1e9e900a638) | LinkedIn | Opener "Last post of the year, so I'll keep it direct." → "You shouldn't sign a year with any wellness vendor. Including me."; offer, price and CTA unchanged; 2 hashtags |
+| Jan 1 Now Time meaning (6b1debec57640054284a4700) | LinkedIn | Card removed (text-only); 2 hashtags |
+| Jan 4 (6b1debedbee0e9daaeaf6456) | LinkedIn | Rewritten as the follow-up to the Dec 2 viral post (keeps the after-Q1 backfill argument); card removed |
+| Jan 6 76% (6b1debedcc218f1d9776ce9d) | LinkedIn | Card removed; 2 hashtags |
+| Jan 8 remote (6b2726e2544619e160d21b5c) | LinkedIn | Card removed; 2 hashtags |
+| Jan 11 vendor questions (6b2726eccdca2b4c2a4d4a6d) | LinkedIn | Card removed; 2 hashtags |
+| Jan 13 can't force (6b2726ec8853afb10bf97f92) | LinkedIn | Card removed; 2 hashtags |
+| Jan 6 lat pulldown (6b2726f9425e7504c46f60d5) | Instagram | Line 1 → "Back not growing? Your arms are doing the pulling." (matches the burned-in hook) |
+| Jan 10 pigeon (6b2726facdca2b4c2a4d4dd5) | Instagram | Line 1 → "Hips tight from sitting? Try pigeon pose without the knee pressure."; send ask → "someone who sits all day" |
+| Dec 25 knee hug (6b27271fc7a6e541bdfe7f4c) | YouTube | Title → "Do This Before Every Workout (Knee Hug + Quad Pull)" |
+| Dec 26 pigeon (6b272720425e7504c46f6405) | YouTube | 45.6s → 18s hooked cut; title → "Hips Tight From Sitting? Pigeon Pose Without the Knee Pain" |
+| Dec 28 hip flexor (6b272722c7a6e541bdfe7f55) | YouTube | 29.6s → 18s hooked cut; title → "Sitting All Day? Your Hip Flexors Need This Stretch" |
+| Dec 29 neck (6b272723544619e160d22264) | YouTube | 51s → 20s hooked cut; title → "Neck Stiff by 3PM? Do This Desk Reset" |
+| Dec 30 core combo (6b272724c7a6e541bdfe7f56) | YouTube | 49.6s → 20s hooked cut; title → "Abs Not Burning? Switch Mid-Set (Flutter Kicks + Bicycles)" |
+
+Left alone: the Dec 25–Jan 3 Instagram Reels (hooks already match the playbook) and the Dec 27 YouTube bicycle-crunch Short.

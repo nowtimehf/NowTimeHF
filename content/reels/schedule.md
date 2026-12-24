@@ -376,9 +376,9 @@ Queued 2026-12-20, pinned to https://raw.githubusercontent.com/nowtimehf/NowTime
 
 > Re-cut 18s from 35.0s, hook burned in over the cold open: “BACK NOT GROWING? / STOP PULLING WITH ARMS.” Original kept at `content/reels/26_Jan01_Fri_LatPulldown.mp4`.
 
-New year, same rule: pull the bar to your chest, not behind your neck.
+Back not growing? Your arms are doing the pulling.
 
-Grip just wider than your shoulders. Chest up, lean back slightly, and drive your elbows down to your sides. Control it on the way up.
+Pull the bar to your chest, not behind your neck. Grip just wider than your shoulders. Chest up, lean back slightly, and drive your elbows down to your sides. Control it on the way up.
 
 10–15 reps, 3 sets.
 
@@ -410,11 +410,11 @@ Queued 2026-12-20, pinned to https://raw.githubusercontent.com/nowtimehf/NowTime
 
 > Re-cut 18s from 45.6s, hook burned in over the cold open: “HIPS TIGHT FROM SITTING?” Original kept at `content/reels/30_Jan10_Sun_ReclinedPigeon.mp4`.
 
-Tight hips? This is pigeon pose without the knee pressure.
+Hips tight from sitting? Try pigeon pose without the knee pressure.
 
 On your back, cross one ankle over the opposite knee. Lace your hands behind the bottom thigh and pull it toward your chest. Head and shoulders stay down.
 
-Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. 🔖 Send this to someone with tight hips.
+Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. 🔖 Send this to someone who sits all day.
 
 #HipMobility #SundayReset #NowTimeFitness
 

@@ -863,7 +863,7 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Where's the weirdest place you've trained?
 
-## 2026-12-18 — scheduled (retrying Dec 23, 1:20 PM ET) — 66_12-18_V13_core_book.mp4
+## 2026-12-18 — sent late (Dec 23, 1:20 PM ET) — 66_12-18_V13_core_book.mp4
 
 > Failed with "The daily posting limit for this channel has been reached!" after the Dec 17 Short slipped into Dec 18. Buffer moved it to 2026-12-23 18:20 UTC and still shows it `scheduled` with that error (checked 2026-12-20). Buffer also nudged Dec 20/21/22 to 12:20/12:40/1:00 PM ET.
 
@@ -948,10 +948,11 @@ Pinned comment: Do you rock on your rows?
 ## 2026-12-23 — scheduled (2026-12-24, moved +1 day) — 71_12-23_R10a_knee_hug_quad.mp4
 
 Queued 2026-12-20 for 2026-12-24 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b27271fc7a6e541bdfe7f4c.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-25 12:00 PM ET. Title was "Warm-Up Part 1: Knee Hug + Quad Pull".
 
 Buffer dueAt: 2026-12-25T01:00:00+08:00
 Playlist: The 20-Minute Fix
-Title: Warm-Up Part 1: Knee Hug + Quad Pull
+Title: Do This Before Every Workout (Knee Hug + Quad Pull)
 Description:
 
 Hug one knee to your chest, then pull the heel to your glute. Stand tall. 10 each side.
@@ -963,10 +964,11 @@ Pinned comment: Do you warm up or go straight in?
 ## 2026-12-24 — scheduled (2026-12-25, moved +1 day) — 72_12-24_R02_reclined_pigeon.mp4
 
 Queued 2026-12-20 for 2026-12-25 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272720425e7504c46f6405.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-26 12:20 PM ET. Video swapped to the hooked cut/30_reclined_pigeon_cut.mp4 (18s) at https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/30_reclined_pigeon_cut.mp4 (growth pass, see content/growth/PLAYBOOK.md). Title was "Tight Hips? Pigeon Pose Without the Knee Pain".
 
 Buffer dueAt: 2026-12-26T01:00:00+08:00
 Playlist: Sunday Reset
-Title: Tight Hips? Pigeon Pose Without the Knee Pain
+Title: Hips Tight From Sitting? Pigeon Pose Without the Knee Pain
 Description:
 
 Ankle over the opposite knee, hands behind the bottom thigh, pull it in. Hold 30–60 seconds or do 10 reps.
@@ -978,6 +980,7 @@ Pinned comment: Which hip is tighter, left or right?
 ## 2026-12-25 — scheduled (2026-12-26, moved +1 day) — 73_12-25_R14b_bicycle_crunch.mp4
 
 Queued 2026-12-20 for 2026-12-26 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272721ba690c34a10e61b8.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-27 12:40 PM ET.
 
 Buffer dueAt: 2026-12-27T01:00:00+08:00
 Playlist: The 20-Minute Fix
@@ -993,10 +996,11 @@ Pinned comment: Merry Christmas. Earn the dessert. How many did you do?
 ## 2026-12-26 — scheduled (2026-12-27, moved +1 day) — 74_12-26_R09_hip_flexor.mp4
 
 Queued 2026-12-20 for 2026-12-27 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272722c7a6e541bdfe7f55.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-28 1:00 PM ET. Video swapped to the hooked cut/32_hip_flexor_cut.mp4 (18s) at https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/32_hip_flexor_cut.mp4 (growth pass, see content/growth/PLAYBOOK.md). Title was "Hip Flexor Stretch: Feel Nothing? Do This".
 
 Buffer dueAt: 2026-12-28T01:00:00+08:00
 Playlist: Coach's Correction
-Title: Hip Flexor Stretch: Feel Nothing? Do This
+Title: Sitting All Day? Your Hip Flexors Need This Stretch
 Description:
 
 Back knee down, tuck the pelvis, squeeze that glute, then reach the same arm up and over. 30 seconds each side.
@@ -1008,10 +1012,11 @@ Pinned comment: Did you feel the difference with the glute squeeze?
 ## 2026-12-27 — scheduled (2026-12-28, moved +1 day) — 75_12-27_R04_neck_mobility.mp4
 
 Queued 2026-12-20 for 2026-12-28 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272723544619e160d22264.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-29 1:20 PM ET. Video swapped to the hooked cut/33_neck_mobility_cut.mp4 (20s) at https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/33_neck_mobility_cut.mp4 (growth pass, see content/growth/PLAYBOOK.md). Title was "Desk Neck? 2-Minute Standing Reset".
 
 Buffer dueAt: 2026-12-29T01:00:00+08:00
 Playlist: Sunday Reset
-Title: Desk Neck? 2-Minute Standing Reset
+Title: Neck Stiff by 3PM? Do This Desk Reset
 Description:
 
 Chin down and up, turn left and right, ear to shoulder. Slow, shoulders down. 10 each direction.
@@ -1023,10 +1028,11 @@ Pinned comment: How many hours a day are you at a screen?
 ## 2026-12-28 — scheduled (2026-12-29, moved +1 day) — 76_12-28_R13_core_combo.mp4
 
 Queued 2026-12-20 for 2026-12-29 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272724c7a6e541bdfe7f56.
+> 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-30 1:40 PM ET. Video swapped to the hooked cut/28_core_combo_cut.mp4 (20s) at https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/28_core_combo_cut.mp4 (growth pass, see content/growth/PLAYBOOK.md). Title was "Flutter Kicks + Bicycle Crunches Combo".
 
 Buffer dueAt: 2026-12-30T01:00:00+08:00
 Playlist: The 20-Minute Fix
-Title: Flutter Kicks + Bicycle Crunches Combo
+Title: Abs Not Burning? Switch Mid-Set (Flutter Kicks + Bicycles)
 Description:
 
 Switch every 10 seconds for 4 rounds, or ladder 10-8-6-4-2 of each. Low back stays down.
