@@ -15,6 +15,22 @@ trial reels (`trialReelGraduationStrategy`). The Buffer tool Claude uses doesn't
 and a test draft confirmed it isn't saved. So trials don't go through Buffer and don't use any of
 the 10 Buffer slots.
 
+**Update 2026-12-24 — why no trial has ever posted, and the fix.** Mike confirmed he wasn't sure how trials work and
+doesn't think any went out. They didn't: the weekly kits relied on him posting each one by hand in the app, and that never
+happened, which is why four weeks produced zero data. What's true now:
+- **Eligibility:** public professional (business or creator) account with 200+ followers, eligible for recommendations
+  (Settings > Account Status). `loganfit.mike` is a business account (Buffer: "Instagram Professional Account").
+- **Buffer can now schedule trials.** The create_post tool exposes `metadata.instagram.trialReelGraduationStrategy`
+  (`manual` = stays a trial until Mike shares it; `automatic` = Instagram shares it with followers if it performs).
+  Requirements: Reel, automatic scheduling, no collaborators. Publishing fails if the account is under the follower minimum.
+  Use `manual` only, so trials never reach followers (this file's graduation rule).
+- **Cost:** each trial uses one of Instagram's 10 free-plan Buffer slots while it waits.
+- **Where to check:** Profile > Reels > "Trial reels" card; tap one > View insights (views, likes, comments, shares,
+  watch time). Insights appear within about 24 hours. Trials don't appear on the grid.
+- **Status:** scheduling T09A through Buffer on 2026-12-24 was blocked pending Mike's go-ahead. Once he approves,
+  the refill schedules each week's 4 trials itself (7:00 PM ET, `manual`), and they come back through Buffer metrics
+  for scoring, so no screenshots are needed.
+
 **Graduation: leave trials in trial. Never press "Share to followers".** A winner comes back later
 as a fresh main-feed Reel through Buffer. The trial keeps finding non-followers, and followers get
 a new post instead of a reshare. Several 2026 practitioner guides recommend this (Marberry, Mindwand).

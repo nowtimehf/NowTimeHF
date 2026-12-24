@@ -418,19 +418,19 @@ Hold 30–60 seconds, or pull in and release for 10 reps. Then switch sides. �
 
 #HipMobility #SundayReset #NowTimeFitness
 
-## Jan 13 — ready — cut/29_cable_row_cut.mp4
+## Jan 13 — ready — hooked/56_heavy_bag_hook.mp4
 
-> Re-cut 18s from 29.5s, hook burned in over the cold open: “ROWING WITH YOUR ARMS? / THAT’S THE MISTAKE.” Original kept at `content/reels/29_Jan08_Fri_CableRow.mp4`.
+> Boxing Wednesday (changed 2026-12-24): Fridays median 1,260 views vs Wednesdays 668, and the difference is the boxing content. Hook already burned in: “STOP STANDING STILL ON THE BAG” (17.7s). Video URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/56_heavy_bag_hook.mp4 (the cable row Reel moved to the backlog).
 
-If your body rocks on the row, your back isn't doing the work.
+Standing still in front of the bag is how you get hit in a real fight.
 
-Sit tall, knees soft. Pull the handle to your lower ribs, elbows tight to your sides, and squeeze your shoulder blades together. Let it out slow.
+Stay in range: close enough to land, far enough to move. Throw, then step off the line. Never finish a combo standing where you started.
 
-10–15 reps, 3 sets. Torso stays still the whole time.
+Three rounds, two minutes each. Move after every punch.
 
-Save this for back day. 🔖 Does your torso rock on the row? Be honest 👇
+Send this to someone who trains on a heavy bag. 🥊
 
-#CableRow #BackWorkout #NowTimeFitness
+#HeavyBag #BoxingTips #NowTimeFitness
 
 ## Jan 15 — ready — Correction slot — fallback C03_lunges.mp4
 
@@ -460,20 +460,19 @@ Chin down, then look up. Turn left, turn right. Ear to shoulder, both sides. Go 
 
 #NeckMobility #SundayReset #NowTimeFitness
 
-## Jan 20 — ready — cut/28_core_combo_cut.mp4
+## Jan 20 — ready — cut/36_client_pads_cut.mp4
 
-> Re-cut 20s from 49.6s, hook burned in over the cold open: “ABS NOT BURNING? / SWITCH MID-SET.” Original kept at `content/reels/28_Jan06_Wed_CoreCombo.mp4`.
+> Boxing Wednesday (changed 2026-12-24). Cut 18s from `content/shorts/36_11-18_B10_client_pads.mp4`, cold open, hook “TIRED? / KEEP YOUR HANDS UP.” Video URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/173fca8c3229b23038be5b6786cd8e4ac0bb0e96/content/reels/cut/36_client_pads_cut.mp4 (the core combo Reel moved to the backlog).
 
-Flutter kicks + bicycle crunches. Pick your version.
+Your hands don't drop in round one. They drop in round three.
 
-Option 1: 10 seconds each, switch back and forth, 4 rounds.
-Option 2: Ladder. 10 flutter kicks, 10 bicycles, then 8 and 8, 6 and 6, all the way down to 2 and 2.
+That's where the work is. Every punch comes straight back to your chin, even when your shoulders are burning. Tired hands are where you get caught.
 
-Flutter kicks: hands under your hips, legs straight, low back pressed down. Bicycles: elbow to opposite knee, don't yank your neck.
+Next pad session, make your last punch as tight as your first.
 
-Which option are you taking? 👇 Save this for your next core day. 🔖
+Save this for your next round. 🔖 Who holds pads for you? 👇
 
-#CoreWorkout #AbsWorkout #NowTimeFitness
+#PadWork #Boxing #NowTimeFitness
 
 ## Jan 22 — ready — Correction slot — fallback C04_chin.mp4
 
@@ -503,19 +502,19 @@ Hold 30–60 seconds, or move in and out for 10 reps. Switch sides. 🔖 Where d
 
 #LowerBackStretch #SundayReset #NowTimeFitness
 
-## Jan 27 — ready — cut/32_hip_flexor_cut.mp4
+## Jan 27 — ready — cut/60_garage_pads_cut.mp4
 
-> Re-cut 18s from 29.6s, hook burned in over the cold open: “SITTING ALL DAY? / YOUR HIPS NEED THIS.” Original kept at `content/reels/32_Jan15_Fri_HipFlexor.mp4`.
+> Boxing Wednesday (changed 2026-12-24). Cut 17.8s from `content/shorts/60_12-12_B12_garage_pads.mp4`, cold open, hook “SNAP IT OUT. / SNAP IT BACK.” Video URL: https://raw.githubusercontent.com/nowtimehf/NowTimeHF/173fca8c3229b23038be5b6786cd8e4ac0bb0e96/content/reels/cut/60_garage_pads_cut.mp4 (the hip flexor Reel moved to the backlog).
 
-Most people do this hip flexor stretch and feel nothing. Here's the fix.
+Snap it out. Snap it back.
 
-Back knee down. Tuck your pelvis under and squeeze the glute on the kneeling side. That's where the stretch turns on. Then reach the same-side arm up and over.
+A punch isn't done when it lands. It's done when your hand is back at your face. Short exhale on every punch, and the return is as fast as the throw.
 
-Hold 30 seconds each side.
+No gym needed. Pads, a partner and a garage.
 
-Save this and try it tonight. 🔖 Did you feel the difference? 👇
+Send this to the person you'd train with. 🥊
 
-#HipFlexorStretch #Mobility #NowTimeFitness
+#PadWork #BoxingTraining #NowTimeFitness
 
 ## Jan 29 — ready — Correction slot — fallback C05_sloppy.mp4
 
@@ -544,6 +543,49 @@ Ear to shoulder, with your hand adding light pressure and the other hand behind 
 20–30 seconds each, both sides. Light pressure only. Never pull hard. 🔖 Send this to someone who carries stress in their shoulders.
 
 #NeckStretch #SundayReset #NowTimeFitness
+
+## Jan 13 — backlog (moved off Wednesday 2026-12-24; February candidate) — cut/29_cable_row_cut.mp4
+
+> Re-cut 18s from 29.5s, hook burned in over the cold open: “ROWING WITH YOUR ARMS? / THAT’S THE MISTAKE.” Original kept at `content/reels/29_Jan08_Fri_CableRow.mp4`.
+
+If your body rocks on the row, your back isn't doing the work.
+
+Sit tall, knees soft. Pull the handle to your lower ribs, elbows tight to your sides, and squeeze your shoulder blades together. Let it out slow.
+
+10–15 reps, 3 sets. Torso stays still the whole time.
+
+Save this for back day. 🔖 Does your torso rock on the row? Be honest 👇
+
+#CableRow #BackWorkout #NowTimeFitness
+
+## Jan 20 — backlog (moved off Wednesday 2026-12-24; February candidate) — cut/28_core_combo_cut.mp4
+
+> Re-cut 20s from 49.6s, hook burned in over the cold open: “ABS NOT BURNING? / SWITCH MID-SET.” Original kept at `content/reels/28_Jan06_Wed_CoreCombo.mp4`.
+
+Flutter kicks + bicycle crunches. Pick your version.
+
+Option 1: 10 seconds each, switch back and forth, 4 rounds.
+Option 2: Ladder. 10 flutter kicks, 10 bicycles, then 8 and 8, 6 and 6, all the way down to 2 and 2.
+
+Flutter kicks: hands under your hips, legs straight, low back pressed down. Bicycles: elbow to opposite knee, don't yank your neck.
+
+Which option are you taking? 👇 Save this for your next core day. 🔖
+
+#CoreWorkout #AbsWorkout #NowTimeFitness
+
+## Jan 27 — backlog (moved off Wednesday 2026-12-24; February candidate) — cut/32_hip_flexor_cut.mp4
+
+> Re-cut 18s from 29.6s, hook burned in over the cold open: “SITTING ALL DAY? / YOUR HIPS NEED THIS.” Original kept at `content/reels/32_Jan15_Fri_HipFlexor.mp4`.
+
+Most people do this hip flexor stretch and feel nothing. Here's the fix.
+
+Back knee down. Tuck your pelvis under and squeeze the glute on the kneeling side. That's where the stretch turns on. Then reach the same-side arm up and over.
+
+Hold 30 seconds each side.
+
+Save this and try it tonight. 🔖 Did you feel the difference? 👇
+
+#HipFlexorStretch #Mobility #NowTimeFitness
 
 ## Backlog — Nov 12 clips not scheduled (status `backlog`; use for February or swap in)
 

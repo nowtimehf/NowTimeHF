@@ -683,3 +683,22 @@ Edits made in Buffer (all still `scheduled`, same dates):
 | Dec 30 core combo (6b272724c7a6e541bdfe7f56) | YouTube | 49.6s → 20s hooked cut; title → "Abs Not Burning? Switch Mid-Set (Flutter Kicks + Bicycles)" |
 
 Left alone: the Dec 25–Jan 3 Instagram Reels (hooks already match the playbook) and the Dec 27 YouTube bicycle-crunch Short.
+
+## 2026-12-24 (later) — LinkedIn rewrite, boxing Wednesdays, trial reels diagnosis
+
+**LinkedIn, every post rewritten to the pattern of the Dec 2 (533K) and Dec 11 (28.6K) winners.** Pattern: a timely,
+counterintuitive opener about resignations or who really pays; the hidden mechanism; one sourced cost (SHRM 6–9 months,
+Gallup 63%/76%, Mind Share Partners 42%); "You can't X. You can Y."; three concrete actions; a question about people on
+the reader's team; 2 hashtags; text only. Edited in Buffer (same IDs, same dates): Dec 28, Dec 30, Jan 1, Jan 6, Jan 8,
+Jan 11, Jan 13 (Jan 4 was already the viral follow-up). Offers and prices unchanged. Repo drafts updated to match, January
+drafts Jan 15–29 rewritten (cards retired), and **6 new drafts added for Feb 1, 3, 5, 8, 10, 12** — LinkedIn content now
+runs to Feb 12.
+
+**Instagram, boxing Wednesdays.** Mike noticed Fridays get the most views. The data agrees (Fri median 1,260, Sun 1,062,
+Wed 668) and shows it is mostly the boxing content that runs on Fridays. The unqueued Jan 13, 20 and 27 Wednesday slots now
+carry the heavy-bag hooked Reel and two new pad-work cuts (`content/reels/cut/36_client_pads_cut.mp4`,
+`60_garage_pads_cut.mp4`, commit `173fca8`); the cable row, core combo and hip flexor Reels moved to the backlog.
+
+**Trial reels: why none ever posted.** The kits relied on Mike posting each trial by hand in the app, and he wasn't sure
+how. Buffer can now schedule trial reels (`trialReelGraduationStrategy: manual`). Scheduling T09A that way was blocked
+pending Mike's go-ahead; nothing was scheduled. Details in `content/reels/trials/STRATEGY.md`.

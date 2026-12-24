@@ -5,23 +5,28 @@ pillar: The Business Case
 scheduled: 2027-01-18
 created: 2026-11-17
 status: draft
-card: content/visuals/stat-05-sick-days.png
+card_retired: content/visuals/stat-05-sick-days.png
+rewritten: 2026-12-24 (viral pattern, text-only; see content/growth/PLAYBOOK.md)
 ---
 
-Today is "Blue Monday," the most depressing day of the year.
+Today is "Blue Monday," the most depressing day of the year. It's made up. The sick days aren't.
 
-It's made up. It started as a travel company's marketing campaign in 2005.
+Blue Monday started as a travel company's marketing campaign in 2005. You'll see a lot of wellness posts about it today anyway.
 
-You'll see a lot of wellness posts today anyway. Here's a more useful number.
+Here's the number worth your attention instead: burned-out employees are 63% more likely to take a sick day and 23% more likely to visit the ER. (Gallup)
 
-Burned-out employees are 63% more likely to take a sick day and 23% more likely to visit the ER. (Gallup)
+That isn't one bad Monday. It's every week, and almost none of it lands in HR's budget. The team covers the work. The manager absorbs the delay. The insurance renewal absorbs the rest, a year later.
 
-That isn't one bad Monday. It shows up every week in absences, coverage gaps, and, eventually, your insurance renewal.
+You don't need a Blue Monday webinar. You need to know where the absences are.
 
-So skip the Blue Monday webinar.
+Three things you can do today, for free:
 
-Pull last quarter's unplanned absences by team. If one team is out of line with the rest, that's your burnout map. It took ten minutes and cost nothing.
+Pull last quarter's unplanned absences by team.
+Find the team that's out of line with the rest. That's your burnout map.
+Ask that team's manager what changed, and when.
+
+It takes about ten minutes. It's the most useful thing anyone in HR will do on Blue Monday.
 
 Have you ever looked at absence data as a burnout signal?
 
-#Burnout #HRAnalytics #BenefitsStrategy
+#Burnout #HRLeadership

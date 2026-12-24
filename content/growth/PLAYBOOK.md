@@ -27,6 +27,12 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
 - Boxing and pad work ~1,600 median views vs mobility ~915 vs workouts/gym fixes ~655. Dec 18 double-end bag 1,981
   views, 7.5s watch. Short first lines win. Saves+shares still near zero. Details: `content/reels/trials/STRATEGY.md`.
 
+### Instagram by weekday (Oct 7 – Dec 18, 33 Buffer Reels) — Mike spotted this
+- Friday median 1,260 views, Sunday 1,062, Wednesday 668. Fridays carried the boxing Correction slot. Boxing Reels win on
+  any day (Sunday Oct 18 curls 3,295, Sunday Oct 25 get-hit 2,856), and non-boxing Fridays sat near 600. So it's mostly
+  topic, and Wednesday was the all-workout day. Change 2026-12-24: January Wednesdays (Jan 13, 20, 27) are now boxing
+  and pad work; the three gym Reels moved to the backlog. Next read: does Wednesday rise when it carries boxing?
+
 ### YouTube Shorts (Oct 14 – Dec 23, 70 Shorts)
 - **Top:** How to Punch Harder 1,392; pads round 1,195; wall pads (hooked) 1,094; get hit between punches 1,094;
   Stop Pulling the Bar Behind Your Neck 1,062; double-end bag 1,016; sloppy punches 995; jab 894.
@@ -97,6 +103,10 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
   the Jan 4 slot into a follow-up to the Dec 2 viral post. Instagram: Jan 6 and Jan 10 first lines now match their
   burned-in hooks. YouTube: Dec 26/28/29/30 Shorts swapped from 30–51s originals to the 18–20s hooked cuts with
   pain-plus-fix titles; Dec 25 retitled "Do This Before Every Workout (Knee Hug + Quad Pull)".
+
+- **2026-12-24 (later):** every LinkedIn post rewritten to the winning pattern. The 7 still in Buffer (Dec 28 – Jan 13)
+  were edited in place, the 7 January drafts (Jan 15–29) were rewritten in the repo, and 6 new February posts were added
+  (Feb 1–12, Mon/Wed/Fri). Script and texts: `content/growth/linkedin-rewrites-2026-12-24.py`. Instagram: boxing Wednesdays (above).
 
 ## Sources
 
