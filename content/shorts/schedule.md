@@ -978,20 +978,21 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 Pinned comment: Which hip is tighter, left or right?
 
 ## 2026-12-25 — scheduled (2026-12-26, moved +1 day) — 73_12-25_R14b_bicycle_crunch.mp4
+> 2026-12-27 growth pass: title was "Bicycle Crunches: Don't Yank Your Neck"; now pain first, in searchable words.
 
 Queued 2026-12-20 for 2026-12-26 12:00 PM ET (the Dec 18 Short is retrying on Dec 23, so this run continued the day after it). Buffer ID 6b272721ba690c34a10e61b8.
 > 2026-12-24: Buffer spaced the Shorts more than 24h apart; now goes out 2026-12-27 12:40 PM ET.
 
 Buffer dueAt: 2026-12-27T01:00:00+08:00
 Playlist: The 20-Minute Fix
-Title: Bicycle Crunches: Don't Yank Your Neck
+Title: Neck Hurts During Bicycle Crunches? Do This Instead
 Description:
 
 Hands behind your head, elbow to the opposite knee, other leg long. Slow beats fast. 20 total.
 Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.
 #bicyclecrunch #abs #coreworkout
 
-Pinned comment: Merry Christmas. Earn the dessert. How many did you do?
+Pinned comment: How many did you do?
 
 ## 2026-12-26 — scheduled (2026-12-27, moved +1 day) — 74_12-26_R09_hip_flexor.mp4
 
@@ -1041,11 +1042,14 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Switch every 10 seconds or the ladder? Pick one.
 
-## 2026-12-29 — ready — 77_12-29_R10b_lunge_twist.mp4
+## 2026-12-29 — scheduled (2027-01-01) — 77_12-29_R10b_lunge_twist.mp4
 
-Buffer dueAt: 2026-12-30T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-01 12:00 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062d73c62c36970deb4ed.
+> 2026-12-27 growth pass: title was "Warm-Up Part 2: Lunge With a Twist"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day).
+
+Buffer dueAt: 2027-01-02T01:00:00+08:00
 Playlist: The 20-Minute Fix
-Title: Warm-Up Part 2: Lunge With a Twist
+Title: Do This Before Every Workout, Part 2: Lunge With a Twist
 Description:
 
 Step into a lunge, arms out, rotate over the front knee. Front knee stays over the ankle. 10 each side.
@@ -1054,11 +1058,14 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Which side rotates easier for you?
 
-## 2026-12-30 — ready — 78_12-30_R08_side_bend.mp4
+## 2026-12-30 — scheduled (2027-01-02) — 78_12-30_R08_side_bend.mp4
 
-Buffer dueAt: 2026-12-31T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-02 12:20 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062d808ffecf39eb4f69b.
+> 2026-12-27 growth pass: title was "Standing Side Bend: Hip Flexor + Lat in One Stretch"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day). Video swapped to the hooked cut/78_side_bend_cut.mp4 (18s from 54s, hook TIGHT HIPS AND BACK? / ONE STRETCH. BOTH.) at commit a6f8055.
+
+Buffer dueAt: 2027-01-03T01:20:00+08:00
 Playlist: Coach's Correction
-Title: Standing Side Bend: Hip Flexor + Lat in One Stretch
+Title: Tight Hips and Back From Sitting? One Stretch Hits Both
 Description:
 
 One foot back, back-leg arm overhead, lean toward the front leg. Squeeze the back glute. 30 seconds each side.
@@ -1067,37 +1074,46 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: Feel it in the hip, the side, or both?
 
-## 2026-12-31 — ready — 79_12-31_R03_knee_twist.mp4
+## 2026-12-31 — scheduled (2027-01-03) — 79_12-31_R03_knee_twist.mp4
 
-Buffer dueAt: 2027-01-01T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-03 12:40 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062d8e8ca6160c70a52dd.
+> 2026-12-27 growth pass: title was "Low Back Reset on the Floor"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day). Video swapped to the hooked cut/36_knee_twist_cut.mp4 (18s from 65.8s, hook LOWER BACK TIGHT? / DO THIS BEFORE BED.) at commit a6f8055.
+
+Buffer dueAt: 2027-01-04T01:40:00+08:00
 Playlist: Sunday Reset
-Title: Low Back Reset on the Floor
+Title: Lower Back Tight? Do This Before Bed
 Description:
 
 Knee to chest, lower it across your body, opposite arm wide, both shoulders down. Hold or do 10 reps each side.
 Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.
 #lowerbackpain #stretching #mobility
 
-Pinned comment: Last stretch of the year. What are you leaving in 2026?
+Pinned comment: Where do you feel it most: low back or hips?
 
-## 2027-01-01 — ready — 80_01-01_R05_shoulder_flow.mp4
+## 2027-01-01 — scheduled (2027-01-04) — 80_01-01_R05_shoulder_flow.mp4
 
-Buffer dueAt: 2027-01-02T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-04 1:00 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062d9b240e18b87306fff.
+> 2026-12-27 growth pass: title was "4 Positions for Tight Shoulders"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day).
+
+Buffer dueAt: 2027-01-05T02:00:00+08:00
 Playlist: The 20-Minute Fix
-Title: 4 Positions for Tight Shoulders
+Title: Tight Shoulders From the Desk? 4 Positions to Loosen Them
 Description:
 
 Reach overhead, palms together, hands behind head, hands to low back. Ribs down. 10 rounds.
 Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.
 #shouldermobility #warmup #mobility
 
-Pinned comment: New year. What's your first workout of 2027?
+Pinned comment: Which position is tightest for you?
 
-## 2027-01-02 — ready — 81_01-02_R10c_toe_reach_cossack.mp4
+## 2027-01-02 — scheduled (2027-01-05) — 81_01-02_R10c_toe_reach_cossack.mp4
 
-Buffer dueAt: 2027-01-03T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-05 1:20 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062dae8ca6160c70a52df.
+> 2026-12-27 growth pass: title was "Warm-Up Part 3: Toe Reach + Cossack Squat"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day).
+
+Buffer dueAt: 2027-01-06T02:20:00+08:00
 Playlist: The 20-Minute Fix
-Title: Warm-Up Part 3: Toe Reach + Cossack Squat
+Title: Do This Before Every Workout, Part 3: Toe Reach + Cossack Squat
 Description:
 
 Staggered stance, hinge and reach for the front toes. Then wide stance, sit into one hip, other leg straight. 10 each.
@@ -1106,11 +1122,14 @@ Follow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + F
 
 Pinned comment: How low can you get on the Cossack?
 
-## 2027-01-03 — ready — 82_01-03_R06_arm_circles.mp4
+## 2027-01-03 — scheduled (2027-01-06) — 82_01-03_R06_arm_circles.mp4
 
-Buffer dueAt: 2027-01-04T01:00:00+08:00
+Queued 2026-12-27 for 2027-01-06 1:40 PM ET (one per day after skipping Dec 31 Bali, 20 minutes later each day). Buffer ID 6b3062dbb240e18b8730722f.
+> 2026-12-27 growth pass: title was "Arm Circles Only Work If They're Slow"; now pain-plus-fix / "Do this before every workout" (the Dec 25 knee-hug Short with that title did 919 views in its first day). Video swapped to the hooked cut/82_arm_circles_cut.mp4 (18s from 36.8s, hook FAST ARM CIRCLES? / THEY DO NOTHING.) at commit a6f8055.
+
+Buffer dueAt: 2027-01-07T02:40:00+08:00
 Playlist: Coach's Correction
-Title: Arm Circles Only Work If They're Slow
+Title: Fast Arm Circles Do Nothing. Do Them Like This
 Description:
 
 Hand on hip, biggest circle you can, forward then backward. Torso stays still. 3–5 each way, each arm.

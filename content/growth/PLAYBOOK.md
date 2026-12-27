@@ -9,7 +9,28 @@ an industry study disagree, his data wins, and the disagreement is written down 
 
 Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/data/` (Instagram).
 
-## What Mike's own data says (as of 2026-12-24)
+## What Mike's own data says (updated 2026-12-27)
+
+### Weekly read — 2026-12-27 (snapshots `content/analytics/*-posts-2026-12-27.json`)
+- **LinkedIn (Oct 28 – Dec 25, 25 Buffer posts 48h+ old): median 117 impressions.** Outliers (3x+): Dec 2 (533,471,
+  4,560x, ridden Jan 4), Dec 11 (28,657, 245x; **follow-up written for Jan 15**), Dec 14 one-resignation math 491, Dec 7
+  holiday party 471, Nov 23 Thanksgiving thank-you 419, Dec 4 survey 395. All six are text-only and about resignations
+  or who pays. Dec 16–25 sat at 26–154: holiday week, and nothing in that run was about resignations. Mike's own link
+  posts (free cost-estimate link Dec 5 / Dec 12: 26 and 54) and the Dec 25 merch post (26) were the floor.
+- **Instagram (Nov 22 – Dec 25, 15 Buffer Reels): median 703 views, 5.7s watch.** Outlier: Dec 18 double-end bag
+  2,231 views (3.2x), still climbing. Worst three: Dec 20 "Holiday week is coming" 465, Dec 16 plank 496, Dec 23
+  "Traveling for the holidays?" 517. Holiday framing didn't lift anything. Christmas-morning flow 578 views but 9.7s
+  average watch, the best watch time on record (a gentle follow-along holds people even when it doesn't spread).
+- **Instagram weekday read (same window):** Friday median 1,265 (Nov 27 pads 1,932, Dec 4 jab-cross 1,265, Dec 11 squat
+  703, Dec 18 bag 2,231, Dec 25 flow 578), Sunday 751, Wednesday 604. The two non-boxing Fridays (squat, Christmas flow)
+  were ordinary; the three boxing Fridays were the top three. Still topic, not weekday. Wednesday gets boxing from Jan 13.
+- **YouTube (Oct 28 – Dec 25, 56 Shorts 48h+ old): median 193 views.** Outliers: Oct 28 pads round 1,195, Dec 5 wall
+  pads 1,099, **Dec 19 "Stop Pulling the Bar Behind Your Neck" 1,064**, Nov 14 double-end 1,016, Nov 1 sloppy punches
+  995, Nov 18 client pads 636, Dec 4 burpee 613. New: **Dec 25 "Do This Before Every Workout (Knee Hug + Quad Pull)" did
+  919 views in about 32 hours**, the first Short with a title rewritten by the Dec 24 pass (the other retitled cuts post
+  Dec 26–30). App promos keep failing (Dec 15 nutrition: 3 views).
+
+## Earlier own-data read (as of 2026-12-24)
 
 ### LinkedIn (Sep 1 – Dec 23, 53 posts)
 - **Two text-only posts carried the account.** Dec 2 "The resignations you'll receive in January are being decided this
@@ -57,6 +78,23 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
   loop endings help under 35s. 1–3 hashtags.
 - Vendor sources; treat numbers as directional. Full notes and URLs at the bottom.
 
+### Research sweep — 2026-12-27
+- **YouTube (Oct 1, 2026, via PPC Land):** channels that mainly re-upload others' videos "will likely see less
+  distribution within the Shorts feed"; minimal edits don't count as original. Mike's Shorts are his own footage, so this
+  doesn't hit him, but it is one more reason every Short gets its own cut and title rather than a straight repost of
+  the Instagram file. A year-old, unconfirmed analyst read (SEJ, Dec 2025) says Shorts older than ~30 days lose
+  impressions, so the first days matter most.
+- **LinkedIn (SocialPilot, Dec 17, 2026, vendor roundup):** saves weigh about 5x a like; dwell time is the big lever;
+  1–3 hashtags; posts with outside links get ~60% less reach; a post needs one action from someone outside the
+  network before it is recommended further. Mike's link posts (26 and 54 impressions) fit that.
+- **Instagram (Inquirer, Jan 2026):** viewers can now pick up to three topics in "Your Algorithm"; accounts that stick
+  to one clear topic match those picks more often. Supports leaning into boxing.
+- **Fitness Reel hooks (Blitzcut, Aug 2026, vendor opinion):** one-sentence hook inside 3 seconds, 5–8 words on screen;
+  "Save this for later!" as the opening is worn out; ask for the action after the value, not before. Diagnostic hooks
+  ("is your stance wrong?") for saves; reframes for sends. Our hooks already follow this; the CTA test (trials T11/T12)
+  checks the ask itself.
+- Creators: no new pages read on named boxing coaches this week; structure notes from the Dec 24 sweep still stand.
+
 ## Rules now in force
 
 ### LinkedIn
@@ -68,12 +106,17 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
 5. **Ride every outlier.** When a post does 10x the median, queue a follow-up within 3–5 weeks that references it
    ("In December I wrote... Over 400,000 people saw it") and moves the story forward. Done 2026-12-24 for the Jan 4 slot.
 6. Never invent comments, client results or numbers. Quote only what the data shows.
+7. **No outside links in the post body** (added 2026-12-27): Mike's two cost-estimate link posts got 26 and 54
+   impressions, and vendor studies put link posts at -13% to -60%. If a link is needed, put it in a comment by hand.
+8. Monthly card re-test: January = Jan 18 Blue Monday with `stat-05-sick-days.png`. Compare with the text-only median.
 
 ### Instagram
 1. Boxing and pad work first; Friday Correction slots stay boxing.
 2. Caption line 1 repeats or sharpens the burned-in hook, and leads with the mechanism or the pain, not "Stop doing X".
 3. 3 hashtags including #NowTimeFitness. Save or send ask at the end.
 4. Original audio unless Mike adds a sound in-app.
+5. **No holiday or seasonal framing in line 1** (added 2026-12-27: Dec 20 and Dec 23 holiday hooks were the month's
+   weakest Reels). Lead with the body problem or the challenge; a seasonal line can sit lower in the caption.
 
 ### YouTube Shorts
 1. Prefer the hooked 18–35s cut of a clip (`content/reels/cut/`, `content/hooked/`) over a long original. Trim any
@@ -83,6 +126,8 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
 3. Skip app promos and talking-head clips; they got 2–52 views.
 4. Buffer enforces more than 24 hours between Shorts; schedule at 1:00 AM Bali (12:00 PM ET), each one 20 minutes later
    than the last.
+5. **Instruction titles count as pain-plus-fix** (added 2026-12-27): "Do This Before Every Workout (...)" did 919 views
+   in a day. Warm-up and mobility Shorts get a "Do this before/after X" title; corrections keep the mistake-plus-fix title.
 
 ## The weekly growth pass (run by the Sunday refill)
 
@@ -108,6 +153,14 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
   were edited in place, the 7 January drafts (Jan 15–29) were rewritten in the repo, and 6 new February posts were added
   (Feb 1–12, Mon/Wed/Fri). Script and texts: `content/growth/linkedin-rewrites-2026-12-24.py`. Instagram: boxing Wednesdays (above).
 
+- **2026-12-27:** LinkedIn: Dec 11 outlier follow-up written and queued for Jan 15 (the 42% post moved to Feb 15);
+  Jan 18 Blue Monday queued as January's card re-test. Instagram: Dec 30 wall-sit hook "Last challenge of the year:
+  30-second wall sit." → "Can you hold a wall sit for 30 seconds?" (holiday hooks underperformed). YouTube: Dec 27
+  bicycle-crunch title "Bicycle Crunches: Don't Yank Your Neck" → "Neck Hurts During Bicycle Crunches? Do This Instead";
+  six new Shorts (Jan 1–6) queued with pain/instruction titles, two re-cut from 54s and 37s to 18s hooked cuts
+  (`content/reels/cut/78_side_bend_cut.mp4`, `82_arm_circles_cut.mp4`) and one swapped to the existing knee-twist cut.
+  New rules: Instagram 5, YouTube 5, LinkedIn 7–8.
+
 ## Sources
 
 - Flypost, LinkedIn algorithm study (116K posts): https://www.flypost.io/learn/linkedin-algorithm-study-data
@@ -124,3 +177,8 @@ Snapshots: `content/analytics/` (YouTube, LinkedIn) and `content/reels/trials/da
 - Socialync, Shorts algorithm 2026: https://www.socialync.io/blog/youtube-shorts-algorithm-2026
 - VidCola, Shorts length: https://www.vidcola.com/blog/youtube-shorts-length
 - Kompozy, Shorts best practices: https://kompozy.io/how-to/youtube-shorts-best-practices
+- PPC Land, re-uploaded Shorts lose reach (Oct 2, 2026): https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/
+- Search Engine Journal, Shorts freshness (Dec 2025): https://www.searchenginejournal.com/youtube-shorts-algorithm-may-now-favor-fresh-over-evergreen/562661/
+- SocialPilot, LinkedIn algorithm (Dec 17, 2026): https://www.socialpilot.co/it/blog/linkedin-algorithm
+- Inquirer, Reels topic personalization (Jan 2026): https://usa.inquirer.net/188397/instagrams-reels-personalization
+- Blitzcut, fitness Reel hooks (Aug 2026): https://blitzcutai.com/blog/fitness-mindset-reel-hooks-2026

@@ -1,0 +1,3199 @@
+{
+ "edges": [
+  {
+   "cursor": "WkRFM09UVXpOVE16TURBd01EQT06YVRaaFpUWTRZMk15TVdWbE1UY3lZMlEyWkdRd09ERm1OQT09",
+   "node": {
+    "id": "6ae68cc21ee172cd6dd081f4",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Sit on the floor for 5 minutes. Your hips will thank you Monday.\n\nSit tall. Reach for the foot with a long spine. Then open the hips and stay a while. Slow breaths the whole way.\n\nSave this for tonight. \ud83d\udd16\n\n#Mobility #FlexibilityTraining #NowTimeFitness",
+    "dueAt": "2026-11-22T13:15:00.000Z",
+    "sentAt": "2026-11-22T13:15:53.108Z",
+    "createdAt": "2026-11-01T00:50:10.803Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/6a89c46bc5c3203293f8d0e49d827da5cebe0658/content/reels/22_Nov22_Sun_Reset.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/5Ug-cMM1bwWdiQsA5jm8qWLlzM7xIWVbBh4WJ5V-41c?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2F6a89c46bc5c3203293f8d0e49d827da5cebe0658%2Fcontent%2Freels%2F22_Nov22_Sun_Reset.mp4",
+      "video": {
+       "durationMs": 17000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 34,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5.63,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 1177,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 9,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 85.4,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 5.58,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 835,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.684Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXpOVGN5TmpBd01EQT06YVRaaU1ESm1aVEkzTW1KbE16WmhOMk5oTWpVMU16TXlPQT09",
+   "node": {
+    "id": "6b02fe272be36a7ca2553328",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-22T14:21:00.000Z",
+    "sentAt": "2026-11-22T14:21:00.000Z",
+    "createdAt": "2026-11-22T14:21:00.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQPFEZFqp70oryy3p1MIzPsDEmvbvET_53pNGggwyUUnbBoXIEnE1l4PX4q_QiFsor8WPC5dGjgE0DhskV5TSqrFIJOL__yeTiDK3EE.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=UQ2lDh6rFa4Q7kNvwGayw-D&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEyNTkzMDk0MDQyMjA2MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7e809640bd361ced&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVFMUY3NjdDQTRCOTQ4RDU5RkU5MTJFRENFOEY2OUM0X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvQkQxNDhGQjMxODc3NDgyNUE5MTIzOTMwQUNBQzkwMDNfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtre9pvngYAEFQIoAkMzLBdAMQAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=uedzPV_Hp7Imi8W6u2bdPQ&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLjCQDSBOhum6Y16NPF9o5lhJbSMWRsDhz2tUaKivsTVoLqks3rFsUEuEWhsrrR1HeazNpcfAqfeQ&oh=00_AQSlXYyNjQSerpw0ZzYxoFZOReYH04j8ctdfyqpVyEC7zw&oe=6B04F458",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b02fe272be36a7ca2553328_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 115,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 87,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-23T14:11:01.548Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTFNRFk0TmpZd01EQT06YVRaaU1EVTBZalpsWVdFMk9EVXhaV016WlRNMU1qUmxaZz09",
+   "node": {
+    "id": "6b054b6eaa6851ec3e3524ef",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-24T07:54:26.000Z",
+    "sentAt": "2026-11-24T07:54:26.000Z",
+    "createdAt": "2026-11-24T07:54:26.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b054b6eaa6851ec3e3524ef_thumbnail.jpg",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b054b6eaa6851ec3e3524ef_thumbnail.jpg",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 186,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 159,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 9.21,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 14,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-25T07:44:27.144Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTFNRFk0Tmpjd01EQT06YVRaaU1EVTBZalpsWVdFMk9EVXhaV016WlRNMU1qUm1NUT09",
+   "node": {
+    "id": "6b054b6eaa6851ec3e3524f1",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-24T07:54:27.000Z",
+    "sentAt": "2026-11-24T07:54:27.000Z",
+    "createdAt": "2026-11-24T07:54:27.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b054b6eaa6851ec3e3524f1_thumbnail.jpg",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b054b6eaa6851ec3e3524f1_thumbnail.jpg",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 162,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 141,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 5,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 13.24,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 18,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-25T07:44:28.144Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTJNVEkxTURBd01EQT06YVRaaFpXWmpOemMwT1RJeE5ETXlNbVkyT0RJMFptUTNOdz09",
+   "node": {
+    "id": "6aefc7749214322f6824fd77",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "If the treadmill bores you, hit pads instead.\n\nPunch the pads, snap back to your face, then turn the hip into the kick. 3-minute rounds, 1 minute rest, 5 times through.\n\nHardest 20 minutes of your week, and it doesn't feel like cardio. Comment PADS if you'd try it.\n\n#Kickboxing #CardioWorkout #NowTimeFitness",
+    "dueAt": "2026-11-25T13:15:00.000Z",
+    "sentAt": "2026-11-25T13:16:14.584Z",
+    "createdAt": "2026-11-08T00:51:00.347Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/a779b907ce8299fe24080b0d78fb070a37c57cc6/content/reels/23_Nov25_Wed_20MinFix.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/6CXern5hvkcioz1bKfx5G8_szl1V1XSjfqO4zErAvEg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fa779b907ce8299fe24080b0d78fb070a37c57cc6%2Fcontent%2Freels%2F23_Nov25_Wed_20MinFix.mp4",
+      "video": {
+       "durationMs": 23500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 24,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.49,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 796,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 62.23,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 6.2,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 534,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.685Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTJNVFU0TWpNd01EQT06YVRaaU1EY3hNVFk0WTJKa09XUTJPRFV5TXpnNVlqTTBNdz09",
+   "node": {
+    "id": "6b071168cbd9d6852389b343",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-25T14:10:23.000Z",
+    "sentAt": "2026-11-25T14:10:23.000Z",
+    "createdAt": "2026-11-25T14:10:23.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m78/AQOMv_G5eyAAy-O62aSU94s8_YFYrjl2Iqo-GDqi5jAakX3x3NxDnez-w4aA0_qW2qE13U-FE9FPf42gqsQsLz61wm4sRL_0yUj0Dwg.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=3paGSOJip3AQ7kNvwGp9bYT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY3OTM4MTkxNzE2NzI0NiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=318d3e2be4fd70ea&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NBRTAyNUI0MTk0NDREMzlBNzdDQzNEMzVGNzMzREFCX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvODQxNDQ0QzA2OThCNDJGQkExOEM3QjYzRTM2RDk0QTRfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJpy666ny2PsFFQIoAkMzLBdAN4AAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=sjxQucD3AlYlU04wqd7ZQQ&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLyKeNsby9Dou5ejYZYI-2KlToY9116ievTXW_kjvtdAFMJW_kb2K8DcAcwLp8jz0XzyvzmHhy7ew&oh=00_AQSJtDOWcwofSb6AYkENslydi0z9EUPw73OEQfYtAjD6Eg&oe=6B08EE97",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b071168cbd9d6852389b343_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 81,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 75,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 8,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 6,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-26T14:00:23.816Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTNPRFV6TURBd01EQT06YVRaaFpXWmpOemcwTlRZeVpqSmxObVJsT1Roa056QTNaZz09",
+   "node": {
+    "id": "6aefc784562f2e6de98d707f",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Pads don't lie.\n\nYou can fake effort on a treadmill. You can't fake it when someone's holding a target in front of you.\n\nTrain like every round counts. Follow for more pad work.\n\n#PadWork #Boxing #NowTimeFitness",
+    "dueAt": "2026-11-27T13:15:00.000Z",
+    "sentAt": "2026-11-27T13:16:01.392Z",
+    "createdAt": "2026-11-08T00:51:16.465Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/a779b907ce8299fe24080b0d78fb070a37c57cc6/content/reels/24_Nov27_Fri_OnThePads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/oYejGZWpqJQdFwJkBD1q_BOURzqdeY2M2z58XUpPbeo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fa779b907ce8299fe24080b0d78fb070a37c57cc6%2Fcontent%2Freels%2F24_Nov27_Fri_OnThePads.mp4",
+      "video": {
+       "durationMs": 17500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 32,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 6,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.47,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 1932,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 163.83,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 6.09,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 1580,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.724Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTNPRFkwTXpFd01EQT06YVRaaU1EazVORFkyTURZeVlqbGpZalUyTnpGbU56YzNOZz09",
+   "node": {
+    "id": "6b099466062b9cb5671f7776",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-27T13:33:51.000Z",
+    "sentAt": "2026-11-27T13:33:51.000Z",
+    "createdAt": "2026-11-27T13:33:51.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m78/AQPlpW56_O0IDwz2LUa-TFR48pnDcJkguP-htbVaRDcvylQIAJFcHZcgwAad_PVKOaN7LpcWO_35QbuflvKH5NuQGHtJMZ4N_v77F04.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=S2iG_dhlLZoQ7kNvwEIrFU7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjMzODUwOTc2Njk5NTk1MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=502067e9714a2a88&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UwRDkwNThDOTA0RTRDQzQ4MzZCMkI1NDIzNkY1RTI2X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvQzY0NDA3NjVFOEQ2NEE1QThGOTE1QTNFNENBMjQ2QzZfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJt6_ub-Xt6cIFQIoAkMzLBdAMYAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=ZnlW8LPFpXqDmATsMjt_3A&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLdPpMZYy0qUPN38A6Tcq3DcdybzRtW8hwiaRS0RVjGcX86TnohoeQlJ8QF7axvRfQWlpTjT3euqw&_nc_enc=UgN6HN2QAKiN9e-gMIO0PoFPykDh0L_fTNIHaTcThCfXOGIpCtMFkjbEjhp2yybAY0V8xf88B8D4Ou5MaecF0R9byorQAH_He_ItqO6cO___9q9R-EqtY5c5Sp_9tSXQIcxi2ptd0rot8pb8&oh=00_AQWCoApt5fQ7BGzggiP3fHRVXs4jT8_xyTthwtEOAfvWSg&oe=6B0B80EC",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b099466062b9cb5671f7776_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 70,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 60,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.64,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 2,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-28T13:23:52.096Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTROekUxTkRNd01EQT06YVRaaU1HRmxaVEZsTURCbVptWTVNems1WlRNd05EZ3hOUT09",
+   "node": {
+    "id": "6b0aee1e00fff9399e304815",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "Happiest of birthdays to my brother @ghostloz  cheers to many more years together",
+    "dueAt": "2026-11-28T13:12:23.000Z",
+    "sentAt": "2026-11-28T13:12:23.000Z",
+    "createdAt": "2026-11-28T13:12:23.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b0aee1e00fff9399e304815_thumbnail.jpg",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b0aee1e00fff9399e304815_thumbnail.jpg",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 1185,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 972,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.31,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 3,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-29T13:02:24.825Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTVOVGd4TURBd01EQT06YVRaaFpXWmpOemcxT1RJeE5ETXlNbVkyT0RJMU1ERmhPUT09",
+   "node": {
+    "id": "6aefc7859214322f682501a9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The warm-up most people skip, done in 3 minutes.\n\nStep into stance. Hands up, bounce light on your feet. Throw easy punches, loose rather than hard. You're just getting the blood moving.\n\nDo this before any workout this week. \ud83d\udd16 Send it to the friend who always skips the warm-up.\n\nWhat's your go-to warm-up? \ud83d\udc47\n\n#WarmUp #Boxing #NowTimeFitness",
+    "dueAt": "2026-11-29T13:15:00.000Z",
+    "sentAt": "2026-11-29T13:16:23.273Z",
+    "createdAt": "2026-11-08T00:51:17.214Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/a779b907ce8299fe24080b0d78fb070a37c57cc6/content/reels/25_Nov29_Sun_Reset.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/K4u_vZjrPMtAi5BkAECYnUsfo797O_oyYlNzfhVHqqA?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fa779b907ce8299fe24080b0d78fb070a37c57cc6%2Fcontent%2Freels%2F25_Nov29_Sun_Reset.mp4",
+      "video": {
+       "durationMs": 18000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 20,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.56,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 1252,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 82.97,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4.66,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 1016,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.719Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTVOekV3TVRJd01EQT06YVRaaU1HTTRORFV4TlRFek1HTXlNMkpsWkRjellqQXdZZz09",
+   "node": {
+    "id": "6b0c84515130c23bed73b00b",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-11-29T16:50:12.000Z",
+    "sentAt": "2026-11-29T16:50:12.000Z",
+    "createdAt": "2026-11-29T16:50:12.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNrMFlPMMm5u3RKn0yonMeTxYLUGzWsW6YXUDPS5oci_si3Vjwajn79qCkiFNExK3fSGOdNgHULjGXTgoUPz-lXNzMdrjBF0Dq-H9w.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=fztz_xwXRvoQ7kNvwFmK7i5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ2NzAyOTcyNDgzMTQ3MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5d04e28456b473b6&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBCQjBGQTRENDAzMzRGNDA4RkFBQTQzOUVFQjJEQzZGX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvNjJERjhDRjNGQ0JGNDUyRTkyMjk2RDEzRUFFMEJCMDhfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuD7_JmvkJsFFQIoAkMzLBdAMgAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=0LH9lIlB5FH65BhSs99x5g&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIoEfrkYp9KEM8BdWVW3wskF52OJ5KKJbv5bZSzVag4A20yMWxkb6rRAlGycyeC6WDmBMl_ah6UdA&_nc_enc=UwVUqviYVxTwKVNLQegxf5jUjyjsvM-1o447u1icwy3aL2wkRa2MlgM8rAYhHSmsbk6qI3YKr0g2NwcAy6Ia9YOVL-uWPknaYd_wsN_Tv-v4qXS8PMTvm0Z6iQVyde3tSVdA7v1BUE7eZ5Dc&oh=00_AQUwJQn4b2z0dIGHXQhWwRxQ4cFJzbN0odLSKCtXYMSBTw&oe=6B0E5B26",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b0c84515130c23bed73b00b_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 112,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 92,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5.56,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 5,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-30T16:40:13.002Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXlNVGN6TURBd01EQT06YVRaaFpqRmpZVFE0Wm1SaU1EY3pZelZqTmprM016TTJNQT09",
+   "node": {
+    "id": "6af1ca48fdb073c5c6973360",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Leg day. No gym, no weights, five moves.\n\nSquat jumps, side lunges, split squats, glute bridges, calf raises. 40 seconds each, 20 seconds rest, 3 rounds.\n\nYou'll feel the stairs tomorrow. Comment DONE when you finish.\n\nSave this for leg day and send it to your training partner. \ud83d\udd16\n\n#LegDay #HomeWorkout #NowTimeFitness",
+    "dueAt": "2026-12-02T13:15:00.000Z",
+    "sentAt": "2026-12-02T13:16:14.903Z",
+    "createdAt": "2026-11-09T13:27:36.700Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/33_11-15_M01_leg_day.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/_tS4m1_SnZK1pZm-Kxbt0HPC7X316tH2hAooW5n_-rM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F33_11-15_M01_leg_day.mp4",
+      "video": {
+       "durationMs": 23500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 24,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 12,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 8.83,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 649,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 47.86,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 5.75,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 419,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.708Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXlPRGN5Tnpjd01EQT06YVRaaU1URTBORGd6WldSaVpUazVZVE5rWm1KaE1tWm1NZz09",
+   "node": {
+    "id": "6b114483edbe99a3dfba2ff2",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-03T08:41:17.000Z",
+    "sentAt": "2026-12-03T08:41:17.000Z",
+    "createdAt": "2026-12-03T08:41:17.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQP57-t8KOglIcGSw7Mfa3Yt78-dp8od2Er2adRYGGH3f5wTrXC407UXXUyDxRKnqpIO0-8QXGQ2vGo704oagTJdsut5ZahYlhugSD0.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=58qxWsQMhiAQ7kNvwEXWU0H&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE3NjA4MDkyMTQyMjc4MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEyNDA4LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=78d6d4f9006f3c4b&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU4RDIxMDYzQ0EzQzQxNzlCMUUyODQwOTMzQzQ0MzBBX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvNzFDNDgwNDQ3NDBGNEZDOTk3RTU0Mjg3MEY4NEMyNjlfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJv6u49j16JYEFQIoAkMzLBdAN4AAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16Adl8MEBAA&_nc_gid=DZOBhyHkHw_qySseRaLswA&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJ3KgoNZemzqc0gj8gJi2A0scFCfSuCXhcypoAA3fHqpLoZa5hbHl8hp-8mYx6LE1aFUY26FjfteA&_nc_enc=U93O02p7bPSpBbAdiqtGIFcX_AHDqGT6X5AG564Y5zzMqV_owO8dPYDD2pGhQAOpQvWBgOHznTbpst5ItBiVdfrema8is-66n6j5HsW44CjgmBcxUVWqmk3fy2KY6kpvlLO07Y5XtoiOK0tU&oh=00_AQWUEIengzJeLuZkzd4ScQkk_9lH2AN_G5mhJOTyEJIjtw&oe=6B133C30",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b114483edbe99a3dfba2ff2_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 89,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 82,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.75,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 3,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-04T08:31:17.793Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXpPVEF4TURBd01EQT06YVRaaFpqa3dNV1V3Tnpaak1qTmlaakZqTnpSa05tTXpOZz09",
+   "node": {
+    "id": "6af901e076c23bf1c74d6c36",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The 1-2 is the first combo I teach, and most people throw it from the wrong stance.\n\nRight-handed? Right foot back. Jab with the front hand, cross with the back, and bring both straight back to your face.\n\nEvery jab-cross counts as one. Do 50 today.\n\nOrthodox or southpaw? \ud83d\udc47 Send this to someone who wants to learn to box.\n\n#BoxingTips #JabCross #NowTimeFitness",
+    "dueAt": "2026-12-04T13:15:00.000Z",
+    "sentAt": "2026-12-04T13:15:59.173Z",
+    "createdAt": "2026-11-15T00:50:40.510Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/34_jab_cross_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/qX_l6vjdxdj3zuxnvSFCwgWAvmoV_inyr1UM0Kh5u-k?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F34_jab_cross_hook.mp4",
+      "video": {
+       "durationMs": 22500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 34,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.15,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 1265,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 125.94,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 7.99,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 867,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.720Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXpPVEEyT1Rrd01EQT06YVRaaU1USmtOVGRtTWpkallqazJNREZtWTJGbU1qZ3dZZz09",
+   "node": {
+    "id": "6b12d57f27cb9601fcaf280b",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-04T13:24:59.000Z",
+    "sentAt": "2026-12-04T13:24:59.000Z",
+    "createdAt": "2026-12-04T13:24:59.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNhgUnv9Ws5BaQSevu-_m7d-YfH5A213z7kXjC4F5qe8XP-fYH8LgvPkMH8UfKWSE0joXMw2vbNkTQpaq8DZWh9_e-d5oCxYIdKJf0.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=SCmD7mLT234Q7kNvwHjN_IO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE1NzYyNjExODQ3NzE5OCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEyNDA4LCJkdXJhdGlvbl9zIjoyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=347a19d299dec921&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NCOTk4MzIxMEFFMTRGRURCRDJDQ0JCQjRFRTRBNDZGX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvMzI4MzY5MDI4MzI5NDc1Njk1NDExQjNCRDQ4ODJFODdfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJpzWzKWvltUHFQIoAkMzLBdANoAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16Adl8MEBAA&_nc_gid=wUinmMfifMQoL2mR9GZhuw&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI0qroLt1XvDOffQ1TF6AB0MGW-NiSYHFyOSiIWQMVHGkQp_u0bO2xp-P9h5G2T9Ss0mmwnexsEBw&_nc_enc=U6G0M5fmhGSJz6aC8G5XBdSuj3BzdPJ7BBYjgvUMSPPCj2b_23lTowG-sh8IyGMSlHiuPbW1vC6xudWg2BQl91syM9PZIbNVblRggk3XMQ1OAwAwRssy_NDsoc2jCLol5pSmBnGc6s5LKAxy&oh=00_AQVL4IEXqktyvX1y4giaREq49uyiJ2JVjR-NM15i_4eX8g&oe=6B14CF92",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b12d57f27cb9601fcaf280b_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 135,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 106,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 6.8,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 7,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-05T13:15:00.401Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTFOakk1TURBd01EQT06YVRaaFpqa3dNV1V4WlRWaE1URXpORGszWVdJNVpEaGlaZz09",
+   "node": {
+    "id": "6af901e1e5a113497ab9d8bf",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Tight hips from sitting all week? Four moves, five minutes.\n\nHip flexor stretch. Seated 90-90. 90-90 switches. Lying twist.\n\nGo slow and breathe. Your lower back will thank you too. Save this for tonight. \ud83d\udd16 Send it to someone who sits all day.\n\nWhere do you feel it most: hips or lower back? \ud83d\udc47\n\n#HipMobility #SundayReset #NowTimeFitness",
+    "dueAt": "2026-12-06T13:15:00.000Z",
+    "sentAt": "2026-12-06T13:16:24.377Z",
+    "createdAt": "2026-11-15T00:50:41.296Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/43_hip_mobility_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/HYiYk7WIX-LgLhr4VmpAbFV9VDd2xt_YW0930oJXs0M?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F43_hip_mobility_hook.mp4",
+      "video": {
+       "durationMs": 22732,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 11,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.43,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 673,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 54.3,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 6.25,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 451,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.709Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTFOak14T1RZd01EQT06YVRaaU1UVTRZakJqTVRsbU1HWXpPVFV4WmpRek56VTVOdz09",
+   "node": {
+    "id": "6b158b0c19f0f3951f437597",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-06T13:19:56.000Z",
+    "sentAt": "2026-12-06T13:19:56.000Z",
+    "createdAt": "2026-12-06T13:19:56.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQOnfol8wOz_Y_Du_bg9dmQD53-olk7_ug7FmiwjD5UOzKJnMG4hzOOR8WRPrI6y5yG4GknJ6dLXpqIuI0AWY3wshrWGlUouMR21mmE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=5II0sJSLgh0Q7kNvwFjjlfi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MzIxMzA0NDk4OTY3NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEyNDA4LCJkdXJhdGlvbl9zIjoyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dec5c435df4c5736&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NCN0U3QTYxQUE4QjQ2RDY5MjNCNTQwNjlCOTExNDg4X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvNEQ1OUZFRTQyNDczNEIyRDg1NDlBMkZDQ0M2RkM0MzhfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtT7l_fg74cEFQIoAkMzLBdANrMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB16Adl8MEBAA&_nc_gid=YxAnWlMgeV9IXn_B9PQpMw&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIgFnPeEn6wlFh0w97fx9cKRUZX60JlGeD3AiqYCio3vbSex2-oLnPRC4PIidF5y8LccGP44UQ-hg&_nc_enc=U2CZFb6hAYmOMcu8sktJ9MqzVWka-xURR1Ik-1WUy9sW5j2tWqnAkTAdaA62elU_ywZNcinhzzt7bwsgfHcMQ_MIVe7HTasGEublIEE6UzmZzP55QpyZ_54mh9lCfpuV9JaOzmyXavXX-kHt&oh=00_AQW1--NrVuGSOD7tpUcbDnx6b2x4UgUHLV8muN4oaX8WPg&oe=6B17759D",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b158b0c19f0f3951f437597_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 96,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 82,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-07T13:09:56.910Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTRNakl4TURBd01EQT06YVRaaU1ESXpZemRsWXpjeU5qYzJaalZsT1dZeFlUQmxaQT09",
+   "node": {
+    "id": "6b023c7ec72676f5e9f1a0ed",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Abs in four moves. No equipment, no excuses.\n\nBicycles. Book hold. Leg raises. Elbow plank.\n\n30 seconds each, straight through, 3 rounds. Which one burns the most? \ud83d\udc47\n\nSave this for your next workout. \ud83d\udd16\n\n#CoreWorkout #HomeWorkout #NowTimeFitness",
+    "dueAt": "2026-12-09T13:15:00.000Z",
+    "sentAt": "2026-12-09T13:16:13.764Z",
+    "createdAt": "2026-11-22T00:51:10.315Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/40_abs_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/yHSPmjlXZFS-SnTFLhlJNDDw7U3phGbH9nm_B7jQ9xU?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F40_abs_hook.mp4",
+      "video": {
+       "durationMs": 17740,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 20,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 6.55,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 604,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 35.14,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4.65,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 397,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.705Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTRNakkxTXpFd01EQT06YVRaaU1UazFabUl6TXpNME5EUmtNV0UyTjJaak5tUmhZZz09",
+   "node": {
+    "id": "6b195fb333444d1a67fc6dab",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-09T13:22:11.000Z",
+    "sentAt": "2026-12-09T13:22:11.000Z",
+    "createdAt": "2026-12-09T13:22:11.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQMWF00VlO73TE-daWSe3y-M-1b_a9OeU1ngL9IUr3BkfqmCNnEzcgNQUlzUjET6wTmdvmQrsXwTsxzSBKAWrCyz-G3wgwfOBAJYgM4.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=UNLHAWyiS90Q7kNvwEFg2qU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjczMDA0ODU3MDc2NTcxMCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=28b30558f8bffdd9&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENzBGNTM4RkI0NjREMDVCQkYyRUY4RDRBNDlDMTJEX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvM0VDM0RFOEE5RTc3NDMwMkE3NTMzQkFGN0IyN0EzQzNfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJpzGvfTevdkJFQIoAkMzLBdAMbMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=cbITIDdLdpF0-Pea6vwYxw&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJCJthywQVmWn4dRqb1ceiF6A3obW732lNNlPYl2kbbinPWWdLX_ECY3-aPpIrlidoRKu_SOMDnRQ&_nc_enc=UySCQ6LgCjEhlZFJJugrqxp8vknuNFhEf0MkVssjVtEj1lh3amwsLVHRew5JxfSE2Dd00o2VWM3mXAXqgwGKkIvu93ER38zL6OuNFYucU4vIjsXiz7CBAKw_vkf0ksCXaKbFY8DFBT7Nu8ha&oh=00_AQVYhlbxJSa2F0s22Gu_wYvkU8Z53ikGfr8x9KIz2sL7Gw&oe=6B1B423C",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b195fb333444d1a67fc6dab_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 103,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 80,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 7.5,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 6,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-10T13:12:11.912Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTVPVFE1TURBd01EQT06YVRaaU1ESXpZemRtWkRWbFlXSm1ZamhqWXpjd1ptRXlNUT09",
+   "node": {
+    "id": "6b023c7fd5eabfb8cc70fa21",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Fix your squat in ten seconds.\n\nSend the hips out, back and down, like you're sitting in a chair that's a little too far away. Chest up. Toes turned out a little is fine.\n\nMost knee pain in squats starts with the hips not moving first.\n\nSave this for your next leg day, and send it to someone whose knees complain. \ud83d\udd16\n\nDo your knees ever bother you when you squat? \ud83d\udc47\n\n#FormCheck #Squat #NowTimeFitness",
+    "dueAt": "2026-12-11T13:15:00.000Z",
+    "sentAt": "2026-12-11T13:16:26.279Z",
+    "createdAt": "2026-11-22T00:51:11.003Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/37_squat_fix_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/qeVsn86PN7aMF9eel-4a4A8jP8mZLUVX4oTFPonajLI?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F37_squat_fix_hook.mp4",
+      "video": {
+       "durationMs": 11300,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 14,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.53,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 703,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 39.49,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4.53,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 453,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.717Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTVPVGN5TVRNd01EQT06YVRaaU1XTXdPVFpqTmpsaE5HRXdNV0ZoWlRCbE9UQXdNZz09",
+   "node": {
+    "id": "6b1c096c69a4a01aae0e9002",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-11T13:53:33.000Z",
+    "sentAt": "2026-12-11T13:53:33.000Z",
+    "createdAt": "2026-12-11T13:53:33.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m78/AQNeKHRNCD2eOwCz4IhcHw3Faj4QgXpDMtNcVqZF7WcDNJ1dnmr5qjerOh31YP1UQuoQAna35ruV_Y6VEpzzSW33-TVtfuyWViJk68c.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=W2TOeRg5xnUQ7kNvwFzaeMI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5NzU0MjYwMjYyNzAwNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=24699f5de99310e0&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdBQUMzNDg4OEUxQjQ2ODM5NzA1MkNFREU2MjAxNUMzX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvODdDMUI1QjRGMjkyNENBMzg5MkQyOEM4QzM2NjkxQTNfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJv7e9taTyqAEFQIoAkMzLBdAJpmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=GRlv3sqPXMcoBpLPBdruoQ&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKLjdgOXjFW_XdiGL3xEkJykM_TmaaYGbdeXKDcXYGXJ3hqh4Irt-lFBfnj78MBpv1zQ60peH_pjw&_nc_enc=U7iqQpN3rF1A26G8O_Hwi-WMdUU6PN1Jt-5Y2MAGyJAV30ObFWnE3nRKV3tY4gvefYOptx5ZvCadUsBeGcMGdF7aFmVlyy5WqzGHcunjhvowV1W2Ukd2LDa9h9ZzNo926Hv4T5v73COUdCdf&oh=00_AQUJYc2B4W5zxks4NJt8xLh3kiqnoupbXzRedQAAA7gJbQ&oe=6B1DE135",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b1c096c69a4a01aae0e9002_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 92,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 83,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-12T13:43:33.875Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3hOamMzTURBd01EQT06YVRaaU1ESXpZemd3WkRWbFlXSm1ZamhqWXpjd1ptRTFOdz09",
+   "node": {
+    "id": "6b023c80d5eabfb8cc70fa57",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The part of the workout everyone skips.\n\nWhen you finish, sit down. Four seconds in, four seconds out. Close your eyes and take in what you just did.\n\nOne minute. That's how you end a session instead of just leaving it.\n\nDo you cool down or just walk out? \ud83d\udc47 Save this for after your next session. \ud83d\udd16\n\n#Breathwork #Recovery #NowTimeFitness",
+    "dueAt": "2026-12-13T13:15:00.000Z",
+    "sentAt": "2026-12-13T13:16:20.959Z",
+    "createdAt": "2026-11-22T00:51:12.405Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/31_breathing_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/IddXhDaNKZUC-NDpkop1zGwLUFPkZLrXhXtJyidl8_g?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F31_breathing_hook.mp4",
+      "video": {
+       "durationMs": 37367,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 19,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.55,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 751,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 51.9,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 5.68,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 483,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.688Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3hOekUyT0RJd01EQT06YVRaaU1XVmpOamN4T0dReU5tRTBPRE16WVRVME16ZzJOQT09",
+   "node": {
+    "id": "6b1ec6718d26a4833a543864",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-13T14:21:22.000Z",
+    "sentAt": "2026-12-13T14:21:22.000Z",
+    "createdAt": "2026-12-13T14:21:22.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQOVfOn1Y7L6whyYVS7yj5KgZD7bDLHpThl60Zjz-Ymm8gWrf_7merY6rVv_bGijrnCD1Mm-zEo5zp_ZiFYdVXMIWBGi3VO_SlRxBeY.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=PhnWMCnYoTIQ7kNvwE_BL2N&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1NDUxNjk0NDEzMDMxMywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=17c2b4e954bfd60f&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NDOTVCQ0ExMjkyMzQxQTVBRTA1RjQ2MkQ2MjI5MTM4X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvMDRGRUNGQTQ3RTAxNEUxMTlEOEVCOTgyMTUzN0Y2MjFfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJpLEvMXdgY0EFQIoAkMzLBdAQq7ZFocrAhgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=4ClAMEoEobpRAKgWrfMprw&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIqBMBI27TFx2GFqjtKEqZG1_9NuXNW7cEJ9sSN-ekMlpExuf5V2AQJ3aXvXkzca_BoiqhPJvoIPw&_nc_enc=U06Or5QN8zot2AC-9c_SbI_CE-TAmZkbMG4k10cMRuAxNyvzqthnxZ6AH6GAau-g0-EULnXPLvG_13RjAvMxjDRxx74tU0oqZ94FsW8ZK5Avoi-L7j37u9At1zPBmNw8lz6JuYqTT7Rr4tkZ&oh=00_AQUIEVN5Z5s-hl15mrpVky8G0H-eTJyUQ94sn7TWaesM-w&oe=6B20B03C",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b1ec6718d26a4833a543864_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 110,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 88,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.41,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 3,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-14T14:11:22.860Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzBNalk1TURBd01EQT06YVRaaU1HSTNOamhsTm1SbFlqWTBORE0xTVdZeE5qVmtPUT09",
+   "node": {
+    "id": "6b0b768e6deb644351f165d9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "45-second plank. Do it with me, right now.\n\nSqueeze the glutes. Squeeze the core. Don't let the hips drop.\n\nMade it to the end? Comment DONE. \ud83d\udc47 Send this to the person you train with and make them do it too.\n\n#PlankChallenge #Core #NowTimeFitness",
+    "dueAt": "2026-12-16T13:15:00.000Z",
+    "sentAt": "2026-12-16T13:16:56.068Z",
+    "createdAt": "2026-11-29T00:49:18.320Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/35_plank_45_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/iLy5weYeLNogLc3r2E7OF5zqCm5pjTDdW6UMw_4lAhM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F35_plank_45_hook.mp4",
+      "video": {
+       "durationMs": 45132,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 11,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.82,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 496,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 27.54,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4.49,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 340,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.765Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzBNamMxTkRFd01EQT06YVRaaU1qSmpaR0U0TmpJek1tRTBNRFJsTVdRek5HRm1ZZz09",
+   "node": {
+    "id": "6b22cda86232a404e1d34afb",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-16T13:25:41.000Z",
+    "sentAt": "2026-12-16T13:25:41.000Z",
+    "createdAt": "2026-12-16T13:25:41.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQMVn6nupo4fGBNXEi01V6EUBBObK44cJ3GJpk24yhQNXRf99ftUF3pWZxyePdeKnUoCOqAwoGgQmOALobK2ycl20K15v0n8QQ-0I2M.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=eSwfohAfPhUQ7kNvwGzJLCA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4NTg4MTk2MzEyNjI0NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3fddfba9037220f9&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q1RTE1REIzQzk2MzRFMTI4ODk5RkQwRTk5MzkzOEZGX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvM0E3NkYzNDEyQUU3NEQzMEIwNjA0MzJGMzlDRUQzNDJfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJsj33Lif0_4FFQIoAkMzLBdARozMzMzMzRgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=tFHHiI4H1HZAoOAI-k_q2A&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLUV9oeWKfSG8B6z522-OCAOis-c5FJVp9Ami_FRB4IyUv5y3EnkOvlvcO7dffqz5IrSsGAKVIiSg&_nc_enc=U8lmb9oGmcB3SvCWsq-zZi5Wi54nb2QlqwkDJhP-GTbj0uzvKTB-qGfwav0mH1nCE1PlsIPZBvYVMH4lT6-DEN8hogzqcwc2UG2xXC1z0b1fgbH7wGasbB3HlLEwddQlbrnOjMc3O-uOZYWC&oh=00_AQWDs3u_PjqQ1cO8S6-IIPsWHPynNPQY9S6DQfywR_9K2A&oe=6B24B60F",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b22cda86232a404e1d34afb_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 94,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 76,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-17T13:15:42.232Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzBPRFl6TVRnd01EQT06YVRaaU1qTTRaamczWW1aaFpESTFaRFV6TjJKbU5EQXdOQT09",
+   "node": {
+    "id": "6b238f87bfad25d537bf4004",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-17T05:45:18.000Z",
+    "sentAt": "2026-12-17T05:45:18.000Z",
+    "createdAt": "2026-12-17T05:45:18.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNA_iY6arhTi20qjAU4OXx8CFINPWI26IIwtrIaTRifOkCuBIu5894yMEvIv569qJnA_F8HZyiRetRtlxczPVCI70ToimayBKvqTCc.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=v7A8tzmQGxIQ7kNvwFZFoeX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzAzODY0MDA1NjQyNzg4MDYsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDgyNiwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e14facf90dcbeaf6&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0YxOERDMEFCRDJFNjQ3RENCQTJBMTNBMTdBRTZFMkU0X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvODhGQTc5M0U5MjgwNDg3NUI2N0JFQUMxNUE5MzI2QjhfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJqzYl7qmkfprFQIoAkMzLBdAJAAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=WOKHilAiNmbOB6jJUFTftA&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIXz0OjLfwbvHZT92m2oTNvvzfPJThN3Fz-DAT1Sq4Ym-wmhVofT1v8HP5mg66K_eaKN-fyZ9MLRA&_nc_enc=U0lDFTRakHGxysukIGPMVmRjaDtqVtRduwJVuKqQ1ndyDwjmE70x-TWq8b746S14T9dfhy5_lZc-XSXB06T4yOK6olkOYejki5qi1zHdRrQaznA7qbf0CJQL7bDtllpovnoSvimhw54ZjpUv&oh=00_AQW2pxYQ6p9UJ5H2WYbpXbwC9stwSc57z1Ue5BU1muBPog&oe=6B25617E",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b238f87bfad25d537bf4004_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 105,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 84,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 8.11,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 6,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-18T05:35:19.645Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzFPVGszTURBd01EQT06YVRaaU1HSTNOamhtWXpKak1EVmlObU5tTkdJMVpEbGtNZz09",
+   "node": {
+    "id": "6b0b768fc2c05b6cf4b5d9d2",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "This bag hits back.\n\nThe double-end bag teaches timing and rhythm. Punch, and it comes straight back at you. Miss the return and it finds you.\n\nHands up the whole time. That's the lesson.\n\nEver tried one? \ud83d\udc47 Send this to someone who boxes.\n\n#Boxing #DoubleEndBag #NowTimeFitness",
+    "dueAt": "2026-12-18T13:15:00.000Z",
+    "sentAt": "2026-12-18T13:16:18.985Z",
+    "createdAt": "2026-11-29T00:49:19.174Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/32_double_end_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/Q2EPpWRQ2rn-2mCy-ymJasu8qTHyCpq0u-eV_5XI43M?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F32_double_end_hook.mp4",
+      "video": {
+       "durationMs": 17740,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 46,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.73,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 2231,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 222.14,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 7.42,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 1760,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.707Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzJNREF6T0RVd01EQT06YVRaaU1qVTNZalJrWTJKaFlUVmpabVprTURFME1XVTJOZz09",
+   "node": {
+    "id": "6b257b4dcbaa5cffd0141e66",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-18T13:26:25.000Z",
+    "sentAt": "2026-12-18T13:26:25.000Z",
+    "createdAt": "2026-12-18T13:26:25.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQPf4B6r2g9uvccq5NZWCuWHFjljQBFNnLmqca8dyj6-rdtglIJQz3OSfUpBL-cK7Kcx5ANp3TjfS4_2UW2clztccB_NH5deomKS-Rc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=Vbb4wwXfW1gQ7kNvwFHaDnX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5NzAxMjMyMjkwMTUyMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=304de1cabe4df29e&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q5RjU1QjJFQUQwNjQ0QTJBQkQ1RTAyNDJFRTg3MzA4X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvQjBFQjkxMjc4MTA5NDY3NkFFM0FFN0VEQzExMUEzMTJfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJqT44uSkq6AEFQIoAkMzLBdAMbMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=8hD0z966ZX0-gY5ugkBU0A&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKIo1NHTdzx-tt0Bxf7eMmRrVKdyvtcrUbmYjCtEy53KHzwSkMHd6W3XhKxCdPx-q_nQmQ8DY58GA&_nc_enc=U__YRBqsxLrEAj-PZYU0iInu3Y4DWDaOQC0kP6GbNWm6Arv9hpNeOD5MNzA8gwZ3lJR4gGLubLd1ju2nsMZJ1uULrR7wnH0V_rl9UmFelgVgzfbESJcNWKHhM0KLjbOFgz_xlVQnmR2WOkF_&oh=00_AQXBEhN1gd8LgkeBec3lV73j5QpNhwGnJbji7Te1f6LEBg&oe=6B2750AB",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b257b4dcbaa5cffd0141e66_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 151,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 125,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-19T13:16:26.336Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzNOekkxTURBd01EQT06YVRaaU1HSTNOamhtTm1SbFlqWTBORE0xTVdZeE5qZ3laUT09",
+   "node": {
+    "id": "6b0b768f6deb644351f1682e",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Holiday week is coming. Your hips will still be here.\n\n90-90 flow: both knees at 90 degrees, rotate slow, switch sides. Try it without using your hands.\n\nTwo minutes before bed. Can you switch hands-free? \ud83d\udc47 Save this for tonight. \ud83d\udd16\n\n#HipMobility #SundayReset #NowTimeFitness",
+    "dueAt": "2026-12-20T13:15:00.000Z",
+    "sentAt": "2026-12-20T13:15:59.467Z",
+    "createdAt": "2026-11-29T00:49:19.952Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/54_90_90_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/214ueNh-yEBk1uvmjFZ-YLbfwTxtFECmlkbsGj0qiuM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F54_90_90_hook.mp4",
+      "video": {
+       "durationMs": 21730,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 6,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.73,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 465,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 24.82,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 346,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.701Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzNOekkyTnprd01EQT06YVRaaU1qZG1abU0wTldZek9UQTVaalExTjJNek16bGlZZz09",
+   "node": {
+    "id": "6b27ffc45f3909f457c339bb",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-20T13:17:59.000Z",
+    "sentAt": "2026-12-20T13:17:59.000Z",
+    "createdAt": "2026-12-20T13:17:59.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m78/AQP9Hx5QZylBpDNc7R2NeUHvLf_igHfBUOj1bBfA4ZtVsKNFPAaPdpHLgCQZlh0ylG3FAuGw_kJRfJJAHFzM1HnOQV8Zdp8rhX46m14.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=niqK0dBg8fwQ7kNvwH7mJbA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5NjI4MzA1NDc5MTgwMCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEyNDA4LCJkdXJhdGlvbl9zIjoyMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce28456ebc125106&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE0NUIzNkZFMkE4MzQxNDY4MUMyOEJGMzJBMTE1RDM0X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvOEEwN0Q0RTc2N0U4NEY5NzlGMTdFQkQ4NEZCQkRGODVfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvDxrNa37bAGFQIoAkMzLBdANbMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB16Adl8MEBAA&_nc_gid=BFBAFji59UI8Y7H71o9P4Q&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLjt4O8FrXkyWWVGjgDHixA50ww1RsSCP-D749ispRjcUSia9rPx6LhvfrA5dYvda8HWheFVvWGCA&_nc_enc=U8vdkqwZJSQckVLabdF5Q89Ujl8dkfL9UinvIiMlW8hedyGE3En6vYkcL1n2HtEddPQmZDnCwihDEASDF4uO6TR58mqo8ICj9arqx2FPpwgB63nM2mZwF5f_V1TN10Fxdbk60tT4fwaxe8qn&oh=00_AQUrbEtzZLARdITD5oFbd09lcvI78aomnw4ZzgDa8V8FHQ&oe=6B29D26D",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b27ffc45f3909f457c339bb_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 84,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 70,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-21T13:08:00.289Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3dNekUzTURBd01EQT06YVRaaU1UUmlNV00yTm1ZM09Ua3haRFpqTldaaFpUbG1NQT09",
+   "node": {
+    "id": "6b14b1c66f7991d6c5fae9f0",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Traveling for the holidays? All you need is a chair.\n\nChair dips, push-ups, shoulder taps, pike push-ups. 10 of each, 3 rounds.\n\nTwenty minutes in a hotel room or at your parents' house. No gym required.\n\nSave this for your trip and send it to whoever you're traveling with. \ud83d\udd16 Where are you spending the holidays? \ud83d\udc47\n\n#HolidayWorkout #HomeWorkout #NowTimeFitness",
+    "dueAt": "2026-12-23T13:15:00.000Z",
+    "sentAt": "2026-12-23T13:16:23.480Z",
+    "createdAt": "2026-12-06T00:52:22.629Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/51_chair_upper_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/oQJNtojKw4BSO7zXDXtrk1QUXVzBfrKgGGLwfRyomfg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F51_chair_upper_hook.mp4",
+      "video": {
+       "durationMs": 18231,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 16,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.46,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 517,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 30.55,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 4.47,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 359,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.697Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3dNemd4T1Rjd01EQT06YVRaaU1tTXdOR0kzTnpReE9HTXdNalkwWmpKbU4yUmlZdz09",
+   "node": {
+    "id": "6b2c04b77418c0264f2f7dbc",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-23T15:03:17.000Z",
+    "sentAt": "2026-12-23T15:03:17.000Z",
+    "createdAt": "2026-12-23T15:03:17.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m78/AQN6grIPIDDkVlkNjkwEBk50eP17xonhwgDU635F68aYL12pLfbaU3Dk_h6WGbBWyTL1gBhQugEQHyWUqtPScdEUxI2DHj3mvHgyqAw.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=nRaqgF_3NaMQ7kNvwH4hpex&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzcxNTIyODU2NTMyMTMzNCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEyNDA4LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ac3f0b735f67f0c6&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZGMzZBNDE5QTcxNjQ5NkE5MDZERENBMUFBOEM5RUExX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvNDIxQzY3Njg1NTM5NDg4RDkyMzBFQTk1NDA5NzVEODhfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuzZqe7hvpkNFQIoAkMzLBdAMjMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB16Adl8MEBAA&_nc_gid=-E50ePs6RFa8S0Qe2FeGHg&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLx3-gmXBoQUjL_wqdILD516VivzkMNtw7-yemQT490tDDiNTcwLQqfVuMD8Enu2ZJOBYtUWW9Fuw&_nc_enc=U5DzTmj-pSDAyNxwLCqM6iP24jFyTRJOGe9p1OEpqtt9jIDDXosmk-XRJN6HE7hKi9Os5cvU6cC6hVCnmSzU0vFYvI7oBKQlcdMQ41GM5xColtrNjbwLVKnp3EADInyxExjnkGUjUp9cFC-y&oh=00_AQU6CK_y6HCDcqJph2PgnwVG9Xx-pvoyt2K-7s-jJwaing&oe=6B2DE3FF",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b2c04b77418c0264f2f7dbc_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 129,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 111,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 6.54,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 7,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-24T14:53:17.924Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3lNRFExTURBd01EQT06YVRaaU1UUmlNV00zWWpRM05qQmxZekF3WlRKbU4yUmlOQT09",
+   "node": {
+    "id": "6b14b1c7b4760ec00e2f7db4",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Merry Christmas. Five minutes before the day gets busy.\n\nKnee drive, knee pull, toy soldiers, lunge and twist, toe touch.\n\nNo workout today. Just move a little and enjoy your people. \ud83c\udf84\n\nSend this to someone you're spending today with.\n\n#MorningRoutine #Mobility #NowTimeFitness",
+    "dueAt": "2026-12-25T13:15:00.000Z",
+    "sentAt": "2026-12-25T13:18:44.910Z",
+    "createdAt": "2026-12-06T00:52:23.561Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/64_12-16_V11_flow.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/w-zNTGmllP0bwudU4QElmgf8uiG_27iFhvOdNjfpGx0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F64_12-16_V11_flow.mp4",
+      "video": {
+       "durationMs": 44933,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "value": 26,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 7.82,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 578,
+      "unit": "count"
+     },
+     {
+      "type": "shares",
+      "name": "Shares",
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "saves",
+      "name": "Saves",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "totalTimeWatched",
+      "name": "Watch Time (min)",
+      "description": "Total time watched in minutes",
+      "value": 70.84,
+      "unit": "count"
+     },
+     {
+      "type": "averageTimeWatched",
+      "name": "Avg. Watch Time (sec)",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "value": 9.66,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 409,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T03:17:25.704Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3lNVEEzTVRJd01EQT06YVRaaU1tVTRPV0l3TldFeVltUm1PV0U0T0dabE1tWXhNZz09",
+   "node": {
+    "id": "6b2e89b05a2bdf9a88fe2f12",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "",
+    "dueAt": "2026-12-25T14:58:32.000Z",
+    "sentAt": "2026-12-25T14:58:32.000Z",
+    "createdAt": "2026-12-25T14:58:32.000Z",
+    "channelId": "6ac4a9f96a5c39ccb62cfe8a",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m78/AQM9xsbGx8mloQ4iZue6_C7HIqi0rUhAWUkftWM3j9jEtd_UMCTzWZytY0lNS6t9zVTv14wDJQ3q8E9BqYAmnOKhgXVwln4JBdeU_u8.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=XHEMLlH7RUsQ7kNvwFyXHe1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uU1RPUlkuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjEzMzkzNjY2MzkxMDg4OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI2LCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a6c2937fcf69d8dc&_nc_vs=HBksFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0M2RjZBODhDQUM2ODQxMjJBRkI4RDc4RDNBRkFEQjI4X3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhRaWdfeHB2X3BsYWNlbWVudF9wZXJtYW5lbnRfdjIvMUQzMkUyOThBRjRGNERGNDg0NDBCRTVFN0YyMjg1NERfYXVkaW9fZGFzaGluaXQubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtLnmo27s8oHFQIoAkMzLBdARndsi0OVgRgSZGFzaF9iYXNlbGluZV8xX3YxEQB16AdllKkBAA&_nc_gid=uExt8RHUY5qLwOJcq_Ow8Q&edm=AK7dULIEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKYgUcxjO_svtJnTzmf7fo9he59tynm717tgVGI7kQh9bXjKIz5AELvAaR_AIC6iWgGcwZ6ZE9WnQ&_nc_enc=U42y65kOIFG0j67Fn_tOf_k-EBa99uYTqLZIxu0cIVofSYK-STKy_GeBHyBux6SE5HtIgusMUKIpRX7_fP1VILprBwonQ7fGotXz66MsTUX5itcvtAEniMzTvaptRen5k9k4EbOCcIBrqajV&oh=00_AQX7GUf36XN0Y1T9fhpG5nZ0fE99qAxUa80CYSN1MmwnYw&oe=6B306ACA",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6ac4a9f96a5c39ccb62cfe8a/6b2e89b05a2bdf9a88fe2f12_thumbnail.jpg",
+      "video": {
+       "durationMs": 0,
+       "containerFormat": null,
+       "videoCodec": null,
+       "frameRate": null,
+       "title": null,
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "views",
+      "name": "Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "value": 99,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 92,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Replies",
+      "description": "Replies to your Story \u2014 direct-message responses. Returns 0 for viewers in Europe and Japan.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.19,
+      "unit": "percentage"
+     },
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "The number of likes/reactions your post received.",
+      "value": 1,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T14:48:33.057Z"
+   }
+  }
+ ],
+ "pageInfo": {
+  "startCursor": "WkRFM09UVXpOVE16TURBd01EQT06YVRaaFpUWTRZMk15TVdWbE1UY3lZMlEyWkdRd09ERm1OQT09",
+  "endCursor": "WkRFM09UZ3lNVEEzTVRJd01EQT06YVRaaU1tVTRPV0l3TldFeVltUm1PV0U0T0dabE1tWXhNZz09",
+  "hasPreviousPage": false,
+  "hasNextPage": false
+ }
+}

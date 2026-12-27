@@ -1,0 +1,2026 @@
+{
+ "edges": [
+  {
+   "cursor": "WkRFM09UTXhPVE16TURBd01EQT06YVRaaFl6UmhPRGRrWkRnd056Z3lOR00wWm1OalpERmpNQT09",
+   "node": {
+    "id": "6ac4a87dd807824c4fccd1c0",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Average participation in corporate wellness programs: 6\u20138%.\n\nYou're paying for 100%.\n\nRun that against any other line item and see how it sounds. Software licensed for the whole company that 8% log into. A training program 8% complete. Office space 8% of people use.\n\nAny of those would trigger a review. Wellness doesn't, because it's filed under \"the right thing to do\" rather than under things that are supposed to work.\n\nI think that framing has done more damage to this category than any bad vendor. It lowers the bar to intention. And once the bar is intention, nobody checks the number.\n\nHere's the more useful frame: employee wellness is an operational program with a measurable adoption rate, and if adoption is 8%, the program has failed regardless of how good the underlying content is.\n\nThat's not cynicism about wellness. It's taking it seriously enough to hold it to the standard you'd hold anything else you bought.\n\nWhat's your actual utilization? Not enrollment \u2014 usage. If nobody can answer that in one number, that's the finding.\n\n#CorporateWellness #HRLeadership #BenefitsStrategy #EmployeeEngagement",
+    "dueAt": "2026-10-28T13:15:00.000Z",
+    "sentAt": "2026-10-28T13:16:00.294Z",
+    "createdAt": "2026-10-06T07:51:25.255Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/png",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/c93939e0d3a3adfff3704c418dcc107f17fa7b58/content/visuals/stat-04-eight-percent.png",
+      "thumbnail": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/c93939e0d3a3adfff3704c418dcc107f17fa7b58/content/visuals/stat-04-eight-percent.png",
+      "image": {
+       "width": 1080,
+       "height": 1080,
+       "altText": "Navy stat card. Six to eight percent average participation in corporate wellness programs. You are paying for 100%. Source industry benchmark.",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.7,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 37,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 26,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.675Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTXpOall4TURBd01EQT06YVRaaFkyRmtZMlZoWldRNU1tVmtPR1poTldVNE1XRXpaQT09",
+   "node": {
+    "id": "6acadceaed92ed8fa5e81a3d",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Two months left in the year. Here's what I'd want to know if I were you.\n\nI'm a one-person company. I can take on a limited number of corporate partners at a time, and I'd rather say that plainly in October than find out in February that I've overcommitted and someone's program is suffering for it.\n\nSo if you're weighing this for next year, the useful version of the conversation is short: what's your headcount, what have you already got, and what would you need to see to justify continuing it.\n\nFifteen minutes. I'll tell you honestly whether the Pilot Sprint makes sense for your team or whether you'd be better served by something else \u2014 including nothing, which is sometimes the right answer for a company that's already doing this well.\n\nI'm not going to build urgency that isn't real. There's no expiring discount and no fake scarcity. Just a calendar that fills.\n\nIf your people had a hard year and you'd like January to look different, this is a reasonable month to have the conversation.\n\nComment PILOT, or reach me at nowtimehf.com/contact.\n\n#CorporateWellness #VeteranOwned #SDVOSB #HRLeadership",
+    "dueAt": "2026-10-30T13:15:00.000Z",
+    "sentAt": "2026-10-30T13:15:19.952Z",
+    "createdAt": "2026-10-11T00:48:42.526Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.14,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 187,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 129,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.622Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTJNamc1TURBd01EQT06YVRaaFkyRmtZMlZrWXpSa1pUSmtNbUl4TWpRMU16WTFOZz09",
+   "node": {
+    "id": "6acadcedc4de2d2b12453656",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Open enrollment is the one month a year your entire workforce actually reads a benefits document.\n\nThen they don't think about it again until next year.\n\nThat's the design flaw hiding inside almost every benefits package: the moment of maximum attention is followed by eleven months of silence. You buy for the enrollment window, but the problem you're buying against runs all year.\n\nAsk it this way instead: what in this package will someone use in March?\n\nNot enroll in. Use.\n\nMost of the list won't survive that question. The gym stipend won't. The app nobody opens won't. The EAP hotline is designed not to be used until something breaks.\n\nI'm not saying cut them. I'm saying know which line items are insurance and which ones are supposed to change behavior \u2014 because they're being budgeted as if they're the same thing, and they aren't.\n\nThe ones meant to change behavior need a March plan. Otherwise you're buying a very expensive enrollment season.\n\nWhat's on your list this year that someone will still be using in the spring?\n\n#OpenEnrollment #HRLeadership #BenefitsStrategy #EmployeeWellbeing",
+    "dueAt": "2026-11-02T14:15:00.000Z",
+    "sentAt": "2026-11-02T14:15:17.670Z",
+    "createdAt": "2026-10-11T00:48:45.658Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.56,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 117,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 85,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.635Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTRNREUzTURBd01EQT06YVRaaFpEUXhOMkpqWVdVeE56TmtObVV3TUdSa1lqZzNNZz09",
+   "node": {
+    "id": "6ad417bcae173d6e00ddb872",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "\"Let's revisit this in the new year.\"\n\nI get this every fall, and I understand it. Q4 is full. Budgets are locked. Nobody wants a new vendor conversation in the middle of enrollment season.\n\nHere's the problem with January.\n\nYour open enrollment is now. The decisions being made this month set what your people have access to for the next twelve. If wellness isn't in that package, it isn't in their year either \u2014 and revisiting in January means revisiting something you can't change until next year's enrollment.\n\nMeanwhile the burnout doesn't wait for your fiscal calendar. Q4 is when it peaks: deadlines compress, holidays add load, and the people carrying the most are the ones least likely to say so.\n\nSo \"let's revisit in the new year\" usually means: let it run untreated through the hardest quarter, then start the conversation from scratch.\n\nThe alternative isn't signing something today. It's running one workshop before December so you walk into January holding participation data instead of a maybe.\n\nYou don't need budget approval to get evidence. You need one session.\n\nComment PILOT and I'll show you what fits before year-end.\n\n#OpenEnrollment #HRStrategy #CorporateWellness #Q4",
+    "dueAt": "2026-11-04T14:15:00.000Z",
+    "sentAt": "2026-11-04T14:15:40.760Z",
+    "createdAt": "2026-10-18T00:50:04.080Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/png",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/7e61f8674bb7b777f049e25bc7af50fb2d7d3141/content/visuals/card-13-new-year.png",
+      "thumbnail": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/7e61f8674bb7b777f049e25bc7af50fb2d7d3141/content/visuals/card-13-new-year.png",
+      "image": {
+       "width": 1080,
+       "height": 1080,
+       "altText": "Navy card, Objection 13. Question: Let's revisit this in the new year. Answer: Your open enrollment is now. So is their burnout.",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 60,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 42,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.644Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTVOelExTURBd01EQT06YVRaaFpEUXhOMk13T1RNNE5EQTVaakZrTUdGak9EY3daQT09",
+   "node": {
+    "id": "6ad417c0938409f1d0ac870d",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "\"You're a one-person company.\"\n\nYes. That's the product.\n\nIt's a fair thing to raise, so let me answer it straight rather than dance around it.\n\nWhen you hire a large wellness vendor, you get a platform, an implementation team, and an account manager who is responsible for eleven other accounts. When engagement drops in month three, it shows up in a quarterly review, if it shows up at all.\n\nWhen you hire me, engagement dropping in month three is my problem that week. There's no queue and nobody to escalate to. I see the numbers, I chase the people who went quiet, and I answer for it directly.\n\nThat's a real trade-off and I won't pretend otherwise: I can't onboard four thousand employees next Monday. If you need that, hire someone who can.\n\nBut for a 50\u2013200 person company, \"one accountable human\" isn't a limitation. It's the whole thing you couldn't buy from the enterprise vendor at any price.\n\nI'm a service-disabled veteran-owned small business. My name is on this. I don't get to burn clients and move on to the next logo.\n\nSmall enough to answer the phone. Structured enough to prove it worked.\n\n#VeteranOwned #SDVOSB #CorporateWellness #SmallBusiness",
+    "dueAt": "2026-11-06T14:15:00.000Z",
+    "sentAt": "2026-11-06T14:15:42.282Z",
+    "createdAt": "2026-10-18T00:50:08.852Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/png",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/7e61f8674bb7b777f049e25bc7af50fb2d7d3141/content/visuals/card-12-one-person.png",
+      "thumbnail": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/7e61f8674bb7b777f049e25bc7af50fb2d7d3141/content/visuals/card-12-one-person.png",
+      "image": {
+       "width": 1080,
+       "height": 1080,
+       "altText": "Navy card, Objection 12 of the What HR Directors Ask series. Question: You're a one-person company. Answer: One person is accountable. That's the product.",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5.88,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 34,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 23,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.647Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXhPVGN6TmpVMU9UTT06YVRaaFl6UmhPRFl5WkRnd056Z3lOR00wWm1OalkyWTVNQT09",
+   "node": {
+    "id": "6ac4a862d807824c4fcccf90",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Q4 is when burnout peaks and reporting goes silent.\n\nThe two happen together, and they're related.\n\nDeadlines compress into a shorter month. Holiday cover means fewer people carrying the same load. Year-end reviews are close enough that nobody wants to be the person who says they're struggling. And there's an unspoken sense that everyone just has to get to January.\n\nSo the load goes up and the signal goes down. Your engagement survey in November will look better than October felt.\n\nThis is the specific reason I don't rely on self-reporting to know how a program is going. People under-report exactly when they're most stretched, which is exactly when you need to know.\n\nParticipation data doesn't have that problem. Someone quietly stopping is visible whether or not they're willing to say anything.\n\nIf you're planning a check-in this quarter, don't lead with \"how's everyone doing?\" You'll get \"fine.\"\n\nLook at who's stopped showing up to the things they used to. That's the honest answer.\n\n#Burnout #HRLeadership #Q4 #EmployeeEngagement",
+    "dueAt": "2026-11-09T04:09:25.593Z",
+    "sentAt": "2026-11-09T04:09:26.550Z",
+    "createdAt": "2026-10-06T07:50:58.718Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 5,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.78,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 281,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 211,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.636Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXlNek0zTURBd01EQT06YVRaaFpHUTFNalF6TTJRMVlqSTNNRE0yWW1Ga05ERTJZUT09",
+   "node": {
+    "id": "6add52433d5b27036bad416a",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Burnout shows up on your insurance renewal before it shows up in a survey.\n\nBurned-out employees are 63% more likely to take a sick day and 23% more likely to visit the ER. (Gallup)\n\nRead that second number again with your benefits renewal open.\n\nSick days are visible. You can pull them in a report. ER visits aren't \u2014 they surface a year later as claims experience, folded into a premium increase that nobody connects back to the team that was running on empty last spring.\n\nThat's why burnout keeps getting filed under culture. Its costs arrive in a different department, on a different calendar, under a different name.\n\nI'm not a medical provider, and I won't claim a wellness program lowers anyone's claims on its own. What it can do is catch the slide earlier \u2014 when someone quietly stops showing up to the things they used to, which tends to happen well before the sick days start.\n\nIf you're looking at a renewal this quarter, put two lists side by side: where your sick days concentrate, and who's gone quiet. Check whether they're the same names.\n\n#BenefitsStrategy #HRLeadership #EmployeeWellbeing #Burnout",
+    "dueAt": "2026-11-09T14:15:00.000Z",
+    "sentAt": "2026-11-09T14:15:38.713Z",
+    "createdAt": "2026-10-25T00:50:11.332Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/png",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/bb5e83ac6cba8926978317672bcb57123e189736/content/visuals/stat-05-sick-days.png",
+      "thumbnail": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/bb5e83ac6cba8926978317672bcb57123e189736/content/visuals/stat-05-sick-days.png",
+      "image": {
+       "width": 1080,
+       "height": 1080,
+       "altText": "Navy stat card. Burned-out employees are 23% more likely to visit the ER and 63% more likely to take a sick day. Burnout shows up on the renewal. Source Gallup.",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.13,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 32,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 19,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.629Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXpNakE0TVRNeE5EQT06YVRaaFpqTTRNMlEyWW1JeE1qTTNPRGc0WlRBMU5EUmpaZz09",
+   "node": {
+    "id": "6af383d6bb1237888e0544cf",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "Happy Birthday, Marines!\n\n#usmc #marinecorpsbirthday #semperfi #oohrah",
+    "dueAt": "2026-11-10T14:26:53.140Z",
+    "sentAt": "2026-11-10T14:26:53.140Z",
+    "createdAt": "2026-11-10T14:26:53.140Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://media.licdn.com/dms/image/v2/D4E22AQFGXl2UAfv_6g/feedshare-shrink_1280/B4EaHF2sNPHAAM-/0/1794320811152?e=1795651200&v=beta&t=KtwiEyD7ILrfuQDVB05SplXDoDCelbF3yIShaOVcI4Y&expires-ts=1795651200000",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4E22AQFGXl2UAfv_6g/feedshare-shrink_1280/B4EaHF2sNPHAAM-/0/1794320811152?e=1795651200&v=beta&t=KtwiEyD7ILrfuQDVB05SplXDoDCelbF3yIShaOVcI4Y&expires-ts=1795651200000",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     },
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://media.licdn.com/dms/image/v2/D4E22AQFGE32KNenySQ/feedshare-image-high-res/B4EaHF2sHOKgAU-/0/1794320810757?e=1795651200&v=beta&t=2HKkBnlZfIBVQfbyVGoLA3ygZ9eL3moFuhCAdU8DdBQ&expires-ts=1795651200000",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4E22AQFGE32KNenySQ/feedshare-image-high-res/B4EaHF2sHOKgAU-/0/1794320810757?e=1795651200&v=beta&t=2HKkBnlZfIBVQfbyVGoLA3ygZ9eL3moFuhCAdU8DdBQ&expires-ts=1795651200000",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     },
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6a8d2563ccaf649a67107d76/6af383d6bb1237888e0544cf_2_thumbnail.jpg",
+      "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6a8d1f90e4c52043676060b1/6a8d2563ccaf649a67107d76/6af383d6bb1237888e0544cf_2_thumbnail.jpg",
+      "image": {
+       "width": 0,
+       "height": 0,
+       "altText": "",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 8,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 8.42,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 95,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 57,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.628Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTBNRFkxTURBd01EQT06YVRaaFpHUTFNalF6TTJRMVlqSTNNRE0yWW1Ga05ERTVOQT09",
+   "node": {
+    "id": "6add52433d5b27036bad4194",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Veterans Day. A good day to explain where this business actually came from.\n\nI spent 15 years coaching individuals before I understood why companies fail at this.\n\nMarine Corps first. Operation Iraqi Freedom. Then the gym floor \u2014 personal training, boxing, running gyms.\n\nFifteen years of watching one pattern repeat: a person changes when someone builds them structure and then actually checks in. Not when they're inspired. When they're accountable to something.\n\nThen I started talking to HR leaders and found the corporate version of the same story. Good intentions. Real budgets. Programs with no structure and nobody following up.\n\nSame failure, bigger scale.\n\nThat's why Now Time exists for companies and not just individuals. Not another app to download and forget \u2014 a system with the two things I've never once seen transformation happen without.\n\nStructure. Accountability.\n\nEverything else in this industry is a variation on those two, or a distraction from them.\n\nWe're onboarding corporate partners now, and watching gym-floor principles hold up at company scale has been the most interesting problem I've worked on.\n\nMore soon.\n\n#FounderJourney #CorporateWellness #VeteranOwned #Leadership",
+    "dueAt": "2026-11-11T14:15:00.000Z",
+    "sentAt": "2026-11-11T14:15:26.785Z",
+    "createdAt": "2026-10-25T00:50:11.793Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.56,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 78,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 56,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.658Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTFOemt6TURBd01EQT06YVRaaFpHUTFNalEwWW1Rek0yTmxPVGxqTXpSaVpEQTROQT09",
+   "node": {
+    "id": "6add5244bd33ce99c34bd084",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Here's exactly what the Pilot Sprint is, because \"pilot\" can mean anything.\n\nOne 60-minute live workshop. Your team picks one of three: Battle-Tested Resilience, The Executive Athlete, or Mindfulness at Work. I run it live, and attendance is the point \u2014 it's the one moment everyone is in the same room at the same time.\n\nThirty days of platform access for everyone who attended. Short programming built to fit a lunch break, not a 90-minute gym session.\n\nOne engagement report at the end. Who used it, how often, where people dropped off, and self-reported energy and stress against their own baseline. Aggregate only. No individual health data, because I never collect it.\n\n$1,500\u2013$2,500 depending on headcount. One time. No contract after it.\n\nThat's the whole thing.\n\nIt exists because the worst version of this industry asks you to commit a year before you've seen it work on your actual people. I'd rather earn the second conversation with a number than argue for it with a brochure.\n\nIf the report is good, you walk into your next budget meeting holding evidence. If it isn't, you've learned something real about your team for the cost of a single workshop.\n\nComment PILOT and I'll show you what it looks like for your headcount.\n\n#CorporateWellness #HRStrategy #EmployeeEngagement #VeteranOwned",
+    "dueAt": "2026-11-13T14:15:00.000Z",
+    "sentAt": "2026-11-13T14:15:23.247Z",
+    "createdAt": "2026-10-25T00:50:12.234Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.33,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 30,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 23,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.632Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTRNemcxTURBd01EQT06YVRaaFpHUTFNalEwTTJRMVlqSTNNRE0yWW1Ga05ERmpaZz09",
+   "node": {
+    "id": "6add52443d5b27036bad41cf",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "\"We'll launch a step challenge in January.\"\n\nYou can. Here's what usually happens.\n\nWeek one, the leaderboard fills up. The names at the top are the people who already run, already track their steps, already would have done it anyway. They're great. They weren't your problem.\n\nWeek three, the board goes quiet. Week six, it's three people and an automated reminder.\n\nThat isn't a failure of effort. It's a selection effect. A voluntary challenge recruits whoever was already motivated, which is a big part of why the industry average sits at 6\u20138% participation.\n\nThe people you're actually worried about \u2014 the overloaded manager, the high performer who's stopped volunteering for things \u2014 don't join leaderboards. A public ranking is the last place a struggling person wants to appear.\n\nSo by all means run something in January. Just change what you measure. Not who won. Who never started, and who stopped in week two.\n\nThat list is the program. The leaderboard is decoration.\n\n#EmployeeEngagement #CorporateWellness #HRLeadership #WellnessStrategy",
+    "dueAt": "2026-11-16T14:15:00.000Z",
+    "sentAt": "2026-11-16T14:15:40.254Z",
+    "createdAt": "2026-10-25T00:50:12.904Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "ImageAsset",
+      "id": null,
+      "type": "image",
+      "mimeType": "image/png",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/bb5e83ac6cba8926978317672bcb57123e189736/content/visuals/card-16-january-challenge.png",
+      "thumbnail": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/bb5e83ac6cba8926978317672bcb57123e189736/content/visuals/card-16-january-challenge.png",
+      "image": {
+       "width": 1080,
+       "height": 1080,
+       "altText": "Navy card, Objection 16. Question: We'll do a step challenge in January. Answer: Then measure who never started, not who won.",
+       "isAnimated": false,
+       "animatedThumbnail": null,
+       "userTags": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.78,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 36,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 21,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.645Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXdNVEV6TURBd01EQT06YVRaaFpUWTRZMkl5TXpkak1XRmpaREpoTUdSa01ETmtOQT09",
+   "node": {
+    "id": "6ae68cb237c1acd2a0dd03d4",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "One question will tell you more about a wellness vendor than their entire sales deck.\n\n\"Can you show me a real engagement report from month three of an existing client?\"\n\nNot month one. Everything looks good in month one \u2014 novelty does the work.\n\nMonth three is where programs actually live or die. It's when the launch energy is gone, the reminders get ignored, and you find out whether anyone is structurally responsible for the people who drifted off.\n\nWatch how the vendor answers.\n\nIf they send a case study with a testimonial and no numbers, that's an answer. If they talk about features instead of usage, that's an answer. If they say the data is confidential, ask for an anonymized version \u2014 any vendor who actually tracks this has one.\n\nThe good answer looks boring: a participation curve, a dip, and a specific description of what they did about the dip.\n\nI'd hold me to the same standard. Comment DATA and I'll send you the format I report in, so you know exactly what to ask anyone you're evaluating \u2014 including me.\n\n#HRLeadership #BenefitsStrategy #CorporateWellness #VendorSelection",
+    "dueAt": "2026-11-18T14:15:00.000Z",
+    "sentAt": "2026-11-18T14:15:19.302Z",
+    "createdAt": "2026-11-01T00:49:54.874Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.55,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 88,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 53,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.625Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXhPRFF4TURBd01EQT06YVRaaFpUWTRZMkl6WmpBNU9EUmxaV1l6TXpOa09UTm1NQT09",
+   "node": {
+    "id": "6ae68cb3f0984eef333d93f0",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Your wellness program runs through your managers whether you designed it that way or not.\n\nAn employee doesn't experience \"the benefits package.\" They experience whether their manager noticed they've been off for three weeks, and what happened when they mentioned it.\n\nThat's where most programs quietly fail. The platform gets bought at the company level. The noticing is left to people who were never told it's part of the job, never shown what to look for, and never given anything to offer once they do notice.\n\nSo a struggling employee gets a sympathetic manager and nowhere to send them. Which, from the outside, looks exactly like a manager who doesn't care.\n\nThree things fix most of it, and none cost much:\n\nTell managers that noticing is part of the role.\nGive them two or three concrete things they can actually offer.\nShow them the participation data for their team, so the quiet ones are visible.\n\nThe program is the infrastructure. Managers are the delivery.\n\nWhat does a manager at your company actually do today when someone says they're struggling?\n\n#Leadership #HRLeadership #EmployeeWellbeing #Management",
+    "dueAt": "2026-11-20T14:15:00.000Z",
+    "sentAt": "2026-11-20T14:15:20.630Z",
+    "createdAt": "2026-11-01T00:49:55.386Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.1,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 91,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 63,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.620Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTBORE16TURBd01EQT06YVRaaFpUWTRZMkl6WmpBNU9EUmxaV1l6TXpOa09UUmpPUT09",
+   "node": {
+    "id": "6ae68cb3f0984eef333d94c9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Thanksgiving week. Here's one thing worth doing before the long weekend, and it takes about four minutes.\n\nThink of the two or three people on your team you never worry about. The ones who always deliver, never complain, and quietly absorb whatever lands on them.\n\nSend each of them two lines. Specific, not generic.\n\nNot \"thanks for all you do.\" Something like: \"The way you handled the Henderson handoff kept three other people from having a bad week. I noticed.\"\n\nThat's it. No meeting, no gift card, no survey.\n\nThe reliable ones are the least likely to be thanked specifically, because nothing they do ever becomes a visible problem. Their work is the absence of fires.\n\nRecognition that names the actual thing is rare enough that people remember it for a long time. It costs nothing, and it's the cheapest retention move available to any manager.\n\nDo it Wednesday, before everyone logs off.\n\n#Leadership #EmployeeRetention #Management #Thanksgiving",
+    "dueAt": "2026-11-23T14:15:00.000Z",
+    "sentAt": "2026-11-23T14:15:22.695Z",
+    "createdAt": "2026-11-01T00:49:55.935Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.48,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 419,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 185,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.652Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTJNVFl4TURBd01EQT06YVRaaFpXWmpOelExWkRaaVltRmxObVpoTVdKalpqWmlOZz09",
+   "node": {
+    "id": "6aefc745d6bbae6fa1bcf6b6",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Participation in almost everything drops in December. Plan for it now, or explain it in January.\n\nHolidays, travel, year-end deadlines, school events. Your people's calendars fill with things that are genuinely more important than a wellness app, and they should.\n\nThe mistake is treating the December dip as failure. It isn't. It's predictable, and anything predictable can be designed for.\n\nWhat that looks like in practice:\n\nShrink the ask. Ten-minute sessions instead of thirty. One habit instead of five.\nName it out loud. \"December is maintenance month\" gives people permission to do less without quitting entirely.\nWatch who returns in January, not who dropped in December. Coming back is the real signal.\n\nThe programs that hold through the holidays aren't the ones that push harder in December. They're the ones that lowered the bar on purpose and kept the thread intact.\n\nIf your program has no December plan, it has a January restart problem.\n\nWhat does your team's version of a \"maintenance month\" look like?\n\n#EmployeeEngagement #HRStrategy #CorporateWellness #Holidays",
+    "dueAt": "2026-11-25T14:15:00.000Z",
+    "sentAt": "2026-11-25T14:15:22.700Z",
+    "createdAt": "2026-11-08T00:50:13.186Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.55,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 181,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 134,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.677Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXdORGd4TURBd01EQT06YVRaaFpXWmpOelExTWpJNVltWXdOV1JoWmpneU1EWm1aQT09",
+   "node": {
+    "id": "6aefc745229bf05daf8206fd",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "There are 31 days left in the year. Here's the entire business case for wellness in three numbers.\n\n76% of employees experience burnout at work at least sometimes. (Gallup)\n\nReplacing one employee costs 6\u20139 months of their salary. (SHRM)\n\nThe average corporate wellness program reaches 6\u20138% of employees.\n\nRead them in order. A problem most of your people have. A cost you can calculate from your own payroll. And a typical response that misses more than nine in ten of the people it was bought for.\n\nNothing in that sequence requires a leap of faith. You can check every number against your own data: your exit interviews, your backfill costs, your current utilization.\n\nThat's the conversation I'd want to have before budgets lock for next year. Not a pitch. Your three numbers, side by side.\n\nThe Pilot Sprint is one workshop and thirty days. It fits in December if you want to start the year with your own participation data instead of the industry average.\n\nComment PILOT and I'll send you what it looks like for your headcount.\n\n#CorporateWellness #HRLeadership #BusinessCase #EmployeeRetention",
+    "dueAt": "2026-11-30T14:15:00.000Z",
+    "sentAt": "2026-11-30T14:15:19.012Z",
+    "createdAt": "2026-11-08T00:50:13.600Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.87,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 268,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 201,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.643Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXlNakE1TURBd01EQT06YVRaaFpqRmpZVFEzWlRjM1lqa3pOV0kxTWpsbVpEazRZZz09",
+   "node": {
+    "id": "6af1ca47e77b935b529fd98b",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The resignations you'll receive in January are being decided this month.\n\nFew people quit in December. The bonus hasn't cleared, the holidays are coming, and starting a job search in the last two weeks of the year feels pointless. So people wait.\n\nBut waiting isn't the same as staying. December is when a tired employee does the quiet math: another year of this, or not. By the time the letter lands on your desk in January, the decision is weeks old.\n\nThat's what makes it expensive. Replacing one employee costs 6\u20139 months of their salary. (SHRM) And you rarely lose the person who was already looking. You lose the reliable one who stopped raising their hand in October and nobody noticed.\n\nYou can't stop every January resignation. Some of them are healthy. But you can find out who's at risk while there's still time to do something about it.\n\nThree things worth doing before the break:\n\nLook at who has stopped showing up to optional things.\nAsk managers which of their people they'd least want to lose, then ask when they last had a real conversation with them.\nGive people one concrete thing to look forward to in Q1 that isn't another all-hands.\n\nNone of it costs much. All of it is cheaper than a backfill.\n\nWho on your team would you least want to see resign in January?\n\n#EmployeeRetention #HRLeadership #Burnout #CorporateWellness",
+    "dueAt": "2026-12-02T14:15:00.000Z",
+    "sentAt": "2026-12-02T14:15:19.142Z",
+    "createdAt": "2026-11-09T13:27:35.704Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 774,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 29,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.15,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 533471,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 404299,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.639Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXpPVE0zTURBd01EQT06YVRaaFpqa3dNV1V4WlRWaE1URXpORGszWVdJNVpEaGxOdz09",
+   "node": {
+    "id": "6af901e1e5a113497ab9d8e7",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The people most likely to quit in January are the least likely to fill out your engagement survey.\n\nThink about who actually answers it. The engaged ones, mostly. The person who's already mentally gone either skips it or clicks \"agree\" all the way down to make it go away.\n\nSo the results come back \"moderately stressed, generally positive,\" and leadership relaxes. Meanwhile the real signal never made it into the data.\n\nA survey tells you how people said they felt on one day. It can't tell you what they're doing.\n\nBehavior can. And you can see most of it without asking a single question:\n\nWho stopped showing up to optional things.\nWho used to push back in meetings and now just agrees.\nWho hasn't taken a real day off all year.\n\nNone of that shows up on a survey. All of it shows up weeks before a resignation letter does.\n\nRead the survey for sentiment. Watch behavior for risk.\n\nWhat's the earliest sign you've ever noticed before someone quit?\n\n#EmployeeEngagement #EmployeeRetention #HRLeadership #Burnout",
+    "dueAt": "2026-12-04T14:15:00.000Z",
+    "sentAt": "2026-12-04T14:15:21.531Z",
+    "createdAt": "2026-11-15T00:50:41.633Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 5,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.52,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 395,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 286,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.654Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTBOVE16T0RRNU9UVT06YVRaaU1UUTNaak5rTlRSa05EVXdPV0ZsT0RSa05XUXpOUT09",
+   "node": {
+    "id": "6b147f3d54d4509ae84d5d35",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "If any leaders/HR want to run a free burnout cost estimate, here is a link for mine that built. Send me feedback or questions! https://lnkd.in/gTTcbu4h",
+    "dueAt": "2026-12-05T06:49:44.995Z",
+    "sentAt": "2026-12-05T06:49:44.995Z",
+    "createdAt": "2026-12-05T06:49:44.995Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 7.69,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 26,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 20,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.661Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTJOVEk1TURBd01EQT06YVRaaFpqa3dNV1V5WXpWaU16WTBaVEEyTWpJM01UQXpaZz09",
+   "node": {
+    "id": "6af901e2c5b364e06227103f",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Your holiday party won't keep anyone who's already decided to leave.\n\nI'm not against the party. Go. Have a good time. Thank your people.\n\nBut a lot of companies quietly count it as the year's big morale move. Open bar, a speech, a gift card. Then Monday comes and nothing is different.\n\nThe person running on empty still is. They just had a nice night first.\n\nHere's the test I'd put on anything in a culture or wellness budget: what's different two weeks later?\n\nThe things that actually move people look boring next to an open bar:\n\nA five-minute check-in that isn't about the project.\nOne small habit people can do at their desk, every day.\nA follow-up in week two, because week two is when everyone drifts.\n\nThe party is a moment. Retention is a rhythm. You need both. Just don't confuse them.\n\nIf you split your culture budget into \"moments\" and \"rhythm,\" which side is bigger?\n\n#Leadership #CompanyCulture #EmployeeRetention #HRLeadership",
+    "dueAt": "2026-12-07T14:15:00.000Z",
+    "sentAt": "2026-12-07T14:15:29.498Z",
+    "createdAt": "2026-11-15T00:50:42.051Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.06,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 471,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 347,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.642Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTRNalUzTURBd01EQT06YVRaaFpqa3dNV1V5WWpsaE1UQTJOVGcwWXpkaVkyUTRPQT09",
+   "node": {
+    "id": "6af901e2b9a106584c7bcd88",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "In the Marine Corps, nobody waited for you to say you were struggling. Your leaders were expected to notice first.\n\n\"Know your Marines and look out for their welfare\" is one of the Corps' leadership principles. It isn't a slogan. It means a good squad leader can tell you who slept badly, who got bad news from home, and who's gone quiet, without anyone filling out a form.\n\nMost companies run it the other way around. They wait for people to raise a hand. Then they're surprised by the resignation letter in January.\n\nBurned-out people rarely raise a hand. They just get quieter.\n\nYou don't need a military to lead like this. You need three habits:\n\nKnow one thing about each person's life outside work, and ask about it.\nNotice changes, not just performance. Quiet is data.\nWhen you see something, say something within 24 hours. Not at the next review.\n\nI carry my own physical and mental scars from service. The leaders who made the biggest difference for me didn't have the best programs. They noticed.\n\nWho noticed you when you needed it?\n\n#Leadership #Management #Burnout #VeteranOwned",
+    "dueAt": "2026-12-09T14:15:00.000Z",
+    "sentAt": "2026-12-09T14:15:21.284Z",
+    "createdAt": "2026-11-15T00:50:42.410Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.53,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 158,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 114,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.619Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTVPVGcxTURBd01EQT06YVRaaU1ESXpZemd3WkRWbFlXSm1ZamhqWXpjd1ptRmpaUT09",
+   "node": {
+    "id": "6b023c80d5eabfb8cc70face",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "When a burned-out employee quits, HR posts the job. Everyone else pays the bill.\n\nThe project slips. The team covers the work with overtime. The manager spends months getting the replacement up to speed. Almost none of that lands in HR's budget.\n\nReplacing one employee costs 6\u20139 months of their salary. (SHRM) HR doesn't absorb most of that. The business does.\n\nSame with sick days. Burned-out employees are 63% more likely to take one. (Gallup) HR logs the absence. The team does the work.\n\nThat's why \"wellness is HR's problem\" quietly kills so many programs. It gets funded by the department that sees the least of the cost, and judged by people who never see the savings.\n\nThree things that change the conversation:\n\nPut the turnover cost in front of the line manager who actually carries it.\nShow managers participation numbers for their own team, not the company average.\nMake retention a leadership metric, not just an HR one.\n\nWhen an ops leader sees half their team hasn't engaged with anything in a month, it stops being HR's problem fast.\n\nIn your company, who actually pays when someone burns out?\n\n#Leadership #EmployeeRetention #HRLeadership #Operations",
+    "dueAt": "2026-12-11T14:15:00.000Z",
+    "sentAt": "2026-12-11T14:15:19.916Z",
+    "createdAt": "2026-11-22T00:51:12.832Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 29,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 7,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.13,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 28657,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 22680,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.660Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3dPRGcwT1RZd01qZz06YVRaaU1XUmlZbU13WlRVMk5UVXdNV0psWXpJNU5EUmxZdz09",
+   "node": {
+    "id": "6b1dbbc0e565501bec2944ec",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "updateShopGridLink"
+    ],
+    "via": "network",
+    "text": "Leaving this here\u2026\n\nIf any leaders/HR want to run a free burnout cost estimate.\n\nhere is a link for mine that built. \nSend me feedback or questions! \n\nhttps://lnkd.in/gTTcbu4h\n\n#hrmanagers #leadership #employees #retention #burnout",
+    "dueAt": "2026-12-12T15:14:56.028Z",
+    "sentAt": "2026-12-12T15:14:56.028Z",
+    "createdAt": "2026-12-12T15:14:56.028Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.7,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 54,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 19,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.634Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3lOVGMzTURBd01EQT06YVRaaU1ESXpZemd4WTJNek5qUXhOamxqTVRFNE0ySXhPUT09",
+   "node": {
+    "id": "6b023c81cc364169c1183b19",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "One quiet resignation can cost more than you think. Do the math before you cut wellness from next year's budget.\n\nReplacing one employee costs 6\u20139 months of their salary. (SHRM)\n\nTake a mid-level employee at $70,000.\n\nSix months: $35,000.\nNine months: $52,500.\n\nThat's one person. Not a team. One resignation from someone who was running on empty while nobody noticed.\n\nI'm not going to tell you a wellness program prevents every resignation. Nobody can prove that, and you shouldn't trust anyone who says they can.\n\nBut you can run your own numbers in five minutes:\n\nYour average salary.\nHow many people left last year.\nHow long each backfill took.\n\nMultiply it out. Then decide whether wellness is really the line item to cut.\n\nThe question isn't \"can we afford it?\" It's \"what does it cost us to keep not knowing?\"\n\nWhat did your last resignation actually cost you?\n\n#EmployeeRetention #BusinessCase #HRStrategy #Leadership",
+    "dueAt": "2026-12-14T14:15:00.000Z",
+    "sentAt": "2026-12-14T14:15:19.140Z",
+    "createdAt": "2026-11-22T00:51:13.251Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.81,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 491,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 324,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.655Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzBNekExTURBd01EQT06YVRaaU1ESXpZemd4WkRnMk5HRXdNVEV3TlRnM09XSmhZUT09",
+   "node": {
+    "id": "6b023c81d864a01105879baa",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The first week of January is the one week a year your people are actually open to change. Most companies waste it.\n\nBy week three the inbox is full and the old routine is back. If your wellness email goes out on January 12 because that's when someone got around to writing it, the window is already closed.\n\nSo write it now, before the break. Schedule it for the first Monday back, and keep it short. Three things:\n\nOne ask. Not \"explore our wellness resources.\" Something specific: \"Join a 20-minute session Thursday at noon.\"\n\nOne date. A real one, close enough to commit to. Not \"sometime in Q1.\"\n\nOne name. A person people can reply to. Messages from a named human get answered. Messages from \"the Benefits Team\" get archived.\n\nThat's it. No list of twelve programs. No link to a portal with a login they forgot in March.\n\nThe companies with the best January participation don't have better programs. They asked clearly, on day one, before anyone slid back into the old pattern.\n\nWhat's the one thing you'd ask your team to do in their first week back?\n\n#Leadership #EmployeeEngagement #HRLeadership #CorporateWellness",
+    "dueAt": "2026-12-16T14:15:00.000Z",
+    "sentAt": "2026-12-16T14:15:35.782Z",
+    "createdAt": "2026-11-22T00:51:13.652Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 7.5,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 80,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 45,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.646Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzJNRE16TURBd01EQT06YVRaaU1HSTNOamhqTmpReU9EVm1Zak16TnpSa1l6VmxPUT09",
+   "node": {
+    "id": "6b0b768c64285fb3374dc5e9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Some of your people will spend the holidays deciding whether they're coming back in January.\n\nNot dramatically. Nobody announces it. They finish the year, log off, and use the time away to think.\n\nOnly 42% of burned-out employees tell their manager. And 42% of those say nothing changed after they did. (Mind Share Partners)\n\nSo most of your burned-out people are heading into the break having told no one. And some of the ones who did speak up are heading in feeling ignored.\n\nThere's one cheap thing every manager can do this week. A five-minute conversation with each direct report that isn't about deliverables:\n\n\"Before we break, how are you actually doing this year? Not the project. You.\"\n\nThen the important part:\n\nDon't fix anything in the moment. Just listen.\nWrite down one thing to follow up on.\nActually follow up in the first week of January.\n\nThat's not therapy, and managers shouldn't pretend it is. It's noticing. Most people don't need a solution in December. They need proof that someone saw them.\n\nIf your managers did one thing this week, what would you want it to be?\n\n#Leadership #EmployeeRetention #Burnout #Management",
+    "dueAt": "2026-12-18T14:15:00.000Z",
+    "sentAt": "2026-12-18T14:15:27.399Z",
+    "createdAt": "2026-11-29T00:49:16.752Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5.13,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 39,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 20,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.650Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzROakkxTURBd01EQT06YVRaaU1HSTNOamhrTldVeU56WmxZV1E1Wm1VNFpqRXdNUT09",
+   "node": {
+    "id": "6b0b768d5e276ead9fe8f101",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "If you send emails on December 26th, your team just learned December 26th is a workday.\n\nWhatever the handbook says.\n\nYour people don't learn what's acceptable from the policy. They learn it from you. So this week, one request for every leader reading this: take the time off, and let your team see you do it.\n\nSet the out-of-office and mean it.\nDon't schedule-send emails to land while everyone's off. They still read as \"my boss was working.\"\nIf something truly can't wait, call the one person who needs to know. Don't copy the whole team.\n\nRest isn't a reward for finishing the year. It's what makes the next one possible. The Marine Corps treats leave as part of readiness, not a break from it. That lesson has held up on every team I've worked with since.\n\nThe teams that come back sharp in January usually have leaders who actually disappeared for a few days.\n\nLeaders: are you fully logging off this year, or \"mostly\"?\n\n#Leadership #WorkLifeBalance #Burnout #HRLeadership",
+    "dueAt": "2026-12-21T14:15:00.000Z",
+    "sentAt": "2026-12-21T14:15:29.506Z",
+    "createdAt": "2026-11-29T00:49:17.197Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.6,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 154,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 105,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.623Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3dNelV6TURBd01EQT06YVRaaU1UUmlNV0k1WWpRM05qQmxZekF3WlRKbU56UmxPQT09",
+   "node": {
+    "id": "6b14b1b9b4760ec00e2f74e8",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Save this one for the first week of January. Three questions for your 2027 wellness plan.\n\n1. What did we pay for in 2026, and how many people actually used it?\n\nNot enrolled. Used. If you can't answer this, that's the answer. The industry average participation rate is 6\u20138%. If your vendor can't tell you whether you're above or below it, the first thing to fix is the reporting, not the program.\n\n2. Who did we never reach?\n\nEvery program has a group that never shows up. Usually the busiest managers, the remote employees, and the reliable high performers who never complain. Name them specifically. That group is your 2027 target, not the people who were already doing fine.\n\n3. Who owns the follow-up?\n\nMost wellness programs launch well and then nobody is responsible for what happens in week three. If the honest answer is \"the platform sends reminders,\" there's no owner. Pick a person, or pick a partner who will be that person.\n\nYou don't need a new strategy deck. You need clear answers to these three, written down, before the first budget conversation of the year.\n\nWhich of the three would be hardest for your team to answer today?\n\n#HRStrategy #BenefitsStrategy #EmployeeWellbeing #Planning",
+    "dueAt": "2026-12-23T14:15:00.000Z",
+    "sentAt": "2026-12-23T14:15:20.298Z",
+    "createdAt": "2026-12-06T00:52:09.251Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 3.13,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 32,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 17,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.637Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3lNRGd4TURBd01EQT06YVRaaU1tTmpNV0V5WTJZME1EQXhNVFk0WWpWa1lUWXdOUT09",
+   "node": {
+    "id": "6b2cc1a2cf4001168b5da605",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "I served in the Marine Corps and I have over 25 years of coaching and teaching, and the one thing I keep coming back to is simple.\n\nDiscipline is not a feeling. It is what you do when you are tired, stressed and burned out.\n\nI know burnout because I lived it in a corporate government contracting job. What brought me back was not one big change. It was small daily habits. Train the body. Strengthen the mind. Drink your water. Show up again tomorrow.\n\nSo I made a couple of things that remind me of that every day, the Now Time Training Tee and the Now Time Tumbler.\n\nEvery order supports a veteran owned small business. Thank you for the support!\n\nTraining Tee ($38): https://lnkd.in/gAQiXuga\nTumbler ($32): https://lnkd.in/gw8hDUiE",
+    "dueAt": "2026-12-25T14:15:00.000Z",
+    "sentAt": "2026-12-25T14:15:18.241Z",
+    "createdAt": "2026-12-24T06:54:26.237Z",
+    "channelId": "6a8d2563ccaf649a67107d76",
+    "channelService": "linkedin",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 7.69,
+      "unit": "percentage"
+     },
+     {
+      "type": "impressions",
+      "name": "Impressions",
+      "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+      "value": 26,
+      "unit": "count"
+     },
+     {
+      "type": "reach",
+      "name": "Reach",
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "value": 19,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T21:51:56.679Z"
+   }
+  }
+ ],
+ "pageInfo": {
+  "startCursor": "WkRFM09UTXhPVE16TURBd01EQT06YVRaaFl6UmhPRGRrWkRnd056Z3lOR00wWm1OalpERmpNQT09",
+  "endCursor": "WkRFM09UZ3lNRGd4TURBd01EQT06YVRaaU1tTmpNV0V5WTJZME1EQXhNVFk0WWpWa1lUWXdOUT09",
+  "hasPreviousPage": false,
+  "hasNextPage": false
+ }
+}

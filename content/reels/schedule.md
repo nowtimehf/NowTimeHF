@@ -301,7 +301,9 @@ Send this to someone you're spending today with.
 
 #MorningRoutine #Mobility #NowTimeFitness
 
-## Dec 27 — scheduled — 61_12-13_V12_neck.mp4
+## Dec 27 — draft (replaced by Mike's merch post) — 61_12-13_V12_neck.mp4
+
+> 2026-12-27 check: this Reel (Buffer 6b14b1c81c202fc1dc3ca4a9) is a draft in Buffer, and Mike scheduled his own Instagram post for the same slot ("Train the Body. Strengthen the Mind.", Now Time Training Tee and Tumbler, 6b305fa8eecc05c0d3beadf1). Left as Mike set it. Backlog candidate.
 
 Stiff neck after a week of travel and couches?
 
@@ -315,11 +317,13 @@ Do it daily this week. 🔖 Send it to someone who's been driving all week.
 
 Queued 2026-12-13 (shorts URL, commit e6d5f57; no hooked cut exists for this clip). Buffer ID 6b1debea2efac0defce9cab6.
 
-Last challenge of the year: 30-second wall sit.
+> 2026-12-27 growth pass: line 1 was "Last challenge of the year: 30-second wall sit." and line 3 "Finish 2026 strong. Comment DONE." Holiday-framed Reels were the two weakest of the month (Dec 20: 465 views, Dec 23: 517), so the hook is now a direct challenge question.
+
+Can you hold a wall sit for 30 seconds?
 
 Thighs parallel. Back flat on the wall. Don't stand up early.
 
-Finish 2026 strong. Comment DONE. 👇 Send it to someone and challenge them.
+Comment DONE when you make it. 👇 Send it to someone and challenge them.
 
 Want me in your corner for 2027? VIP coaching link in bio.
 
@@ -404,7 +408,9 @@ Save this for your next session and send it to your sparring partner. 🔖 Want 
 
 #BoxingTips #BoxingDefense #NowTimeFitness
 
-## Jan 10 — scheduled — cut/30_reclined_pigeon_cut.mp4
+## Jan 10 — ready (moved to draft 2026-12-27 to make room for trial T10B; re-queue when a slot frees) — cut/30_reclined_pigeon_cut.mp4
+
+> 2026-12-27: moved back to draft in Buffer (edit_post saveToDraft, same ID 6b2726facdca2b4c2a4d4dd5, caption unchanged). Trials due within 7 days get Instagram slots first. Re-queue for Sun Jan 10 8:15 AM ET (or the next open Sunday) as soon as a slot frees.
 
 Queued 2026-12-20, pinned to https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/30_reclined_pigeon_cut.mp4 (Buffer confirms 18.0s). Buffer ID 6b2726facdca2b4c2a4d4dd5.
 

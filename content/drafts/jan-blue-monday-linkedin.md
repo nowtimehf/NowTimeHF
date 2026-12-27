@@ -4,7 +4,8 @@ platform: LinkedIn
 pillar: The Business Case
 scheduled: 2027-01-18
 created: 2026-11-17
-status: draft
+status: scheduled (Buffer 6b3062f63b7750b7ea3d0467, queued 2026-12-27)
+card: content/visuals/stat-05-sick-days.png (January card re-test, PLAYBOOK LinkedIn rule 1)
 card_retired: content/visuals/stat-05-sick-days.png
 rewritten: 2026-12-24 (viral pattern, text-only; see content/growth/PLAYBOOK.md)
 ---

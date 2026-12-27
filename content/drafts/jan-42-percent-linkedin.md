@@ -2,7 +2,8 @@
 topic: Your quietest employee might be your most burned out
 platform: LinkedIn
 pillar: The Engagement Gap
-scheduled: 2027-01-15
+scheduled: 2027-02-15
+moved: 2026-12-27 from Jan 15 (that slot now carries the follow-up to the Dec 11 outlier, jan-who-pays-followup-linkedin.md)
 created: 2026-11-17
 status: draft
 card_retired: content/visuals/stat-03-forty-two.png

@@ -1,0 +1,4360 @@
+{
+ "edges": [
+  {
+   "cursor": "WkRFM09UTXlNRE15TURBd01EQT06YVRaaFpHUTFNalk1TmpnNE4yRXlaV1pqTVdVeE1HSTNNdz09",
+   "node": {
+    "id": "6add52696887a2efc1e10b73",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hands back to the face, feet never stop. One round of pad work.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxing #boxingworkout",
+    "dueAt": "2026-10-28T16:00:00.000Z",
+    "sentAt": "2026-10-28T16:04:36.051Z",
+    "createdAt": "2026-10-25T00:50:49.203Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/06_10-19_X1_pads_round.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/BIJPDPzZAyIqHaYfvyxqNlNXUpVNIVkcorYFtyR5w7Q?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F06_10-19_X1_pads_round.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 8,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.75,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 1195,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-27T05:01:56.222Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTXlPRGsyTURBd01EQT06YVRaaFpHUTFNalpoTTJRMVlqSTNNRE0yWW1Ga05EazVOZz09",
+   "node": {
+    "id": "6add526a3d5b27036bad4996",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "When you reach for the pad, the chin lifts. Reach with the arm, not the head.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingtips #padwork #boxing",
+    "dueAt": "2026-10-29T16:00:00.000Z",
+    "sentAt": "2026-10-29T16:09:27.626Z",
+    "createdAt": "2026-10-25T00:50:50.938Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/15_10-28_S15.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/mYXB6mt9hKOm1KY8Ig1VaD9m0BgEqI42HvJ6OIJ0GLw?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F15_10-28_S15.mp4",
+      "video": {
+       "durationMs": 12500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 8,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.61,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 306,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-28T03:48:09.721Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTXpOell3TURBd01EQT06YVRaaFpHUTFNalppTmpnNE4yRXlaV1pqTVdVeE1HSmpNZz09",
+   "node": {
+    "id": "6add526b6887a2efc1e10bc2",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Knee across, arms wide, shoulders down. 30 seconds each side before bed.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#lowbackpain #stretching #mobility",
+    "dueAt": "2026-10-30T16:00:00.000Z",
+    "sentAt": "2026-10-30T16:05:24.850Z",
+    "createdAt": "2026-10-25T00:50:51.776Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/16_10-29_S16.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/v4aU4EFGnyntq71ComFgi2-0hqiROobbVofazsJ1SyE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F16_10-29_S16.mp4",
+      "video": {
+       "durationMs": 16000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.07,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 281,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-29T03:27:25.017Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTBOakkwTURBd01EQT06YVRaaFpHUTFNalpqTUdJMU16UXpaREEzTUdGak16YzBPQT09",
+   "node": {
+    "id": "6add526c0b5343d070ac3748",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Pad work from the gym floor. Which side of the pads are you on?\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxingcoach #boxing",
+    "dueAt": "2026-10-31T16:00:00.000Z",
+    "sentAt": "2026-10-31T16:03:52.400Z",
+    "createdAt": "2026-10-25T00:50:52.717Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/10_10-23_X3_coach_or_fighter.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/bsTN8NcWRuJIaclws6bUCinBS1MZPJlZUXZaBNV76Xo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F10_10-23_X3_coach_or_fighter.mp4",
+      "video": {
+       "durationMs": 12500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.13,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 47,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-11-30T04:19:21.554Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTFOVEkwTURBd01EQT06YVRaaFpHUTFNalptTmpnNE4yRXlaV1pqTVdVeE1HUmlOZz09",
+   "node": {
+    "id": "6add526f6887a2efc1e10db6",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Snap the punch through the target, then straight back to your face. Fast out, faster back.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingtips #padwork #boxing",
+    "dueAt": "2026-11-01T17:00:00.000Z",
+    "sentAt": "2026-11-01T17:04:23.838Z",
+    "createdAt": "2026-10-25T00:50:55.850Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/18_10-31_S18.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/JOp4nTEFQiSVNqEf14J5DVEiFUgZNIAqZsPMpLn6UEE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F18_10-31_S18.mp4",
+      "video": {
+       "durationMs": 16500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 11,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.11,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 995,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-01T05:22:52.157Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTJNemc0TURBd01EQT06YVRaaFpHUTFNamN3WW1Rek0yTmxPVGxqTXpSaVpEY3dNdz09",
+   "node": {
+    "id": "6add5270bd33ce99c34bd703",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Punch, move, knees and kicks. 40 seconds on, 20 off, 5 rounds.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#kickboxing #homeworkout #cardioworkout",
+    "dueAt": "2026-11-02T17:00:00.000Z",
+    "sentAt": "2026-11-02T17:09:11.382Z",
+    "createdAt": "2026-10-25T00:50:56.632Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/19_11-01_S17.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/TQ6FUzFsybV0-Rv9Wd3u442bvqrZom6marIaaQM-f6Y?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F19_11-01_S17.mp4",
+      "video": {
+       "durationMs": 15500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.52,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 193,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-02T06:20:03.633Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTNNalV5TURBd01EQT06YVRaaFpHUTFNamN4WlRSaVpUaGhOR1E0TmpnMFpUZGhOdz09",
+   "node": {
+    "id": "6add5271e4be8a4d8684e7a7",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Ankle over knee, pull the bottom leg in. 30 seconds each side.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#hipmobility #stretching #mobility",
+    "dueAt": "2026-11-03T17:00:00.000Z",
+    "sentAt": "2026-11-03T17:06:46.038Z",
+    "createdAt": "2026-10-25T00:50:57.461Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/20_11-02_S19.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/GzljJaFuEGSSSe5pinNKNnprm6Ew0snv5-ScEhPiP7U?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F20_11-02_S19.mp4",
+      "video": {
+       "durationMs": 12500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 56,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-03T07:30:23.243Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTRNVEUyTURBd01EQT06YVRaaFpUWTRZMlJoWmpBNU9EUmxaV1l6TXpOa1lUQTVNQT09",
+   "node": {
+    "id": "6ae68cdaf0984eef333da090",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Nobody here is a pro. Nobody skips a round either.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingclass #boxing #fitnessmotivation",
+    "dueAt": "2026-11-04T17:00:00.000Z",
+    "sentAt": "2026-11-04T17:05:23.007Z",
+    "createdAt": "2026-11-01T00:50:34.714Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/22_11-04_S21.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/RUeKiQa80rweBlr18HIUGAjGEEkvGYe3AJ4MQs2HK54?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F22_11-04_S21.mp4",
+      "video": {
+       "durationMs": 22000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.74,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 136,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-04T08:51:55.948Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTRPVGd3TURBd01EQT06YVRaaFpUWTRZMlJpWVdJd01UbGlPVEE0TnpNek4yWmpZZz09",
+   "node": {
+    "id": "6ae68cdbab019b9087337fcb",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Side bends, reach long, arms overhead, slow knee march. 60 seconds.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mobility #stretching #deskjob",
+    "dueAt": "2026-11-05T17:00:00.000Z",
+    "sentAt": "2026-11-05T17:05:37.365Z",
+    "createdAt": "2026-11-01T00:50:35.640Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/23_11-05_S13.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/WvmvYgjSguG3_8qqaso6Gzq3oqbLbUHIKebSao3wxGM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F23_11-05_S13.mp4",
+      "video": {
+       "durationMs": 24000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.78,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 108,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-05T10:11:20.517Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UTTVPRFEwTURBd01EQT06YVRaaFpUWTRZMlJqTWpGak9EQTNaVGxrTlRrME1ERm1aZz09",
+   "node": {
+    "id": "6ae68cdc21c807e9d59401ff",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Lightest dumbbells you own. 3 minutes on, 1 off, 5 rounds.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#shadowboxing #shoulderworkout #homeworkout",
+    "dueAt": "2026-11-06T17:00:00.000Z",
+    "sentAt": "2026-11-06T17:06:17.644Z",
+    "createdAt": "2026-11-01T00:50:36.439Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/24_11-06_S14.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/9gB3yQRVMjBt51Gd1uopRpKIMtyioz8diSHhr8wsYdo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F24_11-06_S14.mp4",
+      "video": {
+       "durationMs": 19500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.9,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 69,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-06T11:39:17.508Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXdOekE0TURBd01EQT06YVRaaFpUWTRZMlJrTWpGak9EQTNaVGxrTlRrME1ESTBNQT09",
+   "node": {
+    "id": "6ae68cdd21c807e9d5940240",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "One holds, one hits. 2-minute rounds, 5 each.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#partnerworkout #boxing #padwork",
+    "dueAt": "2026-11-07T17:00:00.000Z",
+    "sentAt": "2026-11-07T17:04:40.276Z",
+    "createdAt": "2026-11-01T00:50:37.385Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/25_11-07_S20.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/uR16pDctroff8y6vWFwQ7o2VZwMRr9MsYlGp-fnS1FI?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F25_11-07_S20.mp4",
+      "video": {
+       "durationMs": 22000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.77,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 521,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-07T13:20:01.974Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXhOVGN5TURBd01EQT06YVRaaFpUWTRZMlJsTWpGak9EQTNaVGxrTlRrME1ESTJaZz09",
+   "node": {
+    "id": "6ae68cde21c807e9d594026f",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Sit tall, long spine, open the hips and stay a while.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#flexibility #hipmobility #stretching",
+    "dueAt": "2026-11-08T17:00:00.000Z",
+    "sentAt": "2026-11-08T17:04:05.386Z",
+    "createdAt": "2026-11-01T00:50:38.188Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/26_11-08_S22.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/MvNCknynOqHJTgtr8epZT_NwvjDFWSxPo3JNfIrSpew?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F26_11-08_S22.mp4",
+      "video": {
+       "durationMs": 17000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.91,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 206,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-08T14:54:39.477Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXlORE0yTURBd01EQT06YVRaaFpUWTRZMlJtWVdJd01UbGlPVEE0TnpNek9EQTJOZz09",
+   "node": {
+    "id": "6ae68cdfab019b9087338066",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Punch, snap back, turn the hip into the kick. 3-minute rounds.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#kickboxing #cardioworkout #padwork",
+    "dueAt": "2026-11-09T17:00:00.000Z",
+    "sentAt": "2026-11-09T17:06:56.704Z",
+    "createdAt": "2026-11-01T00:50:39.161Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/27_11-09_S23.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/mdM_ZsW1UzZy-gn-9fPL50NtfVdt81S7vh8eIFGg510?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F27_11-09_S23.mp4",
+      "video": {
+       "durationMs": 23500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 5,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.84,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 211,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-09T16:50:08.370Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUXpNekF3TURBd01EQT06YVRaaFpUWTRZMlJtTXpkak1XRmpaREpoTUdSa01HVTNNdz09",
+   "node": {
+    "id": "6ae68cdf37c1acd2a0dd0e73",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "You can fake effort on a treadmill. Not on the pads.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxing #boxingtraining",
+    "dueAt": "2026-11-10T17:00:00.000Z",
+    "sentAt": "2026-11-10T17:06:49.412Z",
+    "createdAt": "2026-11-01T00:50:39.963Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/28_11-10_S24.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/2u7o9EX-bUIxuvQEya0_2nMBpzCBqvO9A3o-CiHL0PE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F28_11-10_S24.mp4",
+      "video": {
+       "durationMs": 17500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.03,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 197,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-09T16:50:08.370Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTBNVFkwTURBd01EQT06YVRaaFpXWmpOell3WkRaaVltRmxObVpoTVdKalptTXpOZz09",
+   "node": {
+    "id": "6aefc760d6bbae6fa1bcfc36",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Stance, hands up, bounce light, easy punches. Do this before any workout.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#warmup #boxing #boxingworkout",
+    "dueAt": "2026-11-11T17:00:00.000Z",
+    "sentAt": "2026-11-11T17:07:07.018Z",
+    "createdAt": "2026-11-08T00:50:40.187Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f4ca093c4571169a46235cc4757669e4a39b4586/content/shorts/29_11-11_S25.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/vupdref6cacUxb64fW5XQrFY-dTOhZvrAJiWyycL_sE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff4ca093c4571169a46235cc4757669e4a39b4586%2Fcontent%2Fshorts%2F29_11-11_S25.mp4",
+      "video": {
+       "durationMs": 18000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 7,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 5.2,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 173,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-10T19:14:16.822Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTFNREk0TURBd01EQT06YVRaaFpXWmpOell3TWpJNVltWXdOV1JoWmpneU1HVXlNUT09",
+   "node": {
+    "id": "6aefc760229bf05daf820e21",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Slide off the chair and stay close. Too far away puts the pressure on your shoulders.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#chairdips #homeworkout #triceps",
+    "dueAt": "2026-11-12T17:00:00.000Z",
+    "sentAt": "2026-11-12T17:05:30.897Z",
+    "createdAt": "2026-11-08T00:50:40.956Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/30_11-12_V01_chair_dips.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/RreLsWkXH9WG22Hk4HU2x6zguP_ExdrR3a9MQQ0n-OQ?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F30_11-12_V01_chair_dips.mp4",
+      "video": {
+       "durationMs": 20133,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 62,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-11T21:03:11.243Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTFPRGt5TURBd01EQT06YVRaaFpXWmpOell5TlRFME9USmlOemsyWlRCak9HWTBZUT09",
+   "node": {
+    "id": "6aefc76251492b796e0c8f4a",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Four seconds in, four seconds out. Close your eyes and take in what you just did.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#breathwork #recovery #mindset",
+    "dueAt": "2026-11-13T17:00:00.000Z",
+    "sentAt": "2026-11-13T17:06:16.154Z",
+    "createdAt": "2026-11-08T00:50:42.368Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/31_11-13_T1_breathing.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/AM1T46KcoExrwVyIsKmW6TOA8pV7JmgOYzXG0-fyCfQ?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F31_11-13_T1_breathing.mp4",
+      "video": {
+       "durationMs": 37400,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 32,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-12T23:19:02.620Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTJOelUyTURBd01EQT06YVRaaFpXWmpOell6T1RJeE5ETXlNbVkyT0RJMFpqaGhNUT09",
+   "node": {
+    "id": "6aefc7639214322f6824f8a1",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The double-end bag teaches timing and rhythm. Miss the return and it finds you.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxing #doubleendbag #boxingtraining",
+    "dueAt": "2026-11-14T17:00:00.000Z",
+    "sentAt": "2026-11-14T17:04:25.684Z",
+    "createdAt": "2026-11-08T00:50:43.517Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/32_11-14_Z01_double_end.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/uIuGgzIiJG7VSmoOLnPD_ikWO22TuTOvljCPV-nPCGs?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F32_11-14_Z01_double_end.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 5,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.49,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 1016,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-14T02:03:06.390Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTNOakl3TURBd01EQT06YVRaaFpXWmpOelkwT1RJeE5ETXlNbVkyT0RJMFpqbG1ZUT09",
+   "node": {
+    "id": "6aefc7649214322f6824f9fa",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Squat jumps, side lunges, split squats, glute bridges, calf raises.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#legday #homeworkout #noequipment",
+    "dueAt": "2026-11-15T17:00:00.000Z",
+    "sentAt": "2026-11-15T17:04:20.706Z",
+    "createdAt": "2026-11-08T00:50:44.983Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/33_11-15_M01_leg_day.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/_tS4m1_SnZK1pZm-Kxbt0HPC7X316tH2hAooW5n_-rM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F33_11-15_M01_leg_day.mp4",
+      "video": {
+       "durationMs": 23500,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 6,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 4.84,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 124,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-15T04:11:07.296Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTRORGcwTURBd01EQT06YVRaaFpXWmpOelkxTURBMFpUUTROemxoTnpoaU4yRm1PUT09",
+   "node": {
+    "id": "6aefc765004e4879a78b7af9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Right-handed? Right side back. Every jab-cross counts as one.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingtips #boxing #jabcross",
+    "dueAt": "2026-11-16T17:00:00.000Z",
+    "sentAt": "2026-11-16T17:09:39.824Z",
+    "createdAt": "2026-11-08T00:50:45.765Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/34_11-16_V07_jab_cross.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/ag4vvRlY6D6_e1x04Gz2XFJR6Y4d_FqAOWRmqChDKjo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F34_11-16_V07_jab_cross.mp4",
+      "video": {
+       "durationMs": 22533,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.59,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 251,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-16T06:53:01.710Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UUTVNelE0TURBd01EQT06YVRaaFpXWmpOelkzTlRFME9USmlOemsyWlRCak9UQmlNdz09",
+   "node": {
+    "id": "6aefc76751492b796e0c90b3",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Squeeze the glutes, squeeze the core, don't let the hips drop.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#plankchallenge #core #homeworkout",
+    "dueAt": "2026-11-17T17:00:00.000Z",
+    "sentAt": "2026-11-17T17:08:20.062Z",
+    "createdAt": "2026-11-08T00:50:47.467Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/35_11-17_C06_plank_45.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/upy5_znkKKm0kvEXGCubB5N9Iyxl9pNvkled7w0q4mc?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F35_11-17_C06_plank_45.mp4",
+      "video": {
+       "durationMs": 47400,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 56,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-17T09:47:33.978Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXdNakV5TURBd01EQT06YVRaaFpqRmpZVFE1WlRjM1lqa3pOV0kxTWpsbVpHRXdNdz09",
+   "node": {
+    "id": "6af1ca49e77b935b529fda03",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Real rounds, real coaching. Hands up when you're tired.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxing #boxingcoach",
+    "dueAt": "2026-11-18T17:00:00.000Z",
+    "sentAt": "2026-11-18T17:08:36.860Z",
+    "createdAt": "2026-11-09T13:27:37.642Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/36_11-18_B10_client_pads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/MbsNf1-mSisbX_rC2Q-UQL3NpMfL37s3hvM-oyv-wiA?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F36_11-18_B10_client_pads.mp4",
+      "video": {
+       "durationMs": 22033,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 7,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.1,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 636,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-18T12:50:04.560Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXhNRGMyTURBd01EQT06YVRaaFpqa3dNV00xWXpWaU16WTBaVEEyTWpJM01HSXlZZz09",
+   "node": {
+    "id": "6af901c5c5b364e062270b2b",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hips out, back and down. Chest up. Toes out a little is fine.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#squat #formcheck #legday",
+    "dueAt": "2026-11-19T17:00:00.000Z",
+    "sentAt": "2026-11-19T17:06:38.974Z",
+    "createdAt": "2026-11-15T00:50:13.733Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/37_11-19_V05_squat_fix.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/qOhcG01vU-m1umtFjeyQ3LNIT6DpvvnIMmeguOEEVUM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F37_11-19_V05_squat_fix.mp4",
+      "video": {
+       "durationMs": 11333,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.88,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 104,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-19T16:02:06.655Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXhPVFF3TURBd01EQT06YVRaaFpqa3dNV00yWlRWaE1URXpORGszWVdJNVpESTBaQT09",
+   "node": {
+    "id": "6af901c6e5a113497ab9d24d",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Real rounds, real coaching, in the ring at Academy Raya Sport, Bali.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingbali #padwork #boxing",
+    "dueAt": "2026-11-20T17:00:00.000Z",
+    "sentAt": "2026-11-20T17:07:35.834Z",
+    "createdAt": "2026-11-15T00:50:14.812Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/38_11-20_Z02_ring_pads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/qT_5pSwxQQYTdo9fP-MfRCQP0NveHNSgKxxbZ4KP6AI?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F38_11-20_Z02_ring_pads.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 62,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-19T16:02:06.655Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXlPREEwTURBd01EQT06YVRaaFpqa3dNV00zTnpaak1qTmlaakZqTnpSa05qZGhNQT09",
+   "node": {
+    "id": "6af901c776c23bf1c74d67a0",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Did you finish? Get more reps? Learn something about yourself?\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mindset #fitnessmotivation #consistency",
+    "dueAt": "2026-11-21T17:00:00.000Z",
+    "sentAt": "2026-11-21T17:05:35.616Z",
+    "createdAt": "2026-11-15T00:50:15.958Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/39_11-21_T2_questions.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/RZrXeqXvp1lnpJs0j-13scUQpNV6SfMteZMTlItOzY0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F39_11-21_T2_questions.mp4",
+      "video": {
+       "durationMs": 29600,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 8,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-20T19:24:30.458Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVXpOalk0TURBd01EQT06YVRaaFpqa3dNV000WWpsaE1UQTJOVGcwWXpkaVl6Z3lPQT09",
+   "node": {
+    "id": "6af901c8b9a106584c7bc828",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Bicycles, book hold, leg raises, elbow plank.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#abs #coreworkout #homeworkout",
+    "dueAt": "2026-11-22T17:00:00.000Z",
+    "sentAt": "2026-11-22T17:03:32.203Z",
+    "createdAt": "2026-11-15T00:50:16.806Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/40_11-22_M03_abs_4_moves.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/Nje4PuX678UccJS1pAOTjni_EhEWuZt0JAmorB1v7gc?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F40_11-22_M03_abs_4_moves.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.38,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 145,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-21T22:57:01.031Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTBOVE15TURBd01EQT06YVRaaFpqa3dNV001WXpWaU16WTBaVEEyTWpJM01HSmtPUT09",
+   "node": {
+    "id": "6af901c9c5b364e062270bd9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hands under shoulders, kick light, build up slowly.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#handstand #calisthenics #bodyweight",
+    "dueAt": "2026-11-23T17:00:00.000Z",
+    "sentAt": "2026-11-23T17:08:56.805Z",
+    "createdAt": "2026-11-15T00:50:17.508Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/41_11-23_N07_handstand.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/ayMmOg2HHKj_m6-W8lIkRn1rY2N1L1eunjPyaftzkac?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F41_11-23_N07_handstand.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.65,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 463,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-23T02:39:03.048Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTFNemsyTURBd01EQT06YVRaaFpqa3dNV05oWWpsaE1UQTJOVGcwWXpkaVl6aGxaQT09",
+   "node": {
+    "id": "6af901cab9a106584c7bc8ed",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hand-release push-ups: chest to the floor, release, push and explode up.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#pushups #homeworkout #calisthenics",
+    "dueAt": "2026-11-24T17:00:00.000Z",
+    "sentAt": "2026-11-24T17:07:38.084Z",
+    "createdAt": "2026-11-15T00:50:18.274Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/42_11-24_V02_hand_release.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/_J8wzWB10Hs69zggZhFnT1o0Cc_hX6rSRU5K_v9ZNEE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F42_11-24_V02_hand_release.mp4",
+      "video": {
+       "durationMs": 16433,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.71,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 283,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-24T06:41:15.717Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTJNall3TURBd01EQT06YVRaaU1ESXpZell3WkRWbFlXSm1ZamhqWXpjd1pqRmxaZz09",
+   "node": {
+    "id": "6b023c60d5eabfb8cc70f1ef",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hip flexor stretch, seated 90-90, 90-90 switches, lying twist.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#hipmobility #mobility #stretching",
+    "dueAt": "2026-11-25T17:00:00.000Z",
+    "sentAt": "2026-11-25T17:12:06.301Z",
+    "createdAt": "2026-11-22T00:50:40.482Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/43_11-25_M04_hip_mobility.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/aH9FPc4Z7oCQj5vjERj5BAkO3qSsMz1Fn8D92mtk5VM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F43_11-25_M04_hip_mobility.mp4",
+      "video": {
+       "durationMs": 25000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.34,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 224,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-25T11:01:04.056Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTNNVEkwTURBd01EQT06YVRaaU1ESXpZell4WXpjeU5qYzJaalZsT1dZeE9UWmhZZz09",
+   "node": {
+    "id": "6b023c61c72676f5e9f196ab",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "One coach, one client, full attention. Pads, gloves and a little floor space.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#privatetraining #boxing #bali",
+    "dueAt": "2026-11-26T17:00:00.000Z",
+    "sentAt": "2026-11-26T17:06:49.300Z",
+    "createdAt": "2026-11-22T00:50:41.397Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/44_11-26_Z03_poolside.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/9wWcM4ZKURic9Az6hAv0yvO3Cywx7DgxhVOFWd4rpuM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F44_11-26_Z03_poolside.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.92,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 104,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTNPVGc0TURBd01EQT06YVRaaU1ESXpZell6T0RRMllqQmxaVGt3TnpSak5UTmtOZz09",
+   "node": {
+    "id": "6b023c63846b0ee9074c53d6",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hands up, move your feet, finish the round.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#boxingcoach #padwork #boxing",
+    "dueAt": "2026-11-27T17:00:00.000Z",
+    "sentAt": "2026-11-27T17:06:15.936Z",
+    "createdAt": "2026-11-22T00:50:43.213Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/45_11-27_B09_coaching_pads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/wJ2k48aVLoJlkHWdxJZTJv4_S2zuQV6KVAZeHV5AAdk?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F45_11-27_B09_coaching_pads.mp4",
+      "video": {
+       "durationMs": 27000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.98,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 306,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTRPRFV5TURBd01EQT06YVRaaU1ESXpZell6WXpjeU5qYzJaalZsT1dZeE9UazFNdz09",
+   "node": {
+    "id": "6b023c63c72676f5e9f19953",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "The work is on the back leg. Drop it straight down and up.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#splitsquat #legday #formcheck",
+    "dueAt": "2026-11-28T17:00:00.000Z",
+    "sentAt": "2026-11-28T17:06:00.814Z",
+    "createdAt": "2026-11-22T00:50:43.954Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/46_11-28_V04_split_squat.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/n-j4q7T6oKo2X6zJ7KJr58KTySzYZAdSYgZv1_Ui5oo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F46_11-28_V04_split_squat.mp4",
+      "video": {
+       "durationMs": 15333,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.26,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 378,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UVTVOekUyTURBd01EQT06YVRaaU1ESXpZelkwWkRnMk5HRXdNVEV3TlRnM09UUXdOUT09",
+   "node": {
+    "id": "6b023c64d864a01105879405",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Thighs parallel, back flat on the wall. Don't stand up.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#wallsit #legday #challenge",
+    "dueAt": "2026-11-29T17:00:00.000Z",
+    "sentAt": "2026-11-29T17:04:55.581Z",
+    "createdAt": "2026-11-22T00:50:44.844Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/47_11-29_C05_wall_sit_30.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/gGpKs4CFqLEdTBBQjrqzO-AFBBBcyqpi_2qyb2T4Au0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F47_11-29_C05_wall_sit_30.mp4",
+      "video": {
+       "durationMs": 32400,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.89,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 106,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXdOVGd3TURBd01EQT06YVRaaU1ESXpZelkxWTJNek5qUXhOamxqTVRFNE16QmhPUT09",
+   "node": {
+    "id": "6b023c65cc364169c11830a9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Three things you did great, three things to improve. Powerful statements only.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mindset #consistency #fitnessmotivation",
+    "dueAt": "2026-11-30T17:00:00.000Z",
+    "sentAt": "2026-11-30T17:08:06.025Z",
+    "createdAt": "2026-11-22T00:50:45.857Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/48_11-30_T3_three_three.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/lKJppicy-LkipcGvq-FXauIu91lbahnp7p8ypCiW3w4?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F48_11-30_T3_three_three.mp4",
+      "video": {
+       "durationMs": 21200,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 40,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXhORFEwTURBd01EQT06YVRaaU1ESXpZelkyWkRnMk5HRXdNVEV3TlRnM09UUTROZz09",
+   "node": {
+    "id": "6b023c66d864a01105879486",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Teepee position, head between your hands, elbows tight.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#shoulders #calisthenics #homeworkout",
+    "dueAt": "2026-12-01T17:00:00.000Z",
+    "sentAt": "2026-12-01T17:09:21.798Z",
+    "createdAt": "2026-11-22T00:50:46.543Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/49_12-01_V03_pike_pushup.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/ouoSRV49cIOCMknKP8hP6Q99659jO_6ALtepknu22JM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F49_12-01_V03_pike_pushup.mp4",
+      "video": {
+       "durationMs": 17033,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 11.11,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 9,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXlNekE0TURBd01EQT06YVRaaU1HSTNObUUzTm1SbFlqWTBORE0xTVdZeE56QmlaUT09",
+   "node": {
+    "id": "6b0b76a76deb644351f170be",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Punch through the bag, not at it. Short exhale on every punch.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#heavybag #boxingcoach #boxing",
+    "dueAt": "2026-12-02T17:00:00.000Z",
+    "sentAt": "2026-12-02T17:07:52.426Z",
+    "createdAt": "2026-11-29T00:49:43.965Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/50_12-02_Z04_bag_coaching.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/YPSHLanv0wzgf-OXEkTWArNoTGah9q9P0dxwGTAPnSo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F50_12-02_Z04_bag_coaching.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.1,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 143,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWXpNVGN5TURBd01EQT06YVRaaU1HSTNObUU1TldRME16YzJZbVJsTTJWbVpUZzBNUT09",
+   "node": {
+    "id": "6b0b76a95d4376bde3efe841",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Chair dips, push-ups, shoulder taps, pike push-ups. 3 rounds. Which one burned the most? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#homeworkout #upperbody #bodyweight #shorts",
+    "dueAt": "2026-12-03T17:00:00.000Z",
+    "sentAt": "2026-12-03T17:07:59.281Z",
+    "createdAt": "2026-11-29T00:49:44.988Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/51_chair_upper_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/oQJNtojKw4BSO7zXDXtrk1QUXVzBfrKgGGLwfRyomfg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F51_chair_upper_hook.mp4",
+      "video": {
+       "durationMs": 18231,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.68,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 112,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTBNRE0yTURBd01EQT06YVRaaU1HSTNObUU1TmpReU9EVm1Zak16TnpSa1kyUTFOUT09",
+   "node": {
+    "id": "6b0b76a964285fb3374dcd55",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hands flat, legs out, hit the push-up, knees in, explode up. How many can you do in 30 seconds? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#burpees #formcheck #hiit #shorts",
+    "dueAt": "2026-12-04T17:00:00.000Z",
+    "sentAt": "2026-12-04T17:08:08.723Z",
+    "createdAt": "2026-11-29T00:49:45.742Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/52_burpee_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/rKePb9jrIXA72P9kj4vD5Q6NfcgDkezQF6sAKEJAoeg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F52_burpee_hook.mp4",
+      "video": {
+       "durationMs": 16200,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 6,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.98,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 613,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTBPVEF3TURBd01EQT06YVRaaU1HSTNObUZoTldVeU56WmxZV1E1Wm1VNFpqa3paUT09",
+   "node": {
+    "id": "6b0b76aa5e276ead9fe8f93e",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Strap a pad to a post and work. Hands back to your face after every punch. Would you try this at home? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#boxingworkout #boxing #homeworkout #shorts",
+    "dueAt": "2026-12-05T17:00:00.000Z",
+    "sentAt": "2026-12-05T17:05:38.222Z",
+    "createdAt": "2026-11-29T00:49:46.560Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/53_wall_pad_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/0EtPsAI0jv77SroODdQXVkV0aFhsc5YE4qo4MK2PRlU?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F53_wall_pad_hook.mp4",
+      "video": {
+       "durationMs": 17762,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 8,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.73,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 1099,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTFOelkwTURBd01EQT06YVRaaU1HSTNObUZpTm1SbFlqWTBORE0xTVdZeE56RXlOZz09",
+   "node": {
+    "id": "6b0b76ab6deb644351f17126",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Both knees at 90 degrees. Rotate slow, switch sides without your hands. Could you do it? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#9090 #hipmobility #mobility #shorts",
+    "dueAt": "2026-12-06T17:00:00.000Z",
+    "sentAt": "2026-12-06T17:06:20.185Z",
+    "createdAt": "2026-11-29T00:49:47.200Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/54_90_90_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/214ueNh-yEBk1uvmjFZ-YLbfwTxtFECmlkbsGj0qiuM?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F54_90_90_hook.mp4",
+      "video": {
+       "durationMs": 21730,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.26,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 387,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTJOakk0TURBd01EQT06YVRaaU1HSTNObUZpTm1SbFlqWTBORE0xTVdZeE56RTVNUT09",
+   "node": {
+    "id": "6b0b76ab6deb644351f17191",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Lie flat, arms under you, walk the feet in and lift. Glutes tight. How long can you hold it? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#plank #core #beginnerworkout #shorts",
+    "dueAt": "2026-12-07T17:00:00.000Z",
+    "sentAt": "2026-12-07T17:16:52.589Z",
+    "createdAt": "2026-11-29T00:49:47.954Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/55_plank_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/_dCf6V8bUIcbHgPxYHByaxM8O0MTDm1r4ERmM1YDPBs?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F55_plank_hook.mp4",
+      "video": {
+       "durationMs": 14100,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.85,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 117,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTNORGt5TURBd01EQT06YVRaaU1HSTNObUZqTldRME16YzJZbVJsTTJWbVpUa3dOQT09",
+   "node": {
+    "id": "6b0b76ac5d4376bde3efe904",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Stay in range and move after you punch. Close enough to land, far enough to move. What's your go-to bag combo? \ud83d\udc47\nCoach Mike, Now Time Health + Fitness. Follow for a new boxing + fitness tip every day.\n#heavybag #boxingtips #boxing #shorts",
+    "dueAt": "2026-12-08T17:00:00.000Z",
+    "sentAt": "2026-12-08T17:09:35.889Z",
+    "createdAt": "2026-11-29T00:49:48.779Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/f6bfe602b684282b9d9105d09040064084fefe41/content/hooked/56_heavy_bag_hook.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/SasGSZ2Vh_WY4aMeCckwQWpvaLkSQ1lBPl9Rpr1l8yE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Ff6bfe602b684282b9d9105d09040064084fefe41%2Fcontent%2Fhooked%2F56_heavy_bag_hook.mp4",
+      "video": {
+       "durationMs": 17740,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.53,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 189,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTRNelUyTURBd01EQT06YVRaaU1UUmlNV1V3T1RFM1lUVTVOMlpsWWpjME1UZ3haQT09",
+   "node": {
+    "id": "6b14b1e0917a597feb74181d",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Workouts, habits and coaching from me in one place. Link on my channel.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#fitnessapp #onlinecoaching #nowtimefitness",
+    "dueAt": "2026-12-09T17:00:00.000Z",
+    "sentAt": "2026-12-09T17:07:56.700Z",
+    "createdAt": "2026-12-06T00:52:48.617Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/57_12-09_A14_app_inside.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/rjMbNbqu9uF4ornzgQkXg8nF2nVu3AeNX2SmrML0Gvw?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F57_12-09_A14_app_inside.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 19,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UWTVNakl3TURBd01EQT06YVRaaU1UUmlNV1V4TVRnek5XVXhaVGxsT1RBd1lqZG1NZz09",
+   "node": {
+    "id": "6b14b1e11835e1e9e900b7f2",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "You're accomplishing your goals one day, one workout at a time. That's all it takes.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mindset #consistency #fitnessmotivation",
+    "dueAt": "2026-12-10T17:00:00.000Z",
+    "sentAt": "2026-12-10T17:08:57.883Z",
+    "createdAt": "2026-12-06T00:52:49.702Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/58_12-10_T4_marathon.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/LWxnPTQYtksM9i1_NhyrdmvWZdNulGtfzmBc17zAxuY?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F58_12-10_T4_marathon.mp4",
+      "video": {
+       "durationMs": 26267,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.89,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 53,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.153Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3dNRGcwTURBd01EQT06YVRaaU1UUmlNV1V5T0dZelptWm1OMlEzTW1FMU5tVTBaUT09",
+   "node": {
+    "id": "6b14b1e28f3fff7d72a56e4e",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Stay in the top half. Pulse one, two, three, and come up.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#pushups #chest #homeworkout",
+    "dueAt": "2026-12-11T17:00:00.000Z",
+    "sentAt": "2026-12-11T17:08:37.901Z",
+    "createdAt": "2026-12-06T00:52:50.482Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/59_12-11_V09_pulse_pushup.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/Nsc6J1n9TNmEEz4FnQURSk8f0V0Do8Tef-fBgSp4EQA?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F59_12-11_V09_pulse_pushup.mp4",
+      "video": {
+       "durationMs": 16133,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.08,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 96,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3dPVFE0TURBd01EQT06YVRaaU1UUmlNV1V6TVRnek5XVXhaVGxsT1RBd1lqZzNNZz09",
+   "node": {
+    "id": "6b14b1e31835e1e9e900b872",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Snap it out, snap it back. Short exhale on every punch.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxing #boxingtraining",
+    "dueAt": "2026-12-12T17:00:00.000Z",
+    "sentAt": "2026-12-12T17:06:44.322Z",
+    "createdAt": "2026-12-06T00:52:51.242Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/60_12-12_B12_garage_pads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/ekhHC4mdW_v2OHHzpvIlcVAiGRyk4rP7aoFck6lvpi8?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F60_12-12_B12_garage_pads.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.94,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 424,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3hPREV5TURBd01EQT06YVRaaU1UUmlNV1V6Tm1ZM09Ua3haRFpqTldaaFpqZG1aZz09",
+   "node": {
+    "id": "6b14b1e36f7991d6c5faf7ff",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Up and down, side to side, ear to shoulder, big circles. Five each.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#neckpain #mobility #deskjob",
+    "dueAt": "2026-12-13T17:00:00.000Z",
+    "sentAt": "2026-12-13T17:06:55.908Z",
+    "createdAt": "2026-12-06T00:52:51.791Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/61_12-13_V12_neck.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/bc1UdZNUDwctK0r2LnWc7vP4yJdhCHqi-2PzblCa7AU?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F61_12-13_V12_neck.mp4",
+      "video": {
+       "durationMs": 31233,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.72,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 276,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3lOamMyTURBd01EQT06YVRaaU1UUmlNV1UwT0dZelptWm1OMlEzTW1FMU5tVmlZZz09",
+   "node": {
+    "id": "6b14b1e48f3fff7d72a56ebb",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Lock in, squeeze the glutes and core, don't let the hips drop.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#plank #wallsit #core",
+    "dueAt": "2026-12-14T17:00:00.000Z",
+    "sentAt": "2026-12-14T17:10:22.877Z",
+    "createdAt": "2026-12-06T00:52:52.578Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/62_12-14_V10_plank_wallsit.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/3q6DxaFReCWkAb1-l-Oa7_WtIDus0CkBjdg9zdNuWqA?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F62_12-14_V10_plank_wallsit.mp4",
+      "video": {
+       "durationMs": 21733,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.16,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 258,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UY3pOVFF3TURBd01EQT06YVRaaU1UUmlNV1UxT1RFM1lUVTVOMlpsWWpjME1Ua3haQT09",
+   "node": {
+    "id": "6b14b1e5917a597feb74191d",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Meals, macros and a shopping list built into the Now Time app. Link on my channel.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mealplan #nutrition #onlinecoaching",
+    "dueAt": "2026-12-15T17:00:00.000Z",
+    "sentAt": "2026-12-15T17:10:32.452Z",
+    "createdAt": "2026-12-06T00:52:53.253Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/63_12-15_A15_app_nutrition.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/apOh8NbQj79gSV5Oqm083QFzS_SPFO0KUX4An9ejHe0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F63_12-15_A15_app_nutrition.mp4",
+      "video": {
+       "durationMs": 22000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 1,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 33.33,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 3,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzBOREV4T0RneU56ST06YVRaaU1XUmxZbUpoWTJNeU1UaG1NV1E1TnpjMlltVXdNUT09",
+   "node": {
+    "id": "6b1debbacc218f1d9776be01",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Knee drive, knee pull, toy soldiers, lunge and twist, toe touch.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#mobility #morningroutine #stretching",
+    "dueAt": "2026-12-16T17:13:08.272Z",
+    "sentAt": "2026-12-16T17:13:12.788Z",
+    "createdAt": "2026-12-13T00:50:02.542Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/64_12-16_V11_flow.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/w-zNTGmllP0bwudU4QElmgf8uiG_27iFhvOdNjfpGx0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F64_12-16_V11_flow.mp4",
+      "video": {
+       "durationMs": 44933,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 6,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 2.02,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 297,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzJNVEUxTlRjMU5UQT06YVRaaU1XUmxZbU5sTW1WbVlXTXdaR1ZtWTJVNVl6YzBNdz09",
+   "node": {
+    "id": "6b1debce2efac0defce9c743",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "No gym needed. Pads, a partner and a sidewalk.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#padwork #boxing #streetworkout",
+    "dueAt": "2026-12-18T16:32:37.550Z",
+    "sentAt": "2026-12-18T16:32:41.942Z",
+    "createdAt": "2026-12-13T00:50:22.662Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/65_12-17_B13_street_pads.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/b8X7FKhlqiHAzbp6g_D9fN2Ydak5z7U73-10q8XrBiA?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F65_12-17_B13_street_pads.mp4",
+      "video": {
+       "durationMs": 20000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 4,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.29,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 309,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzJPVGsyTURBd01EQT06YVRaaU1XUmxZbVF3WTJNeU1UaG1NV1E1TnpjMll6TTJZZz09",
+   "node": {
+    "id": "6b1debd0cc218f1d9776c36b",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Grip just wider than shoulders, chest up, elbows down to your sides. Bar to the upper chest.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#latpulldown #backworkout #formcheck",
+    "dueAt": "2026-12-19T17:00:00.000Z",
+    "sentAt": "2026-12-19T17:07:35.327Z",
+    "createdAt": "2026-12-13T00:50:24.087Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/67_12-19_R11_lat_pulldown.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/PQiK1cckDhDHZVGIERiI8iktNXZjLntzngYcDZ6AC28?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fd5fafdf8da91fe3f55a394d65b72c2a2440e4f9c%2Fcontent%2Fshorts%2F67_12-19_R11_lat_pulldown.mp4",
+      "video": {
+       "durationMs": 35033,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 7,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.66,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 1064,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzNPRGN5TURBd01EQT06YVRaaU1XUmxZbVF3TlRjMk5EQXdOVFF5T0RSaE5ESXhOZz09",
+   "node": {
+    "id": "6b1debd057640054284a4216",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Ankle over the opposite knee. 30 slow circles each way, then switch sides.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#anklemobility #mobility #stretching",
+    "dueAt": "2026-12-20T17:20:00.000Z",
+    "sentAt": "2026-12-20T17:20:04.241Z",
+    "createdAt": "2026-12-13T00:50:24.847Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/68_12-20_R01_ankle_rolls.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/FAWskYgsq-lgBef0jCoZ4zecgnBIgb3Xye42EHr8VV0?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fd5fafdf8da91fe3f55a394d65b72c2a2440e4f9c%2Fcontent%2Fshorts%2F68_12-20_R01_ankle_rolls.mp4",
+      "video": {
+       "durationMs": 61833,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.12,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 268,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzROelE0TURBd01EQT06YVRaaU1XUmxZbVF4TlRjMk5EQXdOVFF5T0RSaE5ESXhPQT09",
+   "node": {
+    "id": "6b1debd157640054284a4218",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hands under your hips, legs straight, low back pressed into the floor. 30 seconds.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#flutterkicks #abs #coreworkout",
+    "dueAt": "2026-12-21T17:40:00.000Z",
+    "sentAt": "2026-12-21T17:40:12.447Z",
+    "createdAt": "2026-12-13T00:50:25.515Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/69_12-21_R14a_flutter_kicks.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/U9UCwBXweeT4_p1xXkXA8TfNWwLX2ICoz2tGtuy47Io?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fd5fafdf8da91fe3f55a394d65b72c2a2440e4f9c%2Fcontent%2Fshorts%2F69_12-21_R14a_flutter_kicks.mp4",
+      "video": {
+       "durationMs": 25023,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.32,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 152,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UYzVOakkwTURBd01EQT06YVRaaU1XUmxZbVF5TlRjMk5EQXdOVFF5T0RSaE5ESXhZUT09",
+   "node": {
+    "id": "6b1debd257640054284a421a",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Sit tall, knees soft. Handle to your lower ribs, elbows tight, squeeze the shoulder blades. Torso stays still.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#cablerow #backworkout #formcheck",
+    "dueAt": "2026-12-22T18:00:00.000Z",
+    "sentAt": "2026-12-22T18:08:15.602Z",
+    "createdAt": "2026-12-13T00:50:26.261Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/70_12-22_R12_cable_row.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/b4g64sBBcZnQG-c0stxOd4el-XiaS031QHc7unolfXU?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fd5fafdf8da91fe3f55a394d65b72c2a2440e4f9c%2Fcontent%2Fshorts%2F70_12-22_R12_cable_row.mp4",
+      "video": {
+       "durationMs": 29533,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.04,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 192,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3dOVEF3TURBd01EQT06YVRaaU1XUmxZbU5tTnpSbVlqRXpNelF3T1RJeVpEbGpPUT09",
+   "node": {
+    "id": "6b1debcf74fb13340922d9c9",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Chest up, feet off the ground, balance on your seat and hold.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#core #abs #homeworkout",
+    "dueAt": "2026-12-23T18:20:00.000Z",
+    "sentAt": "2026-12-23T18:20:08.215Z",
+    "createdAt": "2026-12-13T00:50:23.333Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/e6d5f578d4d77fe2319656b0d70143842f09b0b1/content/shorts/66_12-18_V13_core_book.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/wscn5lgtFg_O839Cemnr1RPDjXfCi6AX-wAteVDo9qo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fe6d5f578d4d77fe2319656b0d70143842f09b0b1%2Fcontent%2Fshorts%2F66_12-18_V13_core_book.mp4",
+      "video": {
+       "durationMs": 12467,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 2,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 1.36,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 368,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3lNVGd3TURBd01EQT06YVRaaU1qY3lOekZtWXpkaE5tVTFOREZpWkdabE4yWTBZdz09",
+   "node": {
+    "id": "6b27271fc7a6e541bdfe7f4c",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Hug one knee to your chest, then pull the heel to your glute. Stand tall. 10 each side.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#warmup #mobility #dynamicstretching",
+    "dueAt": "2026-12-25T17:00:00.000Z",
+    "sentAt": "2026-12-25T17:06:38.241Z",
+    "createdAt": "2026-12-20T00:53:51.695Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/d5fafdf8da91fe3f55a394d65b72c2a2440e4f9c/content/shorts/71_12-23_R10a_knee_hug_quad.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/a5hyWv8b4fRc4exqx9m7dqiJXCXVlsQrtiAN2d_lwjE?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2Fd5fafdf8da91fe3f55a394d65b72c2a2440e4f9c%2Fcontent%2Fshorts%2F71_12-23_R10a_knee_hug_quad.mp4",
+      "video": {
+       "durationMs": 11523,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 3,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0.33,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 919,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T15:41:02.152Z"
+   }
+  },
+  {
+   "cursor": "WkRFM09UZ3pNRFUyTURBd01EQT06YVRaaU1qY3lOekl3TkRJMVpUYzFNRFJqTkRabU5qUXdOUT09",
+   "node": {
+    "id": "6b272720425e7504c46f6405",
+    "status": "sent",
+    "allowedActions": [
+     "viewPost",
+     "sharePostLink",
+     "copyPostLink",
+     "updatePostTags",
+     "addPostNote",
+     "duplicatePost",
+     "updateShopGridLink"
+    ],
+    "via": "buffer",
+    "text": "Ankle over the opposite knee, hands behind the bottom thigh, pull it in. Hold 30\u201360 seconds or do 10 reps.\nFollow for a new boxing + fitness tip every day. Coach Mike, Now Time Health + Fitness.\n#hipmobility #pigeonpose #stretching",
+    "dueAt": "2026-12-26T17:20:00.000Z",
+    "sentAt": "2026-12-26T17:20:09.102Z",
+    "createdAt": "2026-12-20T00:53:52.542Z",
+    "channelId": "6acef718778b240e2f0213d8",
+    "channelService": "youtube",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+     {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/nowtimehf/NowTimeHF/3a65815bc4283c9d6a4a52dbf49d3a126e3be404/content/reels/cut/30_reclined_pigeon_cut.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/vapAYG_0VtGLtcMsBU9-QS-qQXPWqa3cCnoiXyjZ8t4?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnowtimehf%2FNowTimeHF%2F3a65815bc4283c9d6a4a52dbf49d3a126e3be404%2Fcontent%2Freels%2Fcut%2F30_reclined_pigeon_cut.mp4",
+      "video": {
+       "durationMs": 18000,
+       "containerFormat": null,
+       "videoCodec": "h264",
+       "frameRate": null,
+       "title": "Untitled Video",
+       "thumbnailOffset": null
+      }
+     }
+    ],
+    "metrics": [
+     {
+      "type": "reactions",
+      "name": "Reactions",
+      "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "comments",
+      "name": "Comments",
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "value": 0,
+      "unit": "count"
+     },
+     {
+      "type": "engagementRate",
+      "name": "Eng. Rate",
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "value": 0,
+      "unit": "percentage"
+     },
+     {
+      "type": "views",
+      "name": "Video Views",
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "value": 0,
+      "unit": "count"
+     }
+    ],
+    "metricsUpdatedAt": "2026-12-26T17:21:57.942Z"
+   }
+  }
+ ],
+ "pageInfo": {
+  "startCursor": "WkRFM09UTXlNRE15TURBd01EQT06YVRaaFpHUTFNalk1TmpnNE4yRXlaV1pqTVdVeE1HSTNNdz09",
+  "endCursor": "WkRFM09UZ3pNRFUyTURBd01EQT06YVRaaU1qY3lOekl3TkRJMVpUYzFNRFJqTkRabU5qUXdOUT09",
+  "hasPreviousPage": false,
+  "hasNextPage": false
+ }
+}

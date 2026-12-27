@@ -710,3 +710,55 @@ and Mike gets a push after each trial posts (Dec 28, 29, 31, Jan 2).
 
 **2026-12-25 — T10A scheduled.** The Dec 25 Reel published on time, freeing a slot. T10A Thu Dec 31 7:00 PM ET
 (6b2e7384b153ef714d2df2a8) scheduled as a manual trial; Buffer confirmed. Instagram back at 10/10. T10B goes in Dec 27.
+
+## Weekly refill + growth pass — 2026-12-27
+
+Before refill: LinkedIn 8/10, Instagram 10/10, YouTube 4/10. Everything due Dec 20–26 sent on all three channels, no
+errors or failures (YouTube Dec 26 pigeon cut showed 0 views at check time, under a day old).
+**Found in Buffer, left as Mike set it:** Mike scheduled his own Instagram merch post for Sun Dec 27 8:15 AM ET ("Train the
+Body. Strengthen the Mind.", Tee and Tumbler, 6b305fa8eecc05c0d3beadf1), and the Dec 27 neck Reel (6b14b1c81c202fc1dc3ca4a9)
+is now a draft. He also posted the merch on LinkedIn Dec 25 (26 impressions).
+
+**Queued / changed this run:**
+
+| Date (ET) | Channel | Item | Buffer ID |
+|---|---|---|---|
+| 2027-01-02 Sat 7:00 PM | Instagram | Trial T10B `T10B_pike_noweights.mp4` (manual; Buffer confirmed `trialReelGraduationStrategy: manual`) | 6b3062af3b7750b7ea3cf688 |
+| 2027-01-10 Sun | Instagram | Pigeon Reel moved back to **draft** to make room for T10B (never deleted); `ready` again in reels/schedule.md | 6b2726facdca2b4c2a4d4dd5 |
+| 2027-01-15 Fri 9:15 AM | LinkedIn | NEW `jan-who-pays-followup-linkedin.md`: follow-up to the Dec 11 outlier (text-only) | 6b3062f537f76de5f0b3dd54 |
+| 2027-01-18 Mon 9:15 AM | LinkedIn | `jan-blue-monday-linkedin.md` + `stat-05-sick-days.png` (January card re-test) | 6b3062f63b7750b7ea3d0467 |
+| 2027-01-01 Fri 12:00 PM | YouTube | `77_R10b_lunge_twist` "Do This Before Every Workout, Part 2: Lunge With a Twist" | 6b3062d73c62c36970deb4ed |
+| 2027-01-02 Sat 12:20 PM | YouTube | `cut/78_side_bend_cut` (18s, new) "Tight Hips and Back From Sitting? One Stretch Hits Both" | 6b3062d808ffecf39eb4f69b |
+| 2027-01-03 Sun 12:40 PM | YouTube | `cut/36_knee_twist_cut` (18s) "Lower Back Tight? Do This Before Bed" | 6b3062d8e8ca6160c70a52dd |
+| 2027-01-04 Mon 1:00 PM | YouTube | `80_R05_shoulder_flow` "Tight Shoulders From the Desk? 4 Positions to Loosen Them" | 6b3062d9b240e18b87306fff |
+| 2027-01-05 Tue 1:20 PM | YouTube | `81_R10c_toe_reach_cossack` "Do This Before Every Workout, Part 3: Toe Reach + Cossack Squat" | 6b3062dae8ca6160c70a52df |
+| 2027-01-06 Wed 1:40 PM | YouTube | `cut/82_arm_circles_cut` (18s, new) "Fast Arm Circles Do Nothing. Do Them Like This" | 6b3062dbb240e18b8730722f |
+
+All accepted as `scheduled`. YouTube skipped Dec 31 (Bali) after the Dec 30 Short, then 1:00 AM Bali +20 min a day.
+`jan-42-percent` moved from Jan 15 to Feb 15 to make room for the outlier follow-up.
+
+**Growth-pass edits to posts already queued** (same IDs, same dates):
+
+| Post | Channel | Before → after | Why |
+|---|---|---|---|
+| Dec 30 wall sit (6b1debea2efac0defce9cab6) | Instagram | "Last challenge of the year: 30-second wall sit." / "Finish 2026 strong. Comment DONE." → "Can you hold a wall sit for 30 seconds?" / "Comment DONE when you make it." | Holiday hooks were the month's weakest Reels (465, 517) |
+| Dec 27 bicycle crunch (6b272721ba690c34a10e61b8) | YouTube | Title "Bicycle Crunches: Don't Yank Your Neck" → "Neck Hurts During Bicycle Crunches? Do This Instead" | Pain-first searchable title (PLAYBOOK YouTube 2) |
+
+LinkedIn Dec 28 – Jan 13 and Instagram Jan 1–8 already meet the rules (rewritten Dec 24); left alone.
+Outliers this week: Instagram Dec 18 double-end bag 2,231 (3.2x median 703); YouTube Dec 19 lat pulldown 1,064 (5.5x
+median 193) and Dec 25 knee hug 919 in ~32h (first retitled Short); LinkedIn Dec 11 (245x) now has its follow-up.
+Snapshots: `content/analytics/{li,yt,ig}-posts-2026-12-27.json`. Rules and research: `content/growth/PLAYBOOK.md`.
+
+**After refill:** LinkedIn 10/10 (through Jan 18), Instagram 10/10 (through Jan 8, incl. trials T09A–T10B),
+YouTube 10/10 (through Jan 6).
+
+**Still unqueued:** LinkedIn 11 drafts (Jan 20 – Feb 15). Instagram 10 main-lane Reels (Jan 10–31 — content ends Jan 31,
+plus backlog). YouTube **4 Shorts (83–86) — content runs out about Jan 10.**
+Next: LinkedIn `obj-22-managers-not-therapists` (Jan 20), Instagram `cut/30_reclined_pigeon_cut` (Jan 10), YouTube
+`83_01-04_R07a_side_neck_stretch` (Jan 7).
+
+**Trial reels (week 6):** T09A–T10B are the first trials ever scheduled through Buffer (Dec 28 – Jan 2); none has posted
+yet, so nothing scored. T06A–T08B (manual kits) logged `not posted`. Built the Jan 4 kit
+(`content/reels/trials/batches/2027-01-04.md`, T11A–T12B pinned to commit `a6f8055`): CTA test, send vs save as an end
+card plus caption, on the double-end bag and jab-cross stance clips. Instagram is full, so T11A–T12B wait for slots; a
+one-off check in this session (Mon Dec 28, 9 AM ET) schedules them as slots free. No Correction-slot winner yet.

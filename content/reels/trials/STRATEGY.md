@@ -141,6 +141,27 @@ Snapshot: `data/ig-posts-2026-12-20.json` (Instagram, Nov 15 – Dec 19: 15 Buff
 - **Saves+shares still near zero** (Dec 13 0.14, Dec 16 0.0, Dec 18 0.05 per 100 views). The save/send ask in the
   caption isn't moving it. The Jan 4 CTA test stays; if it shows nothing, try the ask burned in on screen at the end.
 
+### Weekly read — 2026-12-27
+
+Snapshot: `data/ig-posts-2026-12-27.json` (Instagram, Nov 22 – Dec 27: 15 Buffer Reels plus Mike's app posts).
+
+- **Trials: nothing to score yet, but the pipe is finally open.** The first Buffer-scheduled trials post this week:
+  T09A Mon Dec 28, T09B Tue Dec 29, T10A Thu Dec 31, T10B Sat Jan 2 (all 7:00 PM ET, `manual`; T10B scheduled today
+  after moving the Jan 10 pigeon Reel back to draft). First 72h reads land Dec 31 – Jan 5, so the Jan 3 run scores T09
+  and the Jan 10 run scores T10. The manual-kit trials T06A–T08B never went out and are logged `not posted`.
+  Running trial median: n/a (0 scored).
+- **Main-lane medians, last 35 days (15 Reels):** overall 703 views, median watch 5.7s. Boxing and pads ~1,600
+  (1,932 / 1,265 / 2,231), Resets ~750 (1,177 / 1,252 / 673 / 751 / 465), workouts and gym/bodyweight fixes ~600
+  (796 / 649 / 604 / 703 / 496 / 517), Christmas follow-along flow 578.
+- **The double-end bag keeps climbing** (1,981 → 2,231 views, 7.4s watch): 3.2x the median, the outlier of the month.
+  It is farmed as trial T11 this week.
+- **Holiday hooks flopped.** "Holiday week is coming." (465) and "Traveling for the holidays?" (517) were the weakest.
+  New main-lane rule: no seasonal framing in line 1 (PLAYBOOK Instagram rule 5).
+- **Christmas flow: 9.7s average watch**, the best on record, on a gentle follow-along. Watch time can be high on
+  low-reach Reels; views still follow topic.
+- **Saves+shares still near zero** (Dec 20 0.0, Dec 23 0.0, Dec 25 0.52 per 100 views). Six weeks of a caption-only ask
+  hasn't moved it. This week's CTA test puts the ask on screen as an end card as well, send vs save.
+
 ## The weekly loop
 
 **4 trials a week = 2 concepts × 2 hook variants.** Within a pair, change ONE thing (the burned-in
@@ -193,8 +214,9 @@ Until Buffer shows trial metrics with watch time, Mike screenshots each trial's 
 | Dec 14 | Opening | Built 2026-12-06: same words on screen in both variants; A = cold open with the hook burned in over movement, B = the original 2.2s dimmed title card. Clips: "get hit between punches" (07_S10) and "sloppy punches" (18_S18). Kit: `batches/2026-12-14.md`. Hook-wording result (Nov 30 / Dec 7) still pending screenshots, so these hooks reuse each clip's own title words to keep wording out of the test |
 | Dec 21 | Length | Built 2026-12-13: same cold open and hook in both; A = full clip, B = stops on the first payoff rep. Clips: "coaching on the pads" (45_B09, 24.8s vs 6.4s) and "chin down on the pads" (15_S15, 10.3s vs 7.0s). Kit: `batches/2026-12-21.md`. Hook wording (Nov 30 / Dec 7) and opening (Dec 14) still unscored: no screenshots |
 | Dec 28 | Topic | Built 2026-12-20, no trial data yet, so two boxing-vs-bodyweight pairs with the same pain-question pattern and the same caption: T09 "YOUR JAB / YOUR BURPEES FEEL SLOPPY?" (jab S03 vs burpee V08), T10 "NO PARTNER TO HOLD PADS? / NO WEIGHTS FOR SHOULDERS?" (wall pads B11 vs pike push-ups V03). Kit: `batches/2026-12-28.md`. Main lane already leans boxing ~2.5x; this checks non-followers |
-| Jan 4 | CTA | "Send this to…" vs "Save this for…" |
-| Jan 11+ | Audio | Original audio vs a trending sound added in the app |
+| Jan 4 | CTA | Built 2026-12-27: "SEND THIS TO SOMEONE WHO BOXES" vs "SAVE THIS FOR YOUR NEXT SESSION", burned in as a 3s end card and as the caption's ask line; hook, clip and the rest of the caption identical. Clips: double-end bag (32_Z01, the Dec 18 main-lane outlier, 2,231 views) and jab-cross stance (34_V07, Dec 4 main 1,265 / 8.0s). Kit: `batches/2027-01-04.md`. Topic test (T09/T10) scores Jan 3–10 |
+| Jan 11 | Read T09/T10 (topic) first. If boxing wins for non-followers too, Jan 11 runs hook wording on two more boxing clips (the Nov 30 test that never posted); otherwise audio | |
+| Jan 18+ | Audio | Original audio vs a trending sound added in the app |
 
 ## Changes applied 2026-11-28 (Mike: "make all of the necessary updates for growth")
 
