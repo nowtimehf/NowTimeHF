@@ -762,3 +762,7 @@ yet, so nothing scored. T06A–T08B (manual kits) logged `not posted`. Built the
 (`content/reels/trials/batches/2027-01-04.md`, T11A–T12B pinned to commit `a6f8055`): CTA test, send vs save as an end
 card plus caption, on the double-end bag and jab-cross stance clips. Instagram is full, so T11A–T12B wait for slots; a
 one-off check in this session (Mon Dec 28, 9 AM ET) schedules them as slots free. No Correction-slot winner yet.
+
+**2026-12-28 — T11A scheduled.** One Instagram slot had freed (Mike's Dec 27 post published). T11A Mon Jan 4 7:00 PM ET
+(6b326b9dc365997e4305425f) scheduled as a manual trial; Buffer confirmed. Instagram back at 10/10. T11B, T12A, T12B wait
+for slots; next check Tue Dec 29, 9 AM ET (after T09A posts tonight).
