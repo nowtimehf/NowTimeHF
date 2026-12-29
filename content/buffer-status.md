@@ -769,3 +769,7 @@ for slots; next check Tue Dec 29, 9 AM ET (after T09A posts tonight).
 
 **2026-12-29 — first trial reel posted.** T09A ("YOUR JAB FEEL SLOPPY?") sent 2026-12-28 7:11 PM ET as a manual trial,
 https://www.instagram.com/reel/DhgwIpyNxgN/ (Buffer 6b2c886119ced2050a8970e3). Mike notified. Scores at 72h (Dec 31 evening).
+
+**2026-12-29 — T11B scheduled.** T09A (first Buffer trial) published Dec 28, freeing a slot. T11B Tue Jan 5 7:00 PM ET
+(6b33bd11929979eff7437b64) scheduled as a manual trial; Buffer confirmed. Instagram back at 10/10. T12A and T12B wait for
+slots; next check Wed Dec 30, 9 AM ET (after T09B posts tonight). The Jan 10 pigeon Reel is re-queued after them.
