@@ -766,3 +766,6 @@ one-off check in this session (Mon Dec 28, 9 AM ET) schedules them as slots free
 **2026-12-28 — T11A scheduled.** One Instagram slot had freed (Mike's Dec 27 post published). T11A Mon Jan 4 7:00 PM ET
 (6b326b9dc365997e4305425f) scheduled as a manual trial; Buffer confirmed. Instagram back at 10/10. T11B, T12A, T12B wait
 for slots; next check Tue Dec 29, 9 AM ET (after T09A posts tonight).
+
+**2026-12-29 — first trial reel posted.** T09A ("YOUR JAB FEEL SLOPPY?") sent 2026-12-28 7:11 PM ET as a manual trial,
+https://www.instagram.com/reel/DhgwIpyNxgN/ (Buffer 6b2c886119ced2050a8970e3). Mike notified. Scores at 72h (Dec 31 evening).
