@@ -773,3 +773,7 @@ https://www.instagram.com/reel/DhgwIpyNxgN/ (Buffer 6b2c886119ced2050a8970e3). M
 **2026-12-29 — T11B scheduled.** T09A (first Buffer trial) published Dec 28, freeing a slot. T11B Tue Jan 5 7:00 PM ET
 (6b33bd11929979eff7437b64) scheduled as a manual trial; Buffer confirmed. Instagram back at 10/10. T12A and T12B wait for
 slots; next check Wed Dec 30, 9 AM ET (after T09B posts tonight). The Jan 10 pigeon Reel is re-queued after them.
+
+**2026-12-30 — second trial posted.** T09B ("YOUR BURPEES FEEL SLOPPY?") sent 2026-12-29 7:11 PM ET as a manual trial,
+https://www.instagram.com/reel/DhjVFm8BU9A/ (Buffer 6b2c8868b187c1e57c936e79). **Buffer returns trial metrics**: T09A at ~23h
+had 219 views, reach 178, 2 saves, 4.08s average watch. Scoring no longer needs Mike's screenshots. Mike notified.
