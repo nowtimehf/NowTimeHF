@@ -777,3 +777,8 @@ slots; next check Wed Dec 30, 9 AM ET (after T09B posts tonight). The Jan 10 pig
 **2026-12-30 — second trial posted.** T09B ("YOUR BURPEES FEEL SLOPPY?") sent 2026-12-29 7:11 PM ET as a manual trial,
 https://www.instagram.com/reel/DhjVFm8BU9A/ (Buffer 6b2c8868b187c1e57c936e79). **Buffer returns trial metrics**: T09A at ~23h
 had 219 views, reach 178, 2 saves, 4.08s average watch. Scoring no longer needs Mike's screenshots. Mike notified.
+
+**2026-12-30 — T12A and T12B scheduled; Jan 4 batch complete.** T09B and the Dec 30 wall-sit Reel published, freeing two
+slots. T12A Thu Jan 7 (6b350ea6efeef029ca129b1c) and T12B Sat Jan 9 (6b350eaf6fcef7f14cfe3328), 7:00 PM ET, scheduled as
+manual trials; Buffer confirmed both. Instagram at 10/10. The Jan 10 pigeon Reel (draft 6b2726facdca2b4c2a4d4dd5) is
+re-queued at the next free slot; check Fri Jan 1, 9 AM ET (after T10A posts Dec 31).
