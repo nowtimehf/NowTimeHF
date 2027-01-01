@@ -782,3 +782,8 @@ had 219 views, reach 178, 2 saves, 4.08s average watch. Scoring no longer needs 
 slots. T12A Thu Jan 7 (6b350ea6efeef029ca129b1c) and T12B Sat Jan 9 (6b350eaf6fcef7f14cfe3328), 7:00 PM ET, scheduled as
 manual trials; Buffer confirmed both. Instagram at 10/10. The Jan 10 pigeon Reel (draft 6b2726facdca2b4c2a4d4dd5) is
 re-queued at the next free slot; check Fri Jan 1, 9 AM ET (after T10A posts Dec 31).
+
+**2027-01-01 — third trial posted.** T10A ("NO PARTNER TO HOLD PADS?") sent 2026-12-31 7:11 PM ET as a manual trial,
+https://www.instagram.com/reel/Dhoela7vAGk/ (Buffer 6b2e7384b153ef714d2df2a8). Early reads (Buffer, Dec 31 21:18 UTC):
+T09A jab 223 views / 4.22s / 2 saves at ~69h (flat since day 1); T09B burpee 157 views / 5.91s / 0 saves at ~45h.
+Formal 72h scoring in the Jan 3 refill. Mike notified.
