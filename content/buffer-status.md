@@ -787,3 +787,8 @@ re-queued at the next free slot; check Fri Jan 1, 9 AM ET (after T10A posts Dec 
 https://www.instagram.com/reel/Dhoela7vAGk/ (Buffer 6b2e7384b153ef714d2df2a8). Early reads (Buffer, Dec 31 21:18 UTC):
 T09A jab 223 views / 4.22s / 2 saves at ~69h (flat since day 1); T09B burpee 157 views / 5.91s / 0 saves at ~45h.
 Formal 72h scoring in the Jan 3 refill. Mike notified.
+
+**2027-01-01 — Jan 10 pigeon Reel re-queued.** T10A and the Jan 1 Correction Reel published, freeing slots. The pigeon
+Reel is back for Sun Jan 10 8:15 AM ET as Buffer post 6b37b19ebb0f54f22d73deb8 (same caption and 18s cut). edit_post
+with a new schedule left the old draft as a draft, so the post was recreated from it; the old draft
+(6b2726facdca2b4c2a4d4dd5) remains a draft and won't publish (not deleted). Instagram 9/10 scheduled.

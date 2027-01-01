@@ -408,7 +408,9 @@ Save this for your next session and send it to your sparring partner. 🔖 Want 
 
 #BoxingTips #BoxingDefense #NowTimeFitness
 
-## Jan 10 — ready (moved to draft 2026-12-27 to make room for trial T10B; re-queue when a slot frees) — cut/30_reclined_pigeon_cut.mp4
+## Jan 10 — scheduled — cut/30_reclined_pigeon_cut.mp4
+
+> 2027-01-01: re-queued for Sun Jan 10 8:15 AM ET as a new Buffer post 6b37b19ebb0f54f22d73deb8 (same caption and video; editing the draft's schedule left it as a draft). The old draft 6b2726facdca2b4c2a4d4dd5 stays in Buffer as a draft and won't publish.
 
 > 2026-12-27: moved back to draft in Buffer (edit_post saveToDraft, same ID 6b2726facdca2b4c2a4d4dd5, caption unchanged). Trials due within 7 days get Instagram slots first. Re-queue for Sun Jan 10 8:15 AM ET (or the next open Sunday) as soon as a slot frees.
 
